@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+node_modules/
+dist/
+.env*
+.helix-state/
+.vercel/
+.github/
+benchmark/.cache/
+.DS_Store
+
+*.lock
