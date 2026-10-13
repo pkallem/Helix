@@ -1,0 +1,62 @@
+{
+ "load_at_start": 56.4,
+ "packages": {
+  "referencing": {
+   "tests": 207,
+   "executed_edges": 45,
+   "pairs_watched": 20,
+   "seconds_min_of_3": {
+    "plain": 1.075,
+    "coverage": 2.686,
+    "coverage_and_pairs": 3.024
+   },
+   "outcomes_changed_by_tracing": [],
+   "covered": 20,
+   "wrongly_refuted": [],
+   "undecided": [],
+   "notes": [
+    "interaction coverage: 20 of 20 exercised by a passing test, 0 not exercised, 0 undecided; traced 118 test functions separately in 3.345 s"
+   ],
+   "verdict": "verified_compatible",
+   "load": 48.2
+  },
+  "jsonschema": {
+   "tests": 425,
+   "executed_edges": 213,
+   "pairs_watched": 20,
+   "seconds_min_of_3": {
+    "plain": 3.33,
+    "coverage": 5.572,
+    "coverage_and_pairs": 6.99
+   },
+   "outcomes_changed_by_tracing": [],
+   "covered": 20,
+   "wrongly_refuted": [],
+   "undecided": [],
+   "notes": [
+    "interaction coverage: 20 of 20 exercised by a passing test, 0 not exercised, 0 undecided; traced 425 test functions separately in 11.318 s"
+   ],
+   "verdict": "verified_compatible",
+   "load": 43.4
+  },
+  "joblib": {
+   "tests": 681,
+   "executed_edges": 201,
+   "pairs_watched": 20,
+   "seconds_min_of_3": {
+    "plain": 10.092,
+    "coverage": 14.323,
+    "coverage_and_pairs": 16.112
+   },
+   "outcomes_changed_by_tracing": [],
+   "covered": 20,
+   "wrongly_refuted": [],
+   "undecided": [],
+   "notes": [
+    "interaction coverage: 20 of 20 exercised by a passing test, 0 not exercised, 0 undecided; traced 132 test functions separately in 17.906 s"
+   ],
+   "verdict": "verified_compatible",
+   "load": 72.8
+  }
+ }
+}

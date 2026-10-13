@@ -1,0 +1,182 @@
+{
+ "load_at_start": 45.7,
+ "cpus": 8,
+ "packages": {
+  "referencing": {
+   "functions": 65,
+   "functions_skipped": 0,
+   "test_functions": 118,
+   "always_selected_tests": 0,
+   "without_record": 0,
+   "suite_seconds": {
+    "plain": 3.28,
+    "recording_coverage": 3.815
+   },
+   "select_seconds_per_edit": 0.01,
+   "policies": {
+    "static": {
+     "relevant_tests_chosen": 0.648,
+     "pairs": 787,
+     "functions_with_none_chosen": 26,
+     "functions_with_all_chosen": 22,
+     "mean_share_of_tests_run": 0.146,
+     "median_share_of_test_time": 0.01,
+     "mean_share_of_test_time": 0.133
+    },
+    "coverage": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 787,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 65,
+     "mean_share_of_tests_run": 0.163,
+     "median_share_of_test_time": 0.056,
+     "mean_share_of_test_time": 0.159
+    },
+    "both": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 787,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 65,
+     "mean_share_of_tests_run": 0.235,
+     "median_share_of_test_time": 0.177,
+     "mean_share_of_test_time": 0.226
+    }
+   },
+   "end_to_end": {
+    "share_of_tests": 0.161,
+    "full": {
+     "seconds": 6.133,
+     "verdict": "verified_compatible",
+     "tests": "207/207",
+     "load": 47.3,
+     "basis": "basis: full suite (policy is 'full')"
+    },
+    "selective": {
+     "seconds": 5.357,
+     "verdict": "verified_compatible",
+     "tests": "59/207",
+     "load": 46.4,
+     "basis": "basis: coverage-based selection, all 118 test functions have recorded coverage (selective because policy is 'selective')"
+    }
+   }
+  },
+  "jsonschema": {
+   "functions": 177,
+   "functions_skipped": 0,
+   "test_functions": 425,
+   "always_selected_tests": 3,
+   "without_record": 0,
+   "suite_seconds": {
+    "plain": 2.323,
+    "recording_coverage": 4.78
+   },
+   "select_seconds_per_edit": 0.012,
+   "policies": {
+    "static": {
+     "relevant_tests_chosen": 0.4927,
+     "pairs": 6012,
+     "functions_with_none_chosen": 37,
+     "functions_with_all_chosen": 73,
+     "mean_share_of_tests_run": 0.198,
+     "median_share_of_test_time": 0.114,
+     "mean_share_of_test_time": 0.148
+    },
+    "coverage": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 6012,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 177,
+     "mean_share_of_tests_run": 0.233,
+     "median_share_of_test_time": 0.391,
+     "mean_share_of_test_time": 0.513
+    },
+    "both": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 6012,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 177,
+     "mean_share_of_tests_run": 0.367,
+     "median_share_of_test_time": 0.608,
+     "mean_share_of_test_time": 0.61
+    }
+   },
+   "end_to_end": {
+    "share_of_tests": 0.151,
+    "full": {
+     "seconds": 8.872,
+     "verdict": "verified_compatible",
+     "tests": "425/425",
+     "load": 33.7,
+     "basis": "basis: full suite (policy is 'full')"
+    },
+    "selective": {
+     "seconds": 7.51,
+     "verdict": "verified_compatible",
+     "tests": "203/425",
+     "load": 31.1,
+     "basis": "basis: coverage-based selection, all 425 test functions have recorded coverage (selective because policy is 'selective')"
+    }
+   }
+  },
+  "joblib": {
+   "functions": 190,
+   "functions_skipped": 0,
+   "test_functions": 132,
+   "always_selected_tests": 8,
+   "without_record": 0,
+   "suite_seconds": {
+    "plain": 9.795,
+    "recording_coverage": 10.885
+   },
+   "select_seconds_per_edit": 0.011,
+   "policies": {
+    "static": {
+     "relevant_tests_chosen": 0.1909,
+     "pairs": 3200,
+     "functions_with_none_chosen": 89,
+     "functions_with_all_chosen": 30,
+     "mean_share_of_tests_run": 0.036,
+     "median_share_of_test_time": 0.001,
+     "mean_share_of_test_time": 0.03
+    },
+    "coverage": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 3200,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 190,
+     "mean_share_of_tests_run": 0.221,
+     "median_share_of_test_time": 0.148,
+     "mean_share_of_test_time": 0.357
+    },
+    "both": {
+     "relevant_tests_chosen": 1.0,
+     "pairs": 3200,
+     "functions_with_none_chosen": 0,
+     "functions_with_all_chosen": 190,
+     "mean_share_of_tests_run": 0.227,
+     "median_share_of_test_time": 0.148,
+     "mean_share_of_test_time": 0.359
+    }
+   },
+   "end_to_end": {
+    "share_of_tests": 0.144,
+    "full": {
+     "seconds": 18.766,
+     "verdict": "verified_compatible",
+     "tests": "681/681",
+     "load": 21.9,
+     "basis": "basis: full suite (policy is 'full')"
+    },
+    "selective": {
+     "seconds": 12.409,
+     "verdict": "verified_compatible",
+     "tests": "78/681",
+     "load": 22.1,
+     "basis": "basis: coverage-based selection, all 132 test functions have recorded coverage (selective because policy is 'selective')"
+    }
+   }
+  }
+ },
+ "seconds": 162.6,
+ "load_at_end": 22.1
+}
