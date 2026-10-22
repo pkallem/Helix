@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "helix": {
+      "command": "helix",
+      "args": ["--repo", "${workspaceFolder}", "mcp"],
+      "env": { "HELIX_AGENT": "cursor" }
+    }
+  }
+}

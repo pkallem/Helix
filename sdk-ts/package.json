@@ -1,0 +1,18 @@
+{
+  "name": "@helix/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript client for a local Helix server",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" } },
+  "files": ["dist"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test test/"
+  },
+  "devDependencies": { "@types/node": "^18.19.130", "typescript": "~5.9.3" }
+}

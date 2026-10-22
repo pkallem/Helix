@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "helix": {
+      "command": "helix",
+      "args": ["--repo", "${CLAUDE_PROJECT_DIR:-.}", "mcp"],
+      "env": { "HELIX_AGENT": "claude-code" }
+    }
+  }
+}

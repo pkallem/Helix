@@ -1,0 +1,34 @@
+# Copy to .github/workflows/helix.yml in your repository.
+# Reports semantic conflicts between a pull request, its base and other open agent branches (rg/*).
+name: Helix
+on:
+  pull_request: # not pull_request_target: this job may run code from the pull request
+
+permissions:
+  contents: read
+
+concurrency:
+  group: helix-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0 # merge bases and the other branches are needed
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # Helix is not on PyPI. Replace OWNER and COMMIT with the source you trust.
+      - run: pip install "helix @ git+https://github.com/OWNER/helix@COMMIT"
+      # Add your project's own dependencies here if you use --verify, which runs its tests.
+      - name: Compare with the base and open agent branches
+        env: # through the environment, because branch names are chosen by the pull request's author
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        # Exit codes: 0 clean, 1 finding at or above --fail-on, 2 could not run, 3 untested although tests are required
+        run: helix ci check --base "$BASE" --head "$HEAD" --against 'origin/rg/*' --fail-on detected

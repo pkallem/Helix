@@ -1,0 +1,10 @@
+# ~/.codex/config.toml, or .codex/config.toml in a project you have marked as trusted
+[mcp_servers.helix-state]
+command = "helix"
+args = ["mcp"]
+cwd = "/absolute/path/to/your/repository"
+startup_timeout_sec = 30
+tool_timeout_sec = 1800 # the default of 60 s is too short for request_verification and complete_task
+
+[mcp_servers.helix.env]
+HELIX_AGENT = "codex"

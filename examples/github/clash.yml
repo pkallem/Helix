@@ -1,0 +1,47 @@
+# Copy to .github/workflows/clash.yml in your repository.
+# Compares a pull request with the other open ones: do they still work together?
+# The result is on the page of the run. This workflow has not been run on GitHub yet.
+name: Clash
+on:
+  pull_request: # not pull_request_target: this job runs code from pull requests
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: clash-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  clash:
+    runs-on: macos-latest # the sandbox for tests has only been tried on macOS
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      # Helix is not on PyPI. Replace OWNER and COMMIT with the source you trust.
+      - run: pip install "helix @ git+https://github.com/OWNER/helix@COMMIT" pytest
+      # Add your project's own dependencies here, or its tests cannot run.
+      - name: Compare with the other open pull requests
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+          BRANCH: ${{ github.event.pull_request.base.ref }}
+        run: |
+          fetch() { git fetch -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" "pull/$1/head:pr-$1"; }
+          fetch "$NUMBER"
+          others=()
+          # The ten most recent ones, by number only, so that nobody's branch name reaches the shell.
+          for n in $(gh pr list --repo "$GITHUB_REPOSITORY" --base "$BRANCH" --limit 11 --json number --jq '.[].number'); do
+            if [ "$n" != "$NUMBER" ]; then fetch "$n"; others+=("pr-$n"); fi
+          done
+          if [ ${#others[@]} -eq 0 ]; then echo "No other open pull request." >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          # Exit codes: 0 no clash found, 1 a clash, 2 could not run, 3 something could not be checked
+          helix clash "pr-$NUMBER" "${others[@]}" --first --base "$BASE" --markdown >> "$GITHUB_STEP_SUMMARY"
