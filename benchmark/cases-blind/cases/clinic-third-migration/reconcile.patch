@@ -1,0 +1,20 @@
+diff --git a/clinicq/migrations/003_waiting_list.sql b/clinicq/migrations/003_waiting_list.sql
+deleted file mode 100644
+index 98cfdad..0000000
+--- a/clinicq/migrations/003_waiting_list.sql
++++ /dev/null
+@@ -1,4 +0,0 @@
+-CREATE TABLE waiting (
+-    id INTEGER PRIMARY KEY,
+-    patient_id INTEGER NOT NULL UNIQUE REFERENCES patients(id)
+-);
+diff --git a/clinicq/migrations/004_waiting_list.sql b/clinicq/migrations/004_waiting_list.sql
+new file mode 100644
+index 0000000..98cfdad
+--- /dev/null
++++ b/clinicq/migrations/004_waiting_list.sql
+@@ -0,0 +1,4 @@
++CREATE TABLE waiting (
++    id INTEGER PRIMARY KEY,
++    patient_id INTEGER NOT NULL UNIQUE REFERENCES patients(id)
++);

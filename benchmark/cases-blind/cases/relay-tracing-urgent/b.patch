@@ -1,0 +1,27 @@
+diff --git a/relay/tracing.py b/relay/tracing.py
+new file mode 100644
+index 0000000..2d8cd13
+--- /dev/null
++++ b/relay/tracing.py
+@@ -0,0 +1,21 @@
++"""Optional: note when messages were queued."""
++
++import time
++
++from .queue import Queue
++
++
++def install(clock=time.time):
++    """Add ``queued_at`` to every message from now on. Returns a function that switches it off."""
++    original = Queue.put
++
++    def put(self, message):
++        message["queued_at"] = clock()
++        original(self, message)
++
++    Queue.put = put
++
++    def uninstall():
++        Queue.put = original
++
++    return uninstall

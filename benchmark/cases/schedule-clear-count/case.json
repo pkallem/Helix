@@ -1,0 +1,12 @@
+{
+  "id": "schedule-clear-count",
+  "repo": "schedule",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev",
+  "title_a": "clear() reports how many jobs it removed",
+  "task_a": "Make `Scheduler.clear` in schedule/__init__.py, and the module level `clear`, return the number of jobs that were deleted. It returns None today.",
+  "title_b": "Replace a job",
+  "task_b": "Add schedule/replace.py with `replace_job(scheduler, tag, job_factory)`: delete all jobs with the tag using `Scheduler.clear`, then create the new job with `job_factory(scheduler)`, tag it with `tag` and return it.",
+  "why": "A changes the return type of a function B calls, but B ignores the result."
+}

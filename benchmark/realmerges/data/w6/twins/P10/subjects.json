@@ -1,0 +1,4 @@
+{
+  "a": "Fix error range in tracebacks for lines with non-ASCII characters",
+  "b": "Add Frame.expression with the source of the failing expression"
+}

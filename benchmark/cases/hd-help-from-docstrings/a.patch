@@ -1,0 +1,17 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index 0f49fd3..24e64bb 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -21,6 +21,12 @@ def run(conn, user: str, line: str) -> str:
+     return COMMANDS[name](conn, user, *args)
+ 
+ 
++@command("help")
++def help_(conn, user):
++    """List the commands."""
++    return "\n".join(f"{name}: {(func.__doc__ or '').strip()}" for name, func in sorted(COMMANDS.items()))
++
++
+ @command("show")
+ def show(conn, user, ticket_id):
+     """Show a ticket."""

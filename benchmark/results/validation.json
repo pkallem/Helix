@@ -1,0 +1,1049 @@
+[
+ {
+  "id": "cachetools-key-helper",
+  "repo": "cachetools",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "5a4b09ea478e42fe",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_cachetools_key_helper_hidden::test_same_key_as_hashkey"
+   ]
+  }
+ },
+ {
+  "id": "cachetools-typed-hashkey",
+  "repo": "cachetools",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "0456c8ffa1efa23b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_cachetools_typed_hashkey_b::test_forget"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_cachetools_typed_hashkey_hidden::test_forget_with_typed_keys"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "dotenv-bare-keys",
+  "repo": "python-dotenv",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "96fcbcd05246ad44",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_dotenv_bare_keys_b::test_missing_keys"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_dotenv_bare_keys_hidden::test_template_with_only_bare_names"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "dotenv-empty-values",
+  "repo": "python-dotenv",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "449173e327b1ccd2",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_dotenv_empty_values_b::test_blank_keys"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_dotenv_empty_values_hidden::test_guard_and_redaction_coexist"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "dotenv-find-error",
+  "repo": "python-dotenv",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "7f23a583e364b794",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "dotenv-find-returns-none",
+  "repo": "python-dotenv",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "b26a3ae6ecaa1db6",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_dotenv_find_returns_none_b::test_no_project"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "dotenv-two-options",
+  "repo": "python-dotenv",
+  "category": "configuration",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "8b57dc38fce94caa",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-assignee-object",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "28b63a187a065168",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_assignee_object_b::test_counts_open_work"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-close-needs-owner",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "f093ce73bc29150b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_close_needs_owner_b::test_close_abandoned"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-command-help",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "d717de720d230b46",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_command_help_a::test_help_describes_every_command"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-created-milliseconds",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "11b96fe62900dc37",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_created_milliseconds_b::test_stale"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-deferred-events",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "22fdf5c76d979670",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_deferred_events_b::test_requester_gets_a_survey"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-double-submit",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "eb0d42e7c5f6b6c3",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_double_submit_b::test_one_ticket_per_room"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-foreign-keys",
+  "repo": "helpdesk",
+  "category": "configuration",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "472be8ada27c3232",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_hd_foreign_keys_hidden::test_preview_with_comments"
+   ]
+  }
+ },
+ {
+  "id": "hd-handler-errors",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "167b11b38d19f794",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-help-from-docstrings",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "f7c33cb247521672",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-internal-comments",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "c1476f119ee95c4c",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_internal_comments_b::test_merge"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-newest-first",
+  "repo": "helpdesk",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "7170b01faba5e991",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_newest_first_b::test_longest_waiting_first"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-page-numbers",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "1bd348212559b874",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_page_numbers_b::test_empty",
+   "tests.test_hd_page_numbers_b::test_every_ticket_is_exported_once"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_hd_page_numbers_hidden::test_export_of_one_ticket"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_hd_page_numbers_hidden::test_export_of_one_ticket"
+   ]
+  }
+ },
+ {
+  "id": "hd-page-size-limit",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "f8c9d23e0dab3153",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_hd_page_size_limit_hidden::test_large_export"
+   ]
+  }
+ },
+ {
+  "id": "hd-payload-created",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "1fc1f699ce314f5d",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-requester-address",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "1228cf4845482cc3",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_requester_address_b::test_log_call"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-shared-connection",
+  "repo": "helpdesk",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "d7e5a85f3f739a44",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_shared_connection_b::test_preview_leaves_the_data_alone"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-spam-dynamic-board",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "4bc13ddec5fe05c1",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-spam-status",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "0513b32d99dce87a",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_hd_spam_status_b::test_every_ticket_is_on_the_board"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-ticket-priority",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "6f7bc5dd56aedd86",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "hd-title-length",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "f537ee26be39dd63",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "schedule-clear-count",
+  "repo": "schedule",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "26f438c130425da4",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "schedule-pause-overdue",
+  "repo": "schedule",
+  "category": "concurrent_features",
+  "label": "joint",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "cf613ceb1616f361",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [
+   "tests.test_schedule_pause_overdue_hidden::test_paused_jobs_do_not_page_anyone"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "schedule-unknown-tag",
+  "repo": "schedule",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "0caef3a0f5763310",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_schedule_unknown_tag_b::test_ensure_job"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_schedule_unknown_tag_hidden::test_ensure_then_lookup"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-cents",
+  "repo": "shopkit",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "1f29425636bac4c3",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_shop_cents_b::test_boundary",
+   "tests.test_shop_cents_b::test_small_order_pays"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_shop_cents_hidden::test_threshold_is_dollars"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-customer-lookup",
+  "repo": "shopkit",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "6a61dfc4f4b5f8b9",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_shop_customer_lookup_b::test_new_guest_gets_an_account"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_shop_customer_lookup_hidden::test_guest_then_lookup"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-discount-rules",
+  "repo": "shopkit",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "98c3c8336d3ebaf8",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-optional-argument",
+  "repo": "shopkit",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "ccbf44e44aad1597",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_shop_optional_argument_hidden::test_closed_address_is_still_taken"
+   ]
+  }
+ },
+ {
+  "id": "shop-phone-column",
+  "repo": "shopkit",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "83bfcc3eee0c8f14",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-refund-approval",
+  "repo": "shopkit",
+  "category": "contradictory_rules",
+  "label": "joint",
+  "split": "heldout",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "2e7228fce2f0eb82",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [
+   "tests.test_shop_refund_approval_hidden::test_unapproved_refund_is_not_reported_as_paid"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-session-ttl",
+  "repo": "shopkit",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "1cf15c627f139a59",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_shop_session_ttl_b::test_remember_me"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_shop_session_ttl_hidden::test_remember_with_readable_duration"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-split-name",
+  "repo": "shopkit",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "8d50af696aa285d6",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_shop_split_name_b::test_top_customers"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_shop_split_name_hidden::test_report_after_split"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "shop-two-settings",
+  "repo": "shopkit",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "83e106df71dd876c",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tinydb-first-and-pluck",
+  "repo": "tinydb",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "8be910b378cd9184",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tinydb-frozen-tables",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "4a7ef328f66d22b0",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tinydb-remove-returns-docs",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "c08f4ef883fad21b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_tinydb_remove_returns_docs_b::test_audited_remove"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_tinydb_remove_returns_docs_hidden::test_log_survives_a_json_round_trip"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tinydb-search-helper",
+  "repo": "tinydb",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "6e2fdf8c730e4b07",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tinydb-sorted-tables",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "a60ea4d1a4484e64",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_tinydb_sorted_tables_b::test_drop_tables_except[json]",
+   "tests.test_tinydb_sorted_tables_b::test_drop_tables_except[memory]"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "toolz-get-in-dotted",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "0b53dabf3bc8b264",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "toolz-get-in-type-errors",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "0d4f55eecc7c80d3",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_toolz_get_in_type_errors_b::test_messy_records"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "toolz-groupby-tuples",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "ffa146d5c34b4251",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_toolz_groupby_tuples_b::test_top_by_group"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "toolz-groupby-value",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "ba5c09c40ac94677",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ }
+]

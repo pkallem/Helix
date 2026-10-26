@@ -1,0 +1,22 @@
+diff --git a/src/dotenv/template.py b/src/dotenv/template.py
+index 879f5be..17ea82a 100644
+--- a/src/dotenv/template.py
++++ b/src/dotenv/template.py
+@@ -1,6 +1,6 @@
+ from typing import List
+ 
+-from .main import StrPath, dotenv_values
++from .main import DotEnv, StrPath
+ 
+ 
+ def missing_keys(dotenv_path: StrPath, template_path: StrPath) -> List[str]:
+@@ -9,5 +9,7 @@ def missing_keys(dotenv_path: StrPath, template_path: StrPath) -> List[str]:
+ 
+     A key counts as part of the template even if it is a bare name without a value.
+     """
+-    present = dotenv_values(dotenv_path, interpolate=False)
+-    return [key for key in dotenv_values(template_path, interpolate=False) if key not in present]
++    # dotenv_values() leaves bare names out, so read the parsed files directly.
++    present = DotEnv(dotenv_path, interpolate=False, encoding="utf-8").dict()
++    template = DotEnv(template_path, interpolate=False, encoding="utf-8").dict()
++    return [key for key in template if key not in present]

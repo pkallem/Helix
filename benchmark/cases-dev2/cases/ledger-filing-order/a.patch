@@ -1,0 +1,24 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 739a0b5..516431b 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -11,6 +11,10 @@ class LedgerError(Exception):
+     pass
+ 
+ 
++class PeriodClosed(LedgerError):
++    pass
++
++
+ @dataclass
+ class Line:
+     account: str
+@@ -32,6 +36,8 @@ class Book:
+ 
+     def close_through(self, day: date) -> None:
+         """Record that the accounts up to and including this day have been filed."""
++        if self.closed_through and day < self.closed_through:
++            raise PeriodClosed(f"the books are filed through {self.closed_through}")
+         self.closed_through = day
+ 
+     def post(self, on: date, amounts: dict[str, str], memo: str = "") -> Entry:

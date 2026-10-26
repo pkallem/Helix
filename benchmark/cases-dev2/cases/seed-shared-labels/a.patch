@@ -1,0 +1,13 @@
+diff --git a/seedbank/names.py b/seedbank/names.py
+index f486a9a..df65621 100644
+--- a/seedbank/names.py
++++ b/seedbank/names.py
+@@ -1,3 +1,6 @@
++import re
++
++
+ def slug(name):
+-    """'  Tomato  Roma' -> 'tomato-roma'"""
+-    return "-".join(name.lower().split())
++    """'  Tomato  Roma (organic)' -> 'tomato-roma'"""
++    return "-".join(re.sub(r"\(.*?\)", " ", name).lower().split())

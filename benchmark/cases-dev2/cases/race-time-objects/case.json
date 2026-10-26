@@ -1,0 +1,12 @@
+{
+  "id": "race-time-objects",
+  "repo": "racebook",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Times as timedelta",
+  "task_a": "Twice now someone has taken our times for minutes. Let `parse_time` return a `datetime.timedelta`, so that `Result.time` is one as well, and let `show_time` print these. It should still accept seconds, for the speaker's old scripts.",
+  "title_b": "Time limits",
+  "task_b": "Some races close the road after a while. Add `racebook/limits.py` with `load_limits(path)`, which reads lines such as `marathon 5:30:00` or `10k 1:15` (hours and minutes will do) into a dictionary by race, and `within_limit(results, limit)`, the runners who finished in that time or less, in the order given.",
+  "why": "Result times become timedelta objects, while the limits are read separately as seconds; the two cannot be compared."
+}

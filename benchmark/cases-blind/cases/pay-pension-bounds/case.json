@@ -1,0 +1,12 @@
+{
+  "id": "pay-pension-bounds",
+  "repo": "payrun",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "No pension on small wages",
+  "task_a": "The pension fund does not accept contributions from people who earn less than 120.00 in a week. Take no pension contribution in such a week.",
+  "title_b": "Upper limit for pension contributions",
+  "task_b": "Pension contributions are only due on the first 1000.00 of a week's gross. Someone who earns more pays the contribution on 1000.00.",
+  "why": "The two conditions never apply to the same week, and everything in between is unchanged."
+}

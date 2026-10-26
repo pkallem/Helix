@@ -1,0 +1,12 @@
+{
+  "id": "job-mail-module",
+  "repo": "jobforge",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Module for mail jobs",
+  "task_a": "tasks.py is becoming a jumble. Move the two mail jobs, `send_digest` and `purge_outbox`, to a new module `jobforge/mail.py`, and update what refers to them.",
+  "title_b": "Purge the outbox",
+  "task_b": "Sent mail piles up in the outbox. Run the existing purge job at 11 and at 23 o'clock. So that this fits on one line, let the hour of a crontab line be a list such as `11,23`.",
+  "why": "The new crontab line names the function in its old module, from which it has been moved."
+}

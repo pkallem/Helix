@@ -1,0 +1,28 @@
+diff --git a/jobforge/worker.py b/jobforge/worker.py
+index 5415058..6526bd1 100644
+--- a/jobforge/worker.py
++++ b/jobforge/worker.py
+@@ -9,8 +9,9 @@ def resolve(ref):
+ 
+ 
+ class Worker:
+-    def __init__(self, ctx, clock=None):
++    def __init__(self, ctx, clock=None, max_tries=3):
+         self.ctx = ctx
++        self.max_tries = max_tries
+         self.clock = clock or (lambda: 0)
+         self.queue = deque()
+         self.failed = []
+@@ -30,7 +31,11 @@ class Worker:
+         try:
+             handler(self.ctx, **args)
+         except Exception as error:
+-            self.failed.append((job["task"], str(error)))
++            job["tries"] = job.get("tries", 0) + 1
++            if job["tries"] < self.max_tries:
++                self.queue.append(job)
++            else:
++                self.failed.append((job["task"], str(error)))
+         return True
+ 
+     def run_all(self):

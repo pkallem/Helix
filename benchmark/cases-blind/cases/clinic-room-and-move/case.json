@@ -1,0 +1,12 @@
+{
+  "id": "clinic-room-and-move",
+  "repo": "clinicq",
+  "category": "db_schema",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Rooms",
+  "task_a": "Appointments take place in a room. Add a nullable `room` to appointments, an optional last argument `room` of `Desk.book`, and the key `room` in what `Desk.day` returns. Existing databases have to be upgraded when they are opened.",
+  "title_b": "Move an appointment",
+  "task_b": "Add `Desk.move(appointment_id, starts_at)`: the appointment keeps its id and length and gets a new start. Whoever may book may move. Raise LookupError if there is no such appointment.",
+  "why": "move() updates the row in place and names the one column it changes, so the room stays as it was."
+}

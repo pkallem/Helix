@@ -1,0 +1,39 @@
+diff --git a/racebook/clock.py b/racebook/clock.py
+index c318811..862cfe0 100644
+--- a/racebook/clock.py
++++ b/racebook/clock.py
+@@ -1,8 +1,12 @@
++from datetime import timedelta
++
++
+ def parse_time(text):
+-    """'1:02:30' -> 3750 seconds"""
++    """'1:02:30' -> timedelta(seconds=3750)"""
+     hours, minutes, seconds = text.strip().split(":")
+-    return int(hours) * 3600 + int(minutes) * 60 + int(seconds)
++    return timedelta(hours=int(hours), minutes=int(minutes), seconds=int(seconds))
+ 
+ 
+-def show_time(seconds):
++def show_time(time):
++    seconds = int(time.total_seconds()) if isinstance(time, timedelta) else time
+     return f"{seconds // 3600}:{seconds // 60 % 60:02}:{seconds % 60:02}"
+diff --git a/racebook/results.py b/racebook/results.py
+index 6609d4a..a014e55 100644
+--- a/racebook/results.py
++++ b/racebook/results.py
+@@ -1,4 +1,5 @@
+ from dataclasses import dataclass
++from datetime import timedelta
+ 
+ from .clock import parse_time
+ 
+@@ -8,7 +9,7 @@ class Result:
+     bib: int
+     runner: str
+     club: str
+-    time: int
++    time: timedelta
+ 
+ 
+ def load_results(path):

@@ -1,0 +1,23 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 07b738e..a6ecc4f 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -2,7 +2,7 @@
+ 
+ from __future__ import annotations
+ 
+-from dataclasses import dataclass
++from dataclasses import dataclass, replace
+ from datetime import date
+ from decimal import Decimal
+ 
+@@ -50,7 +50,8 @@ class Book:
+ 
+     def annotate(self, number: int, memo: str) -> None:
+         entry = self.entry(number)
+-        entry.memo = f"{entry.memo}; {memo}" if entry.memo else memo
++        memo = f"{entry.memo}; {memo}" if entry.memo else memo
++        self.entries[number - 1] = replace(entry, memo=memo)
+ 
+     def reverse(self, number: int, on: date) -> Entry:
+         """Cancel an entry by posting its opposite."""

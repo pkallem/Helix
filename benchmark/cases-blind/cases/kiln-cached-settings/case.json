@@ -1,0 +1,12 @@
+{
+  "id": "kiln-cached-settings",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Parse each settings file once",
+  "task_a": "Our wrapper calls `load` with the same file for every one of a few thousand targets, and parsing it dominates the run time. Parse a file only once per process. The files do not change while we run.",
+  "title_b": "Settings for a single run",
+  "task_b": "Add an optional argument `settings` to `kiln.main.build`: a list of strings `key=value` that take precedence over the file for this run, e.g. `build(recipe, path, \"pages\", [\"out=preview\"])`.",
+  "why": "config.update() changes the cached dict, so the settings meant for one run stay in force for all later ones."
+}

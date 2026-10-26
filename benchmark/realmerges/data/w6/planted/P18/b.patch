@@ -1,0 +1,18 @@
+diff --git a/tabulate/__init__.py b/tabulate/__init__.py
+index 6adacde..c8e5479 100644
+--- a/tabulate/__init__.py
++++ b/tabulate/__init__.py
+@@ -2270,7 +2270,12 @@ def tabulate(
+         rows = list(zip(*cols))
+ 
+     if not isinstance(tablefmt, TableFormat):
+-        tablefmt = _table_formats.get(tablefmt, _table_formats["simple"])
++        if tablefmt not in tabulate_formats:
++            raise ValueError(
++                f"{tablefmt!r} is not a supported table format, "
++                f"choose one of: {', '.join(tabulate_formats)}"
++            )
++        tablefmt = _table_formats[tablefmt]
+ 
+     ra_default = rowalign if isinstance(rowalign, str) else None
+     rowaligns = _expand_iterable(rowalign, len(rows), ra_default)

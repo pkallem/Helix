@@ -1,0 +1,21 @@
+diff --git a/shopkit/reports.py b/shopkit/reports.py
+index d1f12bd..9185628 100644
+--- a/shopkit/reports.py
++++ b/shopkit/reports.py
+@@ -9,6 +9,16 @@ def revenue(conn) -> float:
+     return round(sum(order_total(conn, i) for i in ids), 2)
+ 
+ 
++def top_customers(conn, limit: int = 3) -> list:
++    """(name, number of orders) for the customers who order most."""
++    rows = conn.execute(
++        "SELECT c.name AS name, COUNT(o.id) AS n FROM customers c JOIN orders o ON o.customer_id = c.id "
++        "GROUP BY c.id ORDER BY n DESC, c.name LIMIT ?",
++        (limit,),
++    )
++    return [(r["name"], r["n"]) for r in rows]
++
++
+ def low_stock(conn, threshold: int = 5) -> list:
+     rows = conn.execute("SELECT sku FROM products WHERE stock <= ? ORDER BY sku", (threshold,))
+     return [r["sku"] for r in rows]

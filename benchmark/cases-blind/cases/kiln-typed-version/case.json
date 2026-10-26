@@ -1,0 +1,12 @@
+{
+  "id": "kiln-typed-version",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Settings with types",
+  "task_a": "Every recipe converts settings by hand, and `if config['minify']` is true for `no`. Let `load` convert the values: whole numbers to int, other decimal numbers to float, and yes/no, true/false and on/off (in any case) to bool. Everything else stays a string.",
+  "title_b": "Version in the archive name",
+  "task_b": "Releases overwrite each other. If the project has a `version` setting, put it in the name of the archive: name `garden` and `version = 1.10` give `garden-1.10.zip`. Without a version the name stays as it is.",
+  "why": "The version is read as the float 1.1, so the archives of 1.1 and 1.10 get the same name."
+}

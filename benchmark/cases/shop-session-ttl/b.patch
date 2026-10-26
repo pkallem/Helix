@@ -1,0 +1,23 @@
+diff --git a/shopkit/sessions.py b/shopkit/sessions.py
+index a0b191f..88db4f4 100644
+--- a/shopkit/sessions.py
++++ b/shopkit/sessions.py
+@@ -7,6 +7,8 @@ from .config import Settings
+ from .customers import find_customer
+ from .errors import AuthError
+ 
++REMEMBER_FACTOR = 14
++
+ 
+ class SessionStore:
+     def __init__(self, settings: Settings):
+@@ -28,3 +30,9 @@ class SessionStore:
+         if customer_id is None or now >= expires:
+             raise AuthError("session expired")
+         return customer_id
++
++    def remember(self, token: str, now: float | None = None) -> None:
++        """Keep a live session for much longer than usual."""
++        now = time.time() if now is None else now
++        customer_id = self.customer_id(token, now)
++        self._sessions[token] = (customer_id, now + REMEMBER_FACTOR * self.settings.session_ttl)

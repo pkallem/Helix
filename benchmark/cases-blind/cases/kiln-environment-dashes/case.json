@@ -1,0 +1,12 @@
+{
+  "id": "kiln-environment-dashes",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Settings from the environment",
+  "task_a": "Our build server cannot edit the ini file. An environment variable `KILN_<KEY>` (e.g. KILN_JOBS for `jobs`) takes precedence over the file and the defaults, for every setting that has a default or appears in the file. Variables without such a setting are ignored.",
+  "title_b": "Dashes in keys",
+  "task_b": "People write `max-size` as well as `max_size` in kiln.ini. Treat both as `max_size`.",
+  "why": "load() normalises the keys of the file first and applies the environment to the finished dict, so KILN_MAX_SIZE finds max_size."
+}

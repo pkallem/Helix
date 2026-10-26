@@ -1,0 +1,31 @@
+diff --git a/clinicq/desk.py b/clinicq/desk.py
+index 5d28c5f..8a94e1d 100644
+--- a/clinicq/desk.py
++++ b/clinicq/desk.py
+@@ -41,8 +41,12 @@ class Desk:
+             )
+         return cur.lastrowid
+ 
+-    def cancel(self, appointment_id):
++    def cancel(self, appointment_id, now=None):
+         require(self.role, "cancel")
++        now = now or datetime.now()
++        row = self.conn.execute("SELECT starts_at FROM appointments WHERE id = ?", (appointment_id,)).fetchone()
++        if row and datetime.fromisoformat(row["starts_at"]) <= now:
++            raise ValueError("the appointment has already begun")
+         with self.conn:
+             self.conn.execute("DELETE FROM appointments WHERE id = ?", (appointment_id,))
+ 
+diff --git a/tests/test_clinicq.py b/tests/test_clinicq.py
+index e15f64e..6fc18b9 100644
+--- a/tests/test_clinicq.py
++++ b/tests/test_clinicq.py
+@@ -21,7 +21,7 @@ def test_day(desk):
+     desk.book(pid, datetime(2025, 5, 6, 9, 30), minutes=30)
+     desk.book(pid, datetime(2025, 5, 7, 9, 30))
+     assert [a["starts_at"].hour for a in desk.day(date(2025, 5, 6))] == [9, 15]
+-    desk.cancel(late)
++    desk.cancel(late, now=datetime(2025, 5, 6, 9, 0))
+     assert len(desk.day(date(2025, 5, 6))) == 1
+ 
+ 

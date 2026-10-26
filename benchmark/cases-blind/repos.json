@@ -1,0 +1,40 @@
+{
+  "tidewatch": {"kind": "synthetic", "path": "repos/tidewatch", "license": "Apache-2.0", "package": "tidewatch"},
+  "payrun": {"kind": "synthetic", "path": "repos/payrun", "license": "Apache-2.0", "package": "payrun"},
+  "clinicq": {"kind": "synthetic", "path": "repos/clinicq", "license": "Apache-2.0", "package": "clinicq"},
+  "kiln": {"kind": "synthetic", "path": "repos/kiln", "license": "Apache-2.0", "package": "kiln"},
+  "relay": {"kind": "synthetic", "path": "repos/relay", "license": "Apache-2.0", "package": "relay"},
+  "inflection": {
+    "kind": "git",
+    "url": "https://github.com/jpvanhal/inflection",
+    "commit": "1d1699df2a988bc3038326d1663ee2510df33a69",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "package": "inflection",
+    "remove": ["docs"],
+    "pytest_ini": "[pytest]\ntestpaths = test_inflection.py tests\npythonpath = .\n",
+    "prep_note": "pytest.ini added."
+  },
+  "blinker": {
+    "kind": "git",
+    "url": "https://github.com/pallets-eco/blinker",
+    "commit": "c3364059663df1ddce32799d6b1922af89a345f6",
+    "license": "MIT",
+    "license_file": "LICENSE.txt",
+    "package": "src/blinker",
+    "remove": ["docs", "uv.lock"],
+    "pytest_ini": "[pytest]\ntestpaths = tests\npythonpath = src\naddopts = --deselect tests/test_signals.py::test_async_receiver\n",
+    "prep_note": "pytest.ini added so that the src layout runs without installing. The one async test is deselected because it needs pytest-asyncio."
+  },
+  "itsdangerous": {
+    "kind": "git",
+    "url": "https://github.com/pallets/itsdangerous",
+    "commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+    "license": "BSD-3-Clause",
+    "license_file": "LICENSE.txt",
+    "package": "src/itsdangerous",
+    "remove": ["docs", "uv.lock", "tests/test_itsdangerous/test_timed.py", "tests/test_itsdangerous/test_url_safe.py"],
+    "pytest_ini": "[pytest]\ntestpaths = tests\npythonpath = src\n",
+    "prep_note": "pytest.ini added so that the src layout runs without installing. test_timed.py needs freezegun and is removed, and with it test_url_safe.py, which imports it."
+  }
+}

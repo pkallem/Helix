@@ -1,0 +1,12 @@
+{
+  "id": "hd-close-needs-owner",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Closed tickets need an owner",
+  "task_a": "For the audit we must know who handled each ticket. `set_status(conn, id, \"closed\")` must raise ValueError if the ticket has no assignee. Adjust the existing tests.",
+  "title_b": "Close abandoned tickets",
+  "task_b": "Add helpdesk/cleanup.py with `close_abandoned(conn, days, now)`: close every ticket in status `waiting` that was created more than `days` days before `now` (seconds, like time.time()), whoever has it or not, and return their ids, oldest first.",
+  "why": "A forbids closing a ticket without an assignee; B closes abandoned tickets, which often have none."
+}

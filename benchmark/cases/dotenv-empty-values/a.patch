@@ -1,0 +1,47 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 97f04e3..0cc4b24 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -231,6 +231,7 @@ def set_key(
+     export: bool = False,
+     encoding: Optional[str] = "utf-8",
+     follow_symlinks: bool = False,
++    allow_empty: bool = False,
+ ) -> Tuple[Optional[bool], str, str]:
+     """
+     Adds or Updates a key/value to the given .env
+@@ -240,7 +241,12 @@ def set_key(
+     This function doesn't follow symlinks by default, to avoid accidentally
+     modifying a file at a potentially untrusted path. If you don't need this
+     protection and need symlinks to be followed, use `follow_symlinks`.
++
++    An empty value is usually a mistake, so it raises ValueError unless
++    `allow_empty` is set.
+     """
++    if not value_to_set and not allow_empty:
++        raise ValueError(f"Refusing to set {key_to_set} to an empty value")
+     if isinstance(dotenv_path, str):
+         dotenv_path = os.path.expanduser(dotenv_path)
+     else:
+diff --git a/tests/test_main.py b/tests/test_main.py
+index 573b4cd..0bbeee4 100644
+--- a/tests/test_main.py
++++ b/tests/test_main.py
+@@ -52,7 +52,7 @@ def test_set_key(dotenv_path, before, key, value, expected, after):
+     dotenv_path.write_text(before)
+ 
+     with mock.patch.object(logger, "warning") as mock_warning:
+-        result = dotenv.set_key(dotenv_path, key, value)
++        result = dotenv.set_key(dotenv_path, key, value, allow_empty=True)
+ 
+     assert result == expected
+     assert dotenv_path.read_text() == after
+@@ -77,7 +77,7 @@ def test_set_key(dotenv_path, before, key, value, expected, after):
+ def test_set_key_round_trips(dotenv_path, value):
+     dotenv_path.write_text("")
+ 
+-    dotenv.set_key(dotenv_path, "a", value)
++    dotenv.set_key(dotenv_path, "a", value, allow_empty=True)
+     dotenv.set_key(dotenv_path, "b", "sentinel")
+ 
+     assert dotenv.get_key(dotenv_path, "a") == value

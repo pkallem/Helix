@@ -1,0 +1,12 @@
+{
+  "id": "cachetools-key-helper",
+  "repo": "cachetools",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Share the key building code",
+  "task_a": "`hashkey` and `typedkey` in src/cachetools/keys.py build the same tuple from args and kwargs. Move that into one private helper `_flatten(args, kwargs)` and use it in both. The resulting keys must stay exactly the same.",
+  "title_b": "Keys that ignore some arguments",
+  "task_b": "Add src/cachetools/ignoring.py with `ignoring(*names)`: returns a key function that works like `cachetools.keys.hashkey` but leaves out the given keyword arguments, for things like a database session that should not be part of the cache key.",
+  "why": "A rewrites the shared helper that B builds on, without changing its results."
+}

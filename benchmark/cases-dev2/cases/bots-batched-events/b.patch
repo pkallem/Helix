@@ -1,0 +1,19 @@
+diff --git a/gridbots/fence.py b/gridbots/fence.py
+new file mode 100644
+index 0000000..50c4629
+--- /dev/null
++++ b/gridbots/fence.py
+@@ -0,0 +1,13 @@
++class Fence:
++    """Halts robots that leave the floor."""
++
++    def __init__(self, bus, width, height):
++        self.width = width
++        self.height = height
++        self.escaped = []
++        bus.on("moved", self._check)
++
++    def _check(self, robot, **_):
++        if not (0 <= robot.pos[0] < self.width and 0 <= robot.pos[1] < self.height):
++            robot.halt()
++            self.escaped.append(robot.name)

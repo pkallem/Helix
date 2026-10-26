@@ -1,0 +1,36 @@
+diff --git a/alembic/operations/batch.py b/alembic/operations/batch.py
+index fd7ab990..6a57b76c 100644
+--- a/alembic/operations/batch.py
++++ b/alembic/operations/batch.py
+@@ -29,6 +29,7 @@ from ..util.sqla_compat import _columns_for_constraint
+ from ..util.sqla_compat import _copy
+ from ..util.sqla_compat import _copy_expression
+ from ..util.sqla_compat import _ensure_scope_for_ddl
++from ..util.sqla_compat import _find_columns
+ from ..util.sqla_compat import _fk_is_self_referential
+ from ..util.sqla_compat import _idx_table_bound_expressions
+ from ..util.sqla_compat import _insert_inline
+@@ -374,12 +375,23 @@ class ApplyBatchImpl:
+         assert self.new_table is not None
+         idx: List[Index] = []
+ 
++        dropped = {
++            c for c in self.table.c if c.name not in self.column_transfers
++        }
++
+         for idx_existing in self.indexes.values():
+             # this is a lift-and-move from Table.to_metadata
+ 
+             if idx_existing._column_flag:
+                 continue
+ 
++            # an index can't be kept if one of its columns was dropped
++            if dropped and any(
++                dropped & _find_columns(expr)
++                for expr in _idx_table_bound_expressions(idx_existing)
++            ):
++                continue
++
+             idx_copy = Index(
+                 idx_existing.name,
+                 unique=idx_existing.unique,

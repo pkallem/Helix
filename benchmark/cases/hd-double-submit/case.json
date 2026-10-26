@@ -1,0 +1,12 @@
+{
+  "id": "hd-double-submit",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Ignore double submissions",
+  "task_a": "People press the button twice and we get the same ticket two times. If the same requester already has an open ticket with the same title, `create_ticket` must not create another one but return the id of the existing one.",
+  "title_b": "Room checklists",
+  "task_b": "Facilities checks every meeting room each month. Add helpdesk/checklist.py with `open_checklist(conn, title, requester, rooms)`: create one ticket per room with the given title and requester, add a comment by the requester with the room name to each, and return the ticket ids in the order of the rooms. Each room is ticked off separately.",
+  "why": "B creates several tickets with one title and requester on purpose; A merges them into one."
+}

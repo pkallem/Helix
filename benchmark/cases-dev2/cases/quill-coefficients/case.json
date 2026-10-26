@@ -1,0 +1,12 @@
+{
+  "id": "quill-coefficients",
+  "repo": "quillc",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Coefficients",
+  "task_a": "People write formulas as in a maths book. Let a name or an opening parenthesis right after a number or a closing parenthesis mean multiplication: `2x`, `2(3 + 4)`, `(x + 1)(x - 1)`. It binds like `*`. After a name nothing changes: `x y` and `x(2)` are not products.",
+  "title_b": "Function calls",
+  "task_b": "Support the functions `min`, `max`, `abs` and `sqrt` in expressions, with any number of arguments separated by commas: `max(1, 2 * 3)`. The parser produces `(\"call\", name, [arguments])`. A function that does not exist is a NameError when the expression is evaluated.",
+  "why": "Implied products start after a number or a parenthesis only, so a name with a parenthesis is free to be a call."
+}

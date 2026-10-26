@@ -1,0 +1,17 @@
+diff --git a/alembic/operations/ops.py b/alembic/operations/ops.py
+index c474c07b..032ced47 100644
+--- a/alembic/operations/ops.py
++++ b/alembic/operations/ops.py
+@@ -1680,7 +1680,11 @@ class DropTableCommentOp(AlterTableOp):
+         return schema_obj.table(self.table_name, schema=self.schema)
+ 
+     def to_diff_tuple(self) -> Tuple[Any, ...]:
+-        return ("remove_table_comment", self.to_table())
++        return (
++            "remove_table_comment",
++            self.to_table(),
++            self.existing_comment,
++        )
+ 
+ 
+ @Operations.register_operation("alter_column")

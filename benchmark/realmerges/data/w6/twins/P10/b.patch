@@ -1,0 +1,26 @@
+diff --git a/rich/traceback.py b/rich/traceback.py
+index fc9859b9..6c38a9bb 100644
+--- a/rich/traceback.py
++++ b/rich/traceback.py
+@@ -183,6 +183,21 @@ class Frame:
+     locals: Optional[Dict[str, pretty.Node]] = None
+     last_instruction: Optional[Tuple[Tuple[int, int], Tuple[int, int]]] = None
+ 
++    @property
++    def expression(self) -> str:
++        """str: Source of the expression that was being evaluated, or an empty string if not known."""
++        if self.last_instruction is None:
++            return ""
++        (start_line, start_column), (end_line, end_column) = self.last_instruction
++        # Python reports columns as offsets in to the UTF-8 encoded line
++        lines = [
++            linecache.getline(self.filename, line_no).encode("utf-8")
++            for line_no in range(start_line, end_line + 1)
++        ]
++        lines[-1] = lines[-1][:end_column]
++        lines[0] = lines[0][start_column:]
++        return b"".join(lines).decode("utf-8", "replace")
++
+ 
+ @dataclass
+ class _SyntaxError:

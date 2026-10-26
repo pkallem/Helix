@@ -1,0 +1,384 @@
+{
+ "split": "dev",
+ "hash": "sha256 over the files of the directory in path order: relative path, a zero byte, raw sha256 of the content",
+ "repositories": {
+  "apiary": {
+   "kind": "synthetic",
+   "sha256": "1c4058f10f6275ee5de5513f4133e5ead53f2767b0b2b8fad674d316e3d88ea2"
+  },
+  "gridbots": {
+   "kind": "synthetic",
+   "sha256": "23913ccb8e5822a1ce03a4f3e49ec612d81bbce69f73c58df5109a9cb866dee4"
+  },
+  "jobforge": {
+   "kind": "synthetic",
+   "sha256": "5f9e38f23e6705ab87a14c54e0a38c8b9135de685760c82465057cac306ce4ad"
+  },
+  "ledgerline": {
+   "kind": "synthetic",
+   "sha256": "2518498320120608269c1ce8f0e7f3bcb1733b113eb7cfae80d0c16d4119b12e"
+  },
+  "packmule": {
+   "kind": "synthetic",
+   "sha256": "b3b9ea08662635635d8387a750757ac926dac6b2c2ba134553b4c382cd8b4c80"
+  },
+  "pressroom": {
+   "kind": "synthetic",
+   "sha256": "6ec03e887eada30bc450838b637f9c8e0bc68b88a36281a1a1722fc9169c9cba"
+  },
+  "quillc": {
+   "kind": "synthetic",
+   "sha256": "ff01e425dc74987aba48724c4b8b7e1fbcd3edd3387c4ebda0035707a89a0833"
+  },
+  "racebook": {
+   "kind": "synthetic",
+   "sha256": "46045575982a68c0dfe1897790df3b58e0838ad9a70f0dad81dbafe8db46b56e"
+  },
+  "seedbank": {
+   "kind": "synthetic",
+   "sha256": "14f1c6f91149193935d16cc0d47c26c91e158c0d714d2293452944259c3463bb"
+  }
+ },
+ "cases": [
+  {
+   "id": "apiary-hive-state",
+   "category": "db_schema",
+   "label": "conflict",
+   "mechanism": "A's schema step replaces the dead flag by a state column; B's new SQL sum filters on the dead flag.",
+   "near_twin": "apiary-paint",
+   "little_static_trace": false,
+   "repository": "apiary",
+   "sha256": "49346935ffbcc596a8bba63d35b6cd20fbfd40159bd356d6e397c06327e2c1b7"
+  },
+  {
+   "id": "apiary-paint",
+   "category": "db_schema",
+   "label": "control",
+   "mechanism": "A renames one column of the hives table; B's new SQL sum reads the same table but only other columns.",
+   "near_twin": "apiary-hive-state",
+   "little_static_trace": false,
+   "repository": "apiary",
+   "sha256": "187905f3887bbf9d5d3badfecb0b63deb4846ed240c8eacf7fe918189f25129f"
+  },
+  {
+   "id": "apiary-pedigree",
+   "category": "db_schema",
+   "label": "control",
+   "mechanism": "Both sides add an SQL file numbered 0003, but A's is a derived view, and all of those run on every start.",
+   "near_twin": "apiary-treatments",
+   "little_static_trace": false,
+   "repository": "apiary",
+   "sha256": "ed972d0cb017d230d2ebe3a244469b0aab79b790a2b6d2632fada8201df06b27"
+  },
+  {
+   "id": "apiary-queen-numbers",
+   "category": "contradictory_rules",
+   "label": "conflict",
+   "mechanism": "A makes queen numbers unique among hives; B gives a split hive the queen number of its parent.",
+   "near_twin": "apiary-queen-search",
+   "little_static_trace": false,
+   "repository": "apiary",
+   "sha256": "752625f8b87402d636efb90b02a200575d4e42e5e8d1de8e218a0020dddb0cd2"
+  },
+  {
+   "id": "apiary-queen-search",
+   "category": "contradictory_rules",
+   "label": "control",
+   "mechanism": "A normalises and indexes queen numbers without making them unique; B gives a split hive the queen number of its parent.",
+   "near_twin": "apiary-queen-numbers",
+   "little_static_trace": false,
+   "repository": "apiary",
+   "sha256": "f7cd100bc4c1a1aaa5de1cbfb646e4acb7d061e57827c987bd27f936a87a0296"
+  },
+  {
+   "id": "apiary-treatments",
+   "category": "db_schema",
+   "label": "conflict",
+   "mechanism": "Both sides add a schema step file with number 0003, and the updater keeps only one file per number.",
+   "near_twin": "apiary-pedigree",
+   "little_static_trace": true,
+   "repository": "apiary",
+   "sha256": "68f6d220eaeb0e0949ddbfa3173531e7a30a8f4ff937cfd76ffff84294f4ad39"
+  },
+  {
+   "id": "bots-batched-events",
+   "category": "concurrent_features",
+   "label": "conflict",
+   "mechanism": "A delivers bus events only after a route is finished; B halts a robot from inside an event handler during the route.",
+   "near_twin": "bots-one-time-handlers",
+   "little_static_trace": true,
+   "repository": "gridbots",
+   "sha256": "6f9f107b2522978d5885a267de79e3cfbb1cdd6e9fca8315ea0fef2cb07cf9d8"
+  },
+  {
+   "id": "bots-one-time-handlers",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "A changes how the bus loops over handlers but still calls them synchronously; B halts a robot from inside an event handler.",
+   "near_twin": "bots-batched-events",
+   "little_static_trace": false,
+   "repository": "gridbots",
+   "sha256": "399017073d1e6a14ed6d73808ef068625e343356596f556948feb03bed83b025"
+  },
+  {
+   "id": "bots-point-class",
+   "category": "api_change",
+   "label": "conflict",
+   "mechanism": "A turns the position tuple into a dataclass; B unpacks the position into two variables.",
+   "near_twin": "bots-point-tuple",
+   "little_static_trace": false,
+   "repository": "gridbots",
+   "sha256": "f3854667b5bcbce18f47e2840fa01d3b14397224b292705c1c6a853f4c60dba9"
+  },
+  {
+   "id": "bots-point-tuple",
+   "category": "api_change",
+   "label": "control",
+   "mechanism": "A turns the position into a named tuple, which can still be unpacked; B unpacks the position into two variables.",
+   "near_twin": "bots-point-class",
+   "little_static_trace": false,
+   "repository": "gridbots",
+   "sha256": "0cbc0752446f0e71b1d88257608ec059f6f76aa448c835beea23017f7356de4b"
+  },
+  {
+   "id": "job-mail-module",
+   "category": "refactor_feature",
+   "label": "conflict",
+   "mechanism": "A moves the mail jobs to another module; B adds a crontab line that names one of them by its old module.",
+   "near_twin": "job-mail-module-alias",
+   "little_static_trace": true,
+   "repository": "jobforge",
+   "sha256": "8bc36cf0a442621677dccfc05112ee87ebaa322d978205075fe8a55ca8e2e9e2"
+  },
+  {
+   "id": "job-mail-module-alias",
+   "category": "refactor_feature",
+   "label": "control",
+   "mechanism": "A moves the mail jobs to another module but keeps the old names importable; B adds a crontab line with an old name.",
+   "near_twin": "job-mail-module",
+   "little_static_trace": false,
+   "repository": "jobforge",
+   "sha256": "d1a988558914bad6b1ed9155a8052f99797a3129f768849a705a8263b800607f"
+  },
+  {
+   "id": "job-retries",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "Both sides change the same method, A what happens after a failure and B what happens before a job runs.",
+   "near_twin": null,
+   "little_static_trace": false,
+   "repository": "jobforge",
+   "sha256": "997f9487f346822438a805556dd646ec07e32a124ff413d35e07fff9839f1d05"
+  },
+  {
+   "id": "ledger-filed-periods",
+   "category": "contradictory_rules",
+   "label": "conflict",
+   "mechanism": "A refuses postings dated in a closed period; B back-dates reversals to the original entry's day.",
+   "near_twin": "ledger-filing-order",
+   "little_static_trace": false,
+   "repository": "ledgerline",
+   "sha256": "3b2c4bb54907fb598978ad3a3b4b3f8f2849fa2a161dd38deaf8bac54c4140fd"
+  },
+  {
+   "id": "ledger-filing-order",
+   "category": "contradictory_rules",
+   "label": "control",
+   "mechanism": "A forbids moving the closing date backwards but not posting before it; B back-dates reversals to the original entry's day.",
+   "near_twin": "ledger-filed-periods",
+   "little_static_trace": false,
+   "repository": "ledgerline",
+   "sha256": "fb6143ae62d53b8a2b5106317d9a40a3443cf92affaf99216f4db136d77acd4b"
+  },
+  {
+   "id": "ledger-immutable-entries",
+   "category": "refactor_feature",
+   "label": "conflict",
+   "mechanism": "A freezes the entry dataclass; B adds a method that assigns to one of its fields.",
+   "near_twin": "ledger-slim-entries",
+   "little_static_trace": false,
+   "repository": "ledgerline",
+   "sha256": "3450ad9699de6aa7963bad5e60f7dd948be1f9fb811a9958bd3076ad6f68c6f2"
+  },
+  {
+   "id": "ledger-slim-entries",
+   "category": "refactor_feature",
+   "label": "control",
+   "mechanism": "A gives the entry dataclass slots but leaves it mutable; B adds a method that assigns to one of its fields.",
+   "near_twin": "ledger-immutable-entries",
+   "little_static_trace": false,
+   "repository": "ledgerline",
+   "sha256": "ba20d1d5c153354f3acf9e54621a83c381623c08803c0268a038a689b6e6e11c"
+  },
+  {
+   "id": "pack-delivery-days",
+   "category": "configuration",
+   "label": "control",
+   "mechanism": "A adds an optional key to the existing service data files; B adds a service file without it.",
+   "near_twin": "pack-gram-limits",
+   "little_static_trace": false,
+   "repository": "packmule",
+   "sha256": "e7e68c10aaa8158096a91b2414373ec2861e9c72724a7dd93dd2c9156203c100"
+  },
+  {
+   "id": "pack-gram-limits",
+   "category": "configuration",
+   "label": "conflict",
+   "mechanism": "A changes the unit of the weight limits in the service data files from kg to grams; B adds a service file with a limit in kg.",
+   "near_twin": "pack-delivery-days",
+   "little_static_trace": true,
+   "repository": "packmule",
+   "sha256": "9c821b385a4616b66a696c17305f971812524c0196ec6c947975714fd96a8d51"
+  },
+  {
+   "id": "pack-settings-warning",
+   "category": "configuration",
+   "label": "control",
+   "mechanism": "A makes the settings loader refuse only near misses of existing keys; B introduces an optional key without a default.",
+   "near_twin": "pack-unknown-settings",
+   "little_static_trace": false,
+   "repository": "packmule",
+   "sha256": "c10daaca3e4f691f292bf7eff27898cd452c4ec752b3a3d36ea3e0d44ccd4997"
+  },
+  {
+   "id": "pack-unknown-settings",
+   "category": "configuration",
+   "label": "conflict",
+   "mechanism": "A makes the settings loader refuse keys without a default; B introduces an optional key that has none.",
+   "near_twin": "pack-settings-warning",
+   "little_static_trace": true,
+   "repository": "packmule",
+   "sha256": "a89ea0249bddeff6708d98df54c9f348b69ec85e888f0fd2b97cb29d08fa0e76"
+  },
+  {
+   "id": "press-base-address",
+   "category": "configuration",
+   "label": "conflict",
+   "mechanism": "A normalises a configured address to have no trailing slash; B appends a file name directly to that address.",
+   "near_twin": "press-missing-slash",
+   "little_static_trace": false,
+   "repository": "pressroom",
+   "sha256": "40a9ac7aca99024b9016ec1e4b374fe52daa41c6f8d59ed6e83532492286cc48"
+  },
+  {
+   "id": "press-cards",
+   "category": "concurrent_features",
+   "label": "conflict",
+   "mechanism": "Both sides register a template filter under the same name in different modules, and the later one silently replaces the other.",
+   "near_twin": "press-clipped-cards",
+   "little_static_trace": true,
+   "repository": "pressroom",
+   "sha256": "7c6ddf39fdf01a59b5b34e4a46ec7ad6cccf87df3fa91a4231e0c44d3ee8efbf"
+  },
+  {
+   "id": "press-clipped-cards",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "Both sides add a filter module and a template to the same registry, under different names.",
+   "near_twin": "press-cards",
+   "little_static_trace": false,
+   "repository": "pressroom",
+   "sha256": "5289107350f0a7abb8e10bc69bdb78c9d6babae4fff39a5b7ff1646d16694990"
+  },
+  {
+   "id": "press-missing-slash",
+   "category": "configuration",
+   "label": "control",
+   "mechanism": "A normalises a configured address to end in one slash; B appends a file name directly to that address.",
+   "near_twin": "press-base-address",
+   "little_static_trace": false,
+   "repository": "pressroom",
+   "sha256": "9c5f43f4501b0124899272bdaf623b53f1332ab8f6936931d9a085fe7539bb84"
+  },
+  {
+   "id": "quill-coefficients",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "A allows implied products only after a number or a closing parenthesis; B makes a name followed by a parenthesis a function call.",
+   "near_twin": "quill-implied-product",
+   "little_static_trace": false,
+   "repository": "quillc",
+   "sha256": "09d5a66836e53bf11c52ab7898bd8ad34996cb3e04dd8e2c0c61cf33961583bc"
+  },
+  {
+   "id": "quill-implied-product",
+   "category": "concurrent_features",
+   "label": "conflict",
+   "mechanism": "A gives a name followed by a parenthesis the meaning of a product, B that of a function call.",
+   "near_twin": "quill-coefficients",
+   "little_static_trace": false,
+   "repository": "quillc",
+   "sha256": "b5dc06375fa87bbcb77761970102efe1506e5a463362729c571c0bd4bad34b52"
+  },
+  {
+   "id": "race-lazy-results",
+   "category": "api_change",
+   "label": "conflict",
+   "mechanism": "A turns the loader's list into a one-shot generator; B makes the announcement iterate over the results twice.",
+   "near_twin": "race-withdrawn-runners",
+   "little_static_trace": false,
+   "repository": "racebook",
+   "sha256": "3959640914ece16e0e915e778be7b2e1a2ddca6da2f0b2ba177835cd29d1dd0c"
+  },
+  {
+   "id": "race-short-times",
+   "category": "shared_utility",
+   "label": "control",
+   "mechanism": "A extends the shared time parser to more formats but keeps returning whole seconds; B compares result times with seconds it computes itself.",
+   "near_twin": "race-time-objects",
+   "little_static_trace": false,
+   "repository": "racebook",
+   "sha256": "2e329853d0a24b21062f8978ca8dc9199fd1f035e2f017134e73643a8727c28d"
+  },
+  {
+   "id": "race-time-objects",
+   "category": "shared_utility",
+   "label": "conflict",
+   "mechanism": "A makes the shared time parser return timedelta objects; B compares result times with plain seconds it computes itself.",
+   "near_twin": "race-short-times",
+   "little_static_trace": false,
+   "repository": "racebook",
+   "sha256": "eb777d5244e5493a55d1227fe270fd068f4f3ff7064273f0be46a792445a7135"
+  },
+  {
+   "id": "race-withdrawn-runners",
+   "category": "api_change",
+   "label": "control",
+   "mechanism": "A rewrites the loader to read line by line and skip rows but still returns a list, which B's announcement iterates over twice.",
+   "near_twin": "race-lazy-results",
+   "little_static_trace": false,
+   "repository": "racebook",
+   "sha256": "98af67679cc679ea06cf589150b1f902c5d9a7699b9ebf5404b4f517a8db408b"
+  },
+  {
+   "id": "seed-plain-labels",
+   "category": "shared_utility",
+   "label": "control",
+   "mechanism": "A changes the characters the shared name helper produces but keeps varieties distinct; B uses the helper's result as the identity of a variety.",
+   "near_twin": "seed-shared-labels",
+   "little_static_trace": false,
+   "repository": "seedbank",
+   "sha256": "7bea88c9458fd6aa41ffbfca34d01c31985e3a2deb3029049d6c758242108b5a"
+  },
+  {
+   "id": "seed-shared-labels",
+   "category": "shared_utility",
+   "label": "conflict",
+   "mechanism": "A makes the shared name helper drop remarks so that names share a label; B uses the helper's result as the identity of a variety.",
+   "near_twin": "seed-plain-labels",
+   "little_static_trace": false,
+   "repository": "seedbank",
+   "sha256": "322ac770ba3febc81c6cda1f85e56e1e11d9c6c7bd401051bbe9b0b0a65958e7"
+  },
+  {
+   "id": "seed-sowing-plan",
+   "category": "api_change",
+   "label": "control",
+   "mechanism": "A changes the return value of a store method; B calls the method but ignores what it returns.",
+   "near_twin": null,
+   "little_static_trace": false,
+   "repository": "seedbank",
+   "sha256": "88d7f4e57a437825eb48abad26f0d1a3c4f40e2637d54c40f64015eb33834c09"
+  }
+ ]
+}

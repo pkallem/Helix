@@ -1,0 +1,14 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 0c0e666..b8552e7 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -58,7 +58,8 @@ class Book:
+         """Cancel an entry by posting its opposite on the same day. `on` is the day of the correction."""
+         original = self.entry(number)
+         opposite = {line.account: str(-line.amount) for line in original.lines}
+-        return self.post(original.on, opposite, f"reversal of {number}, made {on.isoformat()}")
++        filed = self.closed_through and original.on <= self.closed_through
++        return self.post(on if filed else original.on, opposite, f"reversal of {number}, made {on.isoformat()}")
+ 
+     def balance(self, account: str) -> Decimal:
+         return sum((line.amount for e in self.entries for line in e.lines if line.account == account), Decimal(0))

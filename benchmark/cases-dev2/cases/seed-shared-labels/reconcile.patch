@@ -1,0 +1,23 @@
+diff --git a/seedbank/importer.py b/seedbank/importer.py
+index 21a6aa3..1ec7b70 100644
+--- a/seedbank/importer.py
++++ b/seedbank/importer.py
+@@ -1,12 +1,15 @@
+-from .names import slug
+ from .store import Store
+ 
+ 
++def same(name):
++    return " ".join(name.lower().split())
++
++
+ def import_file(store, path):
+-    known = {(slug(row["name"]), row["year"]): row for row in store.rows}
++    known = {(same(row["name"]), row["year"]): row for row in store.rows}
+     new = 0
+     for row in Store(path).rows:
+-        key = (slug(row["name"]), row["year"])
++        key = (same(row["name"]), row["year"])
+         if key in known:
+             known[key]["packets"] += row["packets"]
+         else:

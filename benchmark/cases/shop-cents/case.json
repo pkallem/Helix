@@ -1,0 +1,12 @@
+{
+  "id": "shop-cents",
+  "repo": "shopkit",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Integer cents in pricing",
+  "task_a": "Floating point money is biting us. Refactor shopkit/pricing.py so that `line_total` and `order_total` return integer cents instead of float dollars. `unit_price` arguments and the prices in the database stay in dollars for now. Everything that already uses these functions must keep its current output: `revenue`, `refund` and `refunded_amount` still speak dollars and the API still shows \"24.00\". Update the pricing tests.",
+  "title_b": "Free shipping",
+  "task_b": "Add shopkit/shipping.py with `shipping_cost(conn, order_id)`: orders worth 50 dollars or more ship free, everything else costs 4.95 dollars. Return dollars as a float.",
+  "why": "B compares order_total with 50 dollars; after A the same call returns cents, so a 5 dollar order ships free. No exception is raised."
+}

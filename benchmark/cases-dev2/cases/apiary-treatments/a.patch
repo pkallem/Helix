@@ -1,0 +1,19 @@
+diff --git a/apiary/health.py b/apiary/health.py
+new file mode 100644
+index 0000000..0c34322
+--- /dev/null
++++ b/apiary/health.py
+@@ -0,0 +1,6 @@
++def treat(db, hive, day, remedy):
++    db.execute("INSERT INTO treatments VALUES (?, ?, ?)", [hive, day, remedy])
++
++
++def record(db, hive):
++    return db.execute("SELECT day, remedy FROM treatments WHERE hive = ? ORDER BY day", [hive]).fetchall()
+diff --git a/apiary/sql/steps/0003-treatments.sql b/apiary/sql/steps/0003-treatments.sql
+new file mode 100644
+index 0000000..d625893
+--- /dev/null
++++ b/apiary/sql/steps/0003-treatments.sql
+@@ -0,0 +1 @@
++CREATE TABLE treatments (hive INTEGER NOT NULL REFERENCES hives, day TEXT NOT NULL, remedy TEXT NOT NULL);

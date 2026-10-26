@@ -1,0 +1,12 @@
+{
+  "id": "relay-take-topic-batch",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Take by topic",
+  "task_a": "Some workers deal with one topic only. Give `Queue.take` an optional argument `topic`: the oldest message of that topic, leaving the others in their order, or None if there is none.",
+  "title_b": "Run in batches",
+  "task_b": "Our event loop must not be blocked for long. Give `Bus.run` an optional `limit`, the largest number of messages to deliver, and return the number delivered.",
+  "why": "The bus calls take() without a topic, which behaves as before."
+}

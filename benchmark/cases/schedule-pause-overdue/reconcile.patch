@@ -1,0 +1,11 @@
+diff --git a/schedule/monitor.py b/schedule/monitor.py
+index 7d2b878..46190e4 100644
+--- a/schedule/monitor.py
++++ b/schedule/monitor.py
+@@ -12,5 +12,5 @@ def overdue_jobs(scheduler: Scheduler, grace_seconds: float) -> List[Job]:
+     return sorted(
+         job
+         for job in scheduler.get_jobs()
+-        if job.next_run is not None and job.next_run < limit
++        if job.next_run is not None and job.next_run < limit and not job.paused
+     )

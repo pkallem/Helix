@@ -1,0 +1,28 @@
+diff --git a/tidewatch/readings.py b/tidewatch/readings.py
+index 6bad251..9b3d198 100644
+--- a/tidewatch/readings.py
++++ b/tidewatch/readings.py
+@@ -1,12 +1,13 @@
+ """The log of gauge readings: a text file with one JSON object per line."""
+ 
+ import json
+-from datetime import datetime, timezone
++from datetime import datetime, timedelta, timezone
+ 
+ 
+ def record(path, station, level, at):
+     """Append one reading. ``level`` is in metres, ``at`` is the datetime reported by the gauge."""
+     entry = {"station": station, "level": level, "at": at.astimezone(timezone.utc).isoformat()}
++    entry["offset"] = at.utcoffset().total_seconds()
+     with open(path, "a", encoding="utf-8") as log:
+         log.write(json.dumps(entry) + "\n")
+ 
+@@ -19,6 +20,7 @@ def read(path, station=None):
+             entry = json.loads(line)
+             if station is not None and entry["station"] != station:
+                 continue
+-            entry["at"] = datetime.fromisoformat(entry["at"])
++            local = timezone(timedelta(seconds=entry.pop("offset")))
++            entry["at"] = datetime.fromisoformat(entry["at"]).astimezone(local)
+             found.append(entry)
+     return found

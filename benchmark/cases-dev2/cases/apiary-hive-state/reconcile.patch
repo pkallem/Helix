@@ -1,0 +1,12 @@
+diff --git a/apiary/honey.py b/apiary/honey.py
+index ef846f1..341f62c 100644
+--- a/apiary/honey.py
++++ b/apiary/honey.py
+@@ -10,6 +10,6 @@ def total(db, year):
+ def per_yard(db, year):
+     return dict(db.execute(
+         "SELECT h.yard, sum(v.kilos) FROM harvests v JOIN hives h ON h.id = v.hive"
+-        " WHERE v.year = ? AND NOT h.dead GROUP BY h.yard",
++        " WHERE v.year = ? AND h.state != 'dead' GROUP BY h.yard",
+         [year],
+     ))

@@ -1,0 +1,12 @@
+{
+  "id": "tinydb-sorted-tables",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Return table names in a stable order",
+  "task_a": "The output of `TinyDB.tables()` changes from run to run because it is a set, which makes our reports noisy. Return a sorted list of names instead. Update the existing test.",
+  "title_b": "Drop all tables except some",
+  "task_b": "Add `drop_tables_except(*names)` to TinyDB: drops every table whose name is not given and returns the set of names that were dropped. Names that do not exist are ignored. We use it to clear caches but keep user data.",
+  "why": "B subtracts a set from the result of tables(), which A turns into a list."
+}

@@ -1,0 +1,16 @@
+diff --git a/helpdesk/stale.py b/helpdesk/stale.py
+new file mode 100644
+index 0000000..c1f4b88
+--- /dev/null
++++ b/helpdesk/stale.py
+@@ -0,0 +1,10 @@
++"""Tickets nobody has dealt with."""
++
++from .tickets import list_tickets
++
++DAY = 24 * 60 * 60
++
++
++def stale_tickets(conn, days: float, now: float) -> list:
++    """Tickets still open after this many days."""
++    return [t for t in list_tickets(conn, size=1000) if t.status != "closed" and now - t.created > days * DAY]

@@ -1,0 +1,4 @@
+{
+  "a": "Use the class name as the key of the lexer cache",
+  "b": "Add find_lexer_class_for_mimetype"
+}

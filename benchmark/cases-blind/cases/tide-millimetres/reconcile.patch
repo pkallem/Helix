@@ -1,0 +1,11 @@
+diff --git a/tidewatch/display.py b/tidewatch/display.py
+index c252c26..f969bec 100644
+--- a/tidewatch/display.py
++++ b/tidewatch/display.py
+@@ -16,5 +16,6 @@ def latest(path):
+     if not lines:
+         return None
+     reading = json.loads(lines[-1])
++    reading["level"] /= 1000
+     reading["at"] = datetime.fromisoformat(reading["at"])
+     return reading

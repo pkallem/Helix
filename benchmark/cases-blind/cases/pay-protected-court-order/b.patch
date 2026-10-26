@@ -1,0 +1,26 @@
+diff --git a/payrun/deductions.py b/payrun/deductions.py
+index ba0384a..8c80593 100644
+--- a/payrun/deductions.py
++++ b/payrun/deductions.py
+@@ -41,3 +41,9 @@ def tax(pay: Pay) -> Decimal:
+ def national_insurance(pay: Pay) -> Decimal:
+     """Eight percent of the gross above the threshold."""
+     return max(pay.gross - Decimal(242), Decimal(0)) * Decimal("0.08")
++
++
++@deduction("court_order")
++def court_order(pay: Pay) -> Decimal:
++    """Has to stay the last rule: it is limited only by what the others leave."""
++    return min(pay.employee.court_order, pay.net)
+diff --git a/payrun/model.py b/payrun/model.py
+index 8796189..be8219d 100644
+--- a/payrun/model.py
++++ b/payrun/model.py
+@@ -8,6 +8,7 @@ from decimal import Decimal
+ class Employee:
+     name: str
+     rate: Decimal  # per hour
++    court_order: Decimal = Decimal(0)  # per week
+ 
+ 
+ @dataclass

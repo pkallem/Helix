@@ -1,0 +1,16 @@
+diff --git a/src/dotenv/project.py b/src/dotenv/project.py
+new file mode 100644
+index 0000000..37ff592
+--- /dev/null
++++ b/src/dotenv/project.py
+@@ -0,0 +1,10 @@
++"""Locating the project a script runs in."""
++
++import os
++
++from .main import find_dotenv
++
++
++def project_root(filename: str = ".env") -> str:
++    """Directory of the nearest file with this name, or an empty string."""
++    return os.path.dirname(find_dotenv(filename, usecwd=True))

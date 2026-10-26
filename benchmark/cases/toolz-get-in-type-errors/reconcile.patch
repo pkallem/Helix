@@ -1,0 +1,15 @@
+diff --git a/toolz/sandbox/records.py b/toolz/sandbox/records.py
+index ad54226..99e68d3 100644
+--- a/toolz/sandbox/records.py
++++ b/toolz/sandbox/records.py
+@@ -7,4 +7,9 @@ def pluck_in(keys, seqs, default=None):
+     >>> list(pluck_in(['a', 'b'], [{'a': {'b': 1}}, {}], default=0))
+     [1, 0]
+     """
+-    return (get_in(keys, record, default) for record in seqs)
++    def follow(record):
++        try:
++            return get_in(keys, record, default)
++        except TypeError:
++            return default
++    return map(follow, seqs)

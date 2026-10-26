@@ -1,0 +1,38 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 97f04e3..dd90e8a 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -488,13 +488,12 @@ def dotenv_values(
+     verbose: bool = False,
+     interpolate: bool = True,
+     encoding: Optional[str] = "utf-8",
+-) -> Dict[str, Optional[str]]:
++) -> Dict[str, str]:
+     """
+     Parse a .env file and return its content as a dict.
+ 
+-    The returned dict will have `None` values for keys without values in the .env file.
+-    For example, `foo=bar` results in `{"foo": "bar"}` whereas `foo` alone results in
+-    `{"foo": None}`
++    Keys without a value in the .env file are left out. For example, `foo=bar` results in
++    `{"foo": "bar"}` and `foo=` in `{"foo": ""}` whereas `foo` alone results in `{}`.
+ 
+     Parameters:
+         dotenv_path: Absolute or relative path to the .env file. A leading `~` is
+@@ -510,7 +509,7 @@ def dotenv_values(
+     if dotenv_path is None and stream is None:
+         dotenv_path = find_dotenv()
+ 
+-    return DotEnv(
++    values = DotEnv(
+         dotenv_path=dotenv_path,
+         stream=stream,
+         verbose=verbose,
+@@ -518,6 +517,7 @@ def dotenv_values(
+         override=True,
+         encoding=encoding,
+     ).dict()
++    return {key: value for key, value in values.items() if value is not None}
+ 
+ 
+ def _is_file_or_fifo(path: StrPath) -> bool:

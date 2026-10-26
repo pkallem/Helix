@@ -1,0 +1,18 @@
+diff --git a/helpdesk/board.py b/helpdesk/board.py
+new file mode 100644
+index 0000000..1638bbf
+--- /dev/null
++++ b/helpdesk/board.py
+@@ -0,0 +1,12 @@
++"""The tickets as a board with columns."""
++
++from .models import STATUSES
++from .tickets import list_tickets
++
++
++def board(conn) -> dict:
++    """Titles per status."""
++    columns = {status: [] for status in STATUSES}
++    for t in list_tickets(conn, size=1000):
++        columns[t.status].append(t.title)
++    return columns

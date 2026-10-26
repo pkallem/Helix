@@ -1,0 +1,16 @@
+diff --git a/apiary/honey.py b/apiary/honey.py
+index a99f0ca..ef846f1 100644
+--- a/apiary/honey.py
++++ b/apiary/honey.py
+@@ -5,3 +5,11 @@ def record_harvest(db, hive, year, kilos):
+ def total(db, year):
+     row = db.execute("SELECT kilos FROM yearly WHERE year = ?", [year]).fetchone()
+     return row[0] if row else 0
++
++
++def per_yard(db, year):
++    return dict(db.execute(
++        "SELECT h.yard, sum(v.kilos) FROM harvests v JOIN hives h ON h.id = v.hive"
++        " WHERE v.year = ? AND NOT h.dead GROUP BY h.yard",
++        [year],
++    ))

@@ -1,0 +1,4 @@
+{
+  "a": "Accept the full name of a lexer in a vim modeline",
+  "b": "Raise ClassNotFound in find_lexer_class if there is no such lexer"
+}

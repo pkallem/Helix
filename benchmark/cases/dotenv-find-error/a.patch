@@ -1,0 +1,13 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 97f04e3..a85e222 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -426,7 +426,7 @@ def find_dotenv(
+             return check_path
+ 
+     if raise_error_if_not_found:
+-        raise IOError("File not found")
++        raise FileNotFoundError(f"{filename} not found in {path} or above")
+ 
+     return ""
+ 

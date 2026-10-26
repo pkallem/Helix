@@ -1,0 +1,95 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index 181324e4..d0070c66 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -29,6 +29,7 @@ COMPAT = {
+ __all__ = ['get_lexer_by_name', 'get_lexer_for_filename', 'find_lexer_class',
+            'guess_lexer', 'load_lexer_from_file'] + list(LEXERS) + list(COMPAT)
+ 
++# loaded lexer classes by class name, like the keys of LEXERS
+ _lexer_cache = {}
+ _pattern_cache = {}
+ 
+@@ -45,7 +46,7 @@ def _fn_matches(fn, glob):
+ def _filename_pattern_index():
+     """Group built-in patterns by the literal text after their last dot."""
+     index = {None: []}
+-    for module, name, _, patterns, _ in LEXERS.values():
++    for name, (module, _, _, patterns, _) in LEXERS.items():
+         for pattern in patterns:
+             suffix = pattern.rpartition('.')[-1]
+             # A dot inside a character class need not match a literal dot.
+@@ -61,7 +62,7 @@ def _load_lexers(module_name):
+     mod = __import__(module_name, None, None, ['__all__'])
+     for lexer_name in mod.__all__:
+         cls = getattr(mod, lexer_name)
+-        _lexer_cache[cls.name] = cls
++        _lexer_cache[lexer_name] = cls
+ 
+ 
+ def get_all_lexers(plugins=True):
+@@ -83,13 +84,12 @@ def find_lexer_class(name):
+     Return the `Lexer` subclass that with the *name* attribute as given by
+     the *name* argument.
+     """
+-    if name in _lexer_cache:
+-        return _lexer_cache[name]
+     # lookup builtin lexers
+-    for module_name, lname, aliases, _, _ in LEXERS.values():
++    for class_name, (module_name, lname, _, _, _) in LEXERS.items():
+         if name == lname:
+-            _load_lexers(module_name)
+-            return _lexer_cache[name]
++            if class_name not in _lexer_cache:
++                _load_lexers(module_name)
++            return _lexer_cache[class_name]
+     # continue with lexers from setuptools entrypoints
+     for cls in find_plugin_lexers():
+         if cls.name == name:
+@@ -111,7 +111,7 @@ def find_lexer_class_by_name(_alias):
+     if not _alias:
+         raise ClassNotFound(f'no lexer for alias {_alias!r} found')
+     # lookup builtin lexers
+-    for module_name, name, aliases, _, _ in LEXERS.values():
++    for name, (module_name, _, aliases, _, _) in LEXERS.items():
+         if _alias.lower() in aliases:
+             if name not in _lexer_cache:
+                 _load_lexers(module_name)
+@@ -136,7 +136,7 @@ def get_lexer_by_name(_alias, **options):
+         raise ClassNotFound(f'no lexer for alias {_alias!r} found')
+ 
+     # lookup builtin lexers
+-    for module_name, name, aliases, _, _ in LEXERS.values():
++    for name, (module_name, _, aliases, _, _) in LEXERS.items():
+         if _alias.lower() in aliases:
+             if name not in _lexer_cache:
+                 _load_lexers(module_name)
+@@ -243,7 +243,7 @@ def get_lexer_for_mimetype(_mime, **options):
+     """
+     # the MIME types of lexers are lowercase
+     mime = _mime.lower() if isinstance(_mime, str) else _mime
+-    for modname, name, _, _, mimetypes in LEXERS.values():
++    for name, (modname, _, _, _, mimetypes) in LEXERS.items():
+         if mime in mimetypes:
+             if name not in _lexer_cache:
+                 _load_lexers(modname)
+@@ -256,8 +256,8 @@ def get_lexer_for_mimetype(_mime, **options):
+ 
+ def _iter_lexerclasses(plugins=True):
+     """Return an iterator over all lexer classes."""
+-    for key in sorted(LEXERS):
+-        module_name, name = LEXERS[key][:2]
++    for name in sorted(LEXERS):
++        module_name = LEXERS[name][0]
+         if name not in _lexer_cache:
+             _load_lexers(module_name)
+         yield _lexer_cache[name]
+@@ -360,7 +360,7 @@ def __getattr__(name):
+     info = LEXERS.get(name)
+     if info:
+         _load_lexers(info[0])
+-        cls = _lexer_cache[info[1]]
++        cls = _lexer_cache[name]
+         globals()[name] = cls
+         return cls
+     if name in COMPAT:

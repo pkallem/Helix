@@ -1,0 +1,12 @@
+{
+  "id": "seed-shared-labels",
+  "repo": "seedbank",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "One label per variety",
+  "task_a": "We print one label per variety, and a remark in parentheses does not make another variety: `Basil` and `Basil (organic)` should share the label `basil.txt`. Let `slug` leave out everything in parentheses.",
+  "title_b": "Import from other gardens",
+  "task_b": "Other gardens send us lists of seeds in the format of our own file. Add `seedbank/importer.py` with `import_file(store, path)`: packets of a variety and year we already have are added to that row, whatever the case and spacing of the name, and everything else becomes a new row. Return the number of new rows.",
+  "why": "The importer takes two names with the same slug for the same seeds, and the slug no longer tells organic seeds from others."
+}

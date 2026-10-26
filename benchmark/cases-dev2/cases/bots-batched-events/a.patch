@@ -1,0 +1,60 @@
+diff --git a/gridbots/bus.py b/gridbots/bus.py
+index 9e6df2a..dc8e560 100644
+--- a/gridbots/bus.py
++++ b/gridbots/bus.py
+@@ -1,9 +1,11 @@
+ from collections import defaultdict
++from contextlib import contextmanager
+ 
+ 
+ class Bus:
+     def __init__(self):
+         self._handlers = defaultdict(list)
++        self._held = None
+ 
+     def on(self, topic, handler):
+         self._handlers[topic].append(handler)
+@@ -11,6 +13,23 @@ class Bus:
+     def off(self, topic, handler):
+         self._handlers[topic].remove(handler)
+ 
++    @contextmanager
++    def hold(self):
++        """Keep events back until the end of the block."""
++        if self._held is not None:  # inside another hold
++            yield
++            return
++        self._held = []
++        try:
++            yield
++        finally:
++            events, self._held = self._held, None
++            for topic, data in events:
++                self.emit(topic, **data)
++
+     def emit(self, topic, **data):
++        if self._held is not None:
++            self._held.append((topic, data))
++            return
+         for handler in self._handlers[topic]:
+             handler(**data)
+diff --git a/gridbots/robot.py b/gridbots/robot.py
+index df16248..bc24af2 100644
+--- a/gridbots/robot.py
++++ b/gridbots/robot.py
+@@ -19,9 +19,10 @@ class Robot:
+     def run(self, route):
+         """Follow a route such as "NNE". Returns the number of steps taken."""
+         steps = 0
+-        for heading in route:
+-            if self.halted:
+-                break
+-            self.move(heading)
+-            steps += 1
++        with self.bus.hold():
++            for heading in route:
++                if self.halted:
++                    break
++                self.move(heading)
++                steps += 1
+         return steps

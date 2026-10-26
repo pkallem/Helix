@@ -1,0 +1,25 @@
+diff --git a/tinydb/paging.py b/tinydb/paging.py
+new file mode 100644
+index 0000000..0bea10c
+--- /dev/null
++++ b/tinydb/paging.py
+@@ -0,0 +1,19 @@
++"""
++Reading search results page by page.
++"""
++
++from .queries import QueryLike
++from .table import Document, Table
++
++
++def paginate(table: Table, cond: QueryLike, page: int, size: int) -> list[Document]:
++    """
++    Get one page of the documents matching ``cond``, ordered by document ID.
++
++    :param page: number of the page, starting at 1
++    :param size: documents per page
++    """
++    if page < 1 or size < 1:
++        raise ValueError('page and size must be at least 1')
++    docs = sorted(table.search(cond), key=lambda doc: doc.doc_id)
++    return docs[(page - 1) * size:page * size]

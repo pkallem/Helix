@@ -1,0 +1,12 @@
+{
+  "id": "seed-sowing-plan",
+  "repo": "seedbank",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Tell when a variety runs low",
+  "task_a": "`Store.take` should return more than a number. Let it return a named tuple `Taken(left, low)`, where `low` is true if fewer than 3 packets are left, and let `seedbank take` print `2 left, order more` in that case.",
+  "title_b": "Sowing plan",
+  "task_b": "Add a command `seedbank sow PLAN` which takes everything on a sowing plan out of the drawer. The plan is a text file with lines such as `2 Tomato Roma`. Print `sown: Tomato Roma` for each. If something is missing nothing at all may be taken; the error is reported as for `take`.",
+  "why": "take returns something else, but the new command calls it for its effect and its errors only."
+}

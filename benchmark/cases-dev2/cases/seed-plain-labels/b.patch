@@ -1,0 +1,22 @@
+diff --git a/seedbank/importer.py b/seedbank/importer.py
+new file mode 100644
+index 0000000..21a6aa3
+--- /dev/null
++++ b/seedbank/importer.py
+@@ -0,0 +1,16 @@
++from .names import slug
++from .store import Store
++
++
++def import_file(store, path):
++    known = {(slug(row["name"]), row["year"]): row for row in store.rows}
++    new = 0
++    for row in Store(path).rows:
++        key = (slug(row["name"]), row["year"])
++        if key in known:
++            known[key]["packets"] += row["packets"]
++        else:
++            store.add(row["name"], row["packets"], row["year"])
++            known[key] = store.rows[-1]
++            new += 1
++    return new

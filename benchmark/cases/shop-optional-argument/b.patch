@@ -1,0 +1,20 @@
+diff --git a/shopkit/profile.py b/shopkit/profile.py
+new file mode 100644
+index 0000000..123740c
+--- /dev/null
++++ b/shopkit/profile.py
+@@ -0,0 +1,14 @@
++"""Changes customers make to their own account."""
++
++from .customers import Customer, find_customer, normalize_email
++
++
++def change_email(conn, old: str, new: str) -> Customer:
++    customer = find_customer(conn, old)
++    if customer is None:
++        raise ValueError(f"no customer with email {old}")
++    if find_customer(conn, new) is not None:
++        raise ValueError(f"{new} is already in use")
++    customer.email = normalize_email(new)
++    conn.execute("UPDATE customers SET email = ? WHERE id = ?", (customer.email, customer.id))
++    return customer

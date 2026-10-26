@@ -1,0 +1,35 @@
+diff --git a/apiary/hives.py b/apiary/hives.py
+index bdb5311..804027f 100644
+--- a/apiary/hives.py
++++ b/apiary/hives.py
+@@ -18,7 +18,11 @@ def queen_of(db, hive):
+ 
+ 
+ def mark_dead(db, hive):
+-    db.execute("UPDATE hives SET dead = 1 WHERE id = ?", [hive])
++    db.execute("UPDATE hives SET state = 'dead' WHERE id = ?", [hive])
++
++
++def mark_sold(db, hive):
++    db.execute("UPDATE hives SET state = 'sold' WHERE id = ?", [hive])
+ 
+ 
+ def living(db, yard):
+diff --git a/apiary/sql/derived/0001-living.sql b/apiary/sql/derived/0001-living.sql
+index 1a49034..846eb1a 100644
+--- a/apiary/sql/derived/0001-living.sql
++++ b/apiary/sql/derived/0001-living.sql
+@@ -1,2 +1,2 @@
+ DROP VIEW IF EXISTS living;
+-CREATE VIEW living AS SELECT id, name, yard FROM hives WHERE dead = 0;
++CREATE VIEW living AS SELECT id, name, yard FROM hives WHERE state = 'kept';
+diff --git a/apiary/sql/steps/0003-state.sql b/apiary/sql/steps/0003-state.sql
+new file mode 100644
+index 0000000..7a81583
+--- /dev/null
++++ b/apiary/sql/steps/0003-state.sql
+@@ -0,0 +1,4 @@
++DROP VIEW IF EXISTS living;
++ALTER TABLE hives ADD COLUMN state TEXT NOT NULL DEFAULT 'kept';
++UPDATE hives SET state = 'dead' WHERE dead;
++ALTER TABLE hives DROP COLUMN dead;

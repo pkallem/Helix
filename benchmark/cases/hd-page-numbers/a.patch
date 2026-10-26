@@ -1,0 +1,20 @@
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..d4ff9d4 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -32,10 +32,12 @@ def get_ticket(conn, ticket_id: int) -> Ticket:
+     return _ticket(row)
+ 
+ 
+-def list_tickets(conn, page: int = 0, size: int = 20) -> list:
+-    """One page of tickets, oldest first. The first page is 0."""
++def list_tickets(conn, page: int = 1, size: int = 20) -> list:
++    """One page of tickets, oldest first. The first page is 1."""
++    if page < 1:
++        raise ValueError("pages are numbered from 1")
+     rows = conn.execute(
+-        "SELECT * FROM tickets ORDER BY created, id LIMIT ? OFFSET ?", (size, page * size)
++        "SELECT * FROM tickets ORDER BY created, id LIMIT ? OFFSET ?", (size, (page - 1) * size)
+     )
+     return [_ticket(r) for r in rows]
+ 

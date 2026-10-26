@@ -1,0 +1,91 @@
+{
+  "shopkit": {
+    "kind": "synthetic",
+    "path": "repos/shopkit",
+    "license": "Apache-2.0",
+    "package": "shopkit"
+  },
+  "tinydb": {
+    "kind": "git",
+    "url": "https://github.com/msiemens/tinydb",
+    "commit": "378f4af53c4f02fa70228fc21e2658fc2ec7c2db",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "package": "tinydb",
+    "remove": [
+      "docs",
+      "artwork",
+      "uv.lock"
+    ],
+    "pytest_ini": "[pytest]\ntestpaths = tests\npythonpath = .\n",
+    "prep_note": "pytest.ini replaced: the original needs pytest-cov."
+  },
+  "cachetools": {
+    "kind": "git",
+    "url": "https://github.com/tkem/cachetools",
+    "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+    "license": "MIT",
+    "license_file": "LICENSE",
+    "package": "src/cachetools",
+    "remove": [
+      "docs",
+      "AGENTS.md"
+    ],
+    "pytest_ini": "[pytest]\ntestpaths = tests\npythonpath = src\n",
+    "prep_note": "pytest.ini added so that the src layout runs without installing."
+  },
+  "python-dotenv": {
+    "kind": "git",
+    "url": "https://github.com/theskumar/python-dotenv",
+    "commit": "3343253353f8a1a3acef6b2563c8f9a5d3206a4c",
+    "license": "BSD-3-Clause",
+    "license_file": "LICENSE",
+    "package": "src/dotenv",
+    "remove": [
+      "docs",
+      "tests/test_cli.py",
+      "tests/test_zip_imports.py",
+      "tests/test_ipython.py"
+    ],
+    "pytest_ini": "[pytest]\ntestpaths = tests\npythonpath = src\naddopts = --deselect tests/test_main.py::test_load_dotenv_in_current_dir\n",
+    "prep_note": "Tests that need the package installed, IPython or a zip import are removed; one that starts an interpreter without the package on its path is deselected."
+  },
+  "schedule": {
+    "kind": "git",
+    "url": "https://github.com/dbader/schedule",
+    "commit": "82a43db1b938d8fdf60103bd41f329e06c8d3651",
+    "license": "MIT",
+    "license_file": "LICENSE.txt",
+    "package": "schedule",
+    "remove": [
+      "docs"
+    ],
+    "pytest_ini": "[pytest]\ntestpaths = test_schedule.py tests\npythonpath = .\n",
+    "prep_note": "pytest.ini added. Time zone tests skip because pytz is not installed."
+  },
+  "helpdesk": {
+    "kind": "synthetic",
+    "path": "repos/helpdesk",
+    "license": "Apache-2.0",
+    "package": "helpdesk"
+  },
+  "toolz": {
+    "kind": "git",
+    "url": "https://github.com/pytoolz/toolz",
+    "commit": "451af60dec590a6010e2babdbf391ea8f815122f",
+    "license": "BSD-3-Clause",
+    "license_file": "LICENSE.txt",
+    "package": "toolz",
+    "remove": [
+      "doc",
+      "bench",
+      "examples",
+      "release-notes",
+      "tlz",
+      "toolz/tests/test_tlz.py",
+      "toolz/tests/test_package.py"
+    ],
+    "pytest_ini": "[pytest]\ntestpaths = toolz tests\npythonpath = .\n",
+    "prep_note": "The tlz alias package, its test and the test that needs an installed distribution are removed."
+  }
+}

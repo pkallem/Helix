@@ -1,0 +1,12 @@
+{
+  "id": "apiary-queen-numbers",
+  "repo": "apiary",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "A queen is in one hive",
+  "task_a": "Mistyped queen numbers have ruined our breeding records. A queen can be in one hive only: let the database refuse a second hive with the same queen number, and let `add_hive` raise `QueenTaken` (a ValueError, in hives.py) then. Any number of hives can be without one.",
+  "title_b": "Splitting a hive",
+  "task_b": "In spring we split strong hives. Add `split(db, hive, name)` to hives.py: a new hive in the same yard, with `split_from` set, which returns its id. We breed by line, so the new colony is recorded under the queen number of the hive it came from.",
+  "why": "One rule allows a queen number in a single hive, the other records a split colony under the number of the hive it came from."
+}

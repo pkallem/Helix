@@ -1,0 +1,13 @@
+diff --git a/inflection/__init__.py b/inflection/__init__.py
+index cb17933..deaed8a 100644
+--- a/inflection/__init__.py
++++ b/inflection/__init__.py
+@@ -160,6 +160,8 @@ def add_irregular(singular: str, plural: str) -> None:
+ 
+     """
+     _irregular(singular, plural)
++    pluralize.cache_clear()
++    singularize.cache_clear()
+ 
+ 
+ def camelize(string: str, uppercase_first_letter: bool = True) -> str:

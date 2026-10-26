@@ -1,0 +1,12 @@
+{
+  "id": "blinker-group-veto",
+  "repo": "blinker",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Call every receiver even if one fails",
+  "task_a": "If a receiver raises, the remaining receivers are not called, and which ones miss out depends on the order. `Signal.send` should call all of them and then raise an ExceptionGroup with everything that was raised. We only support Python 3.11 and newer. `send_async` stays as it is.",
+  "title_b": "Let receivers veto",
+  "task_b": "Add an exception `Veto` to blinker (also exported from the package) and a method `Signal.permits(sender, **kwargs)`. It sends the signal and returns False if a receiver raises Veto and True otherwise. Other exceptions propagate.",
+  "why": "permits() catches Veto, but on the merge send() raises an ExceptionGroup that contains the Veto, so the veto reaches the caller as an error."
+}

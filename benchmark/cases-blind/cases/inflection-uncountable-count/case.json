@@ -1,0 +1,12 @@
+{
+  "id": "inflection-uncountable-count",
+  "repo": "inflection",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Public function for uncountable words",
+  "task_a": "Add `add_uncountable(*words)`, after which `pluralize` and `singularize` leave these words alone, whatever their case.",
+  "title_b": "Counted nouns",
+  "task_b": "Add `count_noun(number, noun)`, which returns the number followed by the noun in the right form: `1 post`, `2 posts`, `0 posts`, `-1 post`.",
+  "why": "count_noun() calls pluralize(), which looks at the current set of uncountable words every time."
+}

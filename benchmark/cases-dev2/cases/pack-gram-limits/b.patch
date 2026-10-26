@@ -1,0 +1,36 @@
+diff --git a/packmule/quotes.py b/packmule/quotes.py
+index 8c9a6b2..4949aeb 100644
+--- a/packmule/quotes.py
++++ b/packmule/quotes.py
+@@ -1,4 +1,4 @@
+-from .services import accepts, load_service
++from .services import accepts, load_service, service_codes
+ 
+ 
+ class NotAccepted(Exception):
+@@ -13,3 +13,13 @@ def quote(parcel, code, settings):
+     price = service["base"] + service["per_kg"] * parcel.billable_kg(settings["volumetric_divisor"])
+     price *= 1 + settings["fuel_percent"] / 100
+     return round(price, 2)
++
++
++def cheapest(parcel, settings):
++    prices = {}
++    for code in service_codes():
++        if accepts(load_service(code), parcel):
++            prices[code] = quote(parcel, code, settings)
++    if not prices:
++        raise NotAccepted("no service takes this parcel")
++    return min(prices, key=prices.get)
+diff --git a/packmule/services/locker.json b/packmule/services/locker.json
+new file mode 100644
+index 0000000..03a40a7
+--- /dev/null
++++ b/packmule/services/locker.json
+@@ -0,0 +1,6 @@
++{
++  "name": "Locker",
++  "base": 2.5,
++  "per_kg": 0.4,
++  "max_weight": 10
++}

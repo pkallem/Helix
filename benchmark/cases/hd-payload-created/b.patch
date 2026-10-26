@@ -1,0 +1,16 @@
+diff --git a/helpdesk/workload.py b/helpdesk/workload.py
+new file mode 100644
+index 0000000..1f446ba
+--- /dev/null
++++ b/helpdesk/workload.py
+@@ -0,0 +1,10 @@
++"""How many tickets everybody has. Works on API payloads."""
++
++
++def workload(payloads: list) -> dict:
++    """Open work per assignee; None stands for unassigned."""
++    counts = {}
++    for p in payloads:
++        if p["status"] != "closed":
++            counts[p["assignee"]] = counts.get(p["assignee"], 0) + 1
++    return counts

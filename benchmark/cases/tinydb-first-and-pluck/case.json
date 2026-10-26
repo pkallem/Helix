@@ -1,0 +1,12 @@
+{
+  "id": "tinydb-first-and-pluck",
+  "repo": "tinydb",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Table.first",
+  "task_a": "Add a method `first(cond=None)` to `Table` in tinydb/table.py: the matching document with the lowest doc_id, or None. Without a condition, the lowest doc_id of the whole table.",
+  "title_b": "Table.pluck",
+  "task_b": "Add a method `pluck(field, cond=None)` to `Table` in tinydb/table.py that returns the list of values of one field for all matching documents (all documents without a condition). Documents that do not have the field are skipped.",
+  "why": "Two additive methods in one file."
+}

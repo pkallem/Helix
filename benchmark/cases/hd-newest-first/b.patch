@@ -1,0 +1,16 @@
+diff --git a/helpdesk/queue.py b/helpdesk/queue.py
+new file mode 100644
+index 0000000..1ca786f
+--- /dev/null
++++ b/helpdesk/queue.py
+@@ -0,0 +1,10 @@
++"""What to work on next."""
++
++from .tickets import list_tickets
++
++
++def next_ticket(conn):
++    """The open, unassigned ticket that has waited longest; urgent ones first."""
++    waiting = [t for t in list_tickets(conn, size=1000) if t.status == "open" and t.assignee is None]
++    waiting.sort(key=lambda t: not t.urgent)  # the sort is stable
++    return waiting[0] if waiting else None

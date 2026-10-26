@@ -1,0 +1,7 @@
+dotenv-bare-keys             conflict risk 0.52 pairs [True] tests 78 failing 1 all-but-failing: ['always', 'lines', 'pair', 'exposed']
+schedule-clear-count         control  risk 0.00 pairs [] tests 84 failing 0 all-but-failing: ['always', 'lines', 'pair', 'within', 'exposed']
+schedule-unknown-tag         conflict risk 0.28 pairs [False] tests 83 failing 1 all-but-failing: ['always']
+shop-cents                   conflict risk 0.52 pairs [True] tests 24 failing 2 all-but-failing: ['always', 'pair', 'exposed']
+shop-customer-lookup         conflict risk 0.43 pairs [True] tests 23 failing 1 all-but-failing: ['always', 'pair']
+shop-phone-column            control  risk 0.00 pairs [] tests 21 failing 0 all-but-failing: ['always', 'lines', 'pair', 'within', 'exposed']
+shop-session-ttl             conflict risk 0.43 pairs [None] tests 23 failing 1 all-but-failing: ['always']

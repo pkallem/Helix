@@ -1,0 +1,12 @@
+{
+  "id": "race-short-times",
+  "repo": "racebook",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Times under an hour and tenths",
+  "task_a": "The new timing mats write `41:05` for times under an hour, and add tenths: `1:02:30.4`. Let `parse_time` read both. Road races are timed in whole seconds, and a started second counts, so `41:05.1` is 41:06.",
+  "title_b": "Time limits",
+  "task_b": "Some races close the road after a while. Add `racebook/limits.py` with `load_limits(path)`, which reads lines such as `marathon 5:30:00` or `10k 1:15` (hours and minutes will do) into a dictionary by race, and `within_limit(results, limit)`, the runners who finished in that time or less, in the order given.",
+  "why": "parse_time reads more formats but still returns whole seconds, which the limits are in too."
+}

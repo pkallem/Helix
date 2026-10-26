@@ -1,0 +1,12 @@
+{
+  "id": "bots-one-time-handlers",
+  "repo": "gridbots",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "title_a": "One-time handlers",
+  "task_a": "Add `Bus.once(topic, handler)`: the handler is called for the next event only. A handler that unsubscribes itself while an event is delivered currently makes the bus skip the handler after it; fix that as well.",
+  "title_b": "Fence",
+  "task_b": "Robots drive off the edge of the warehouse floor. Add `gridbots/fence.py` with a class `Fence(bus, width, height)` that listens for moves and halts a robot as soon as it has left the floor, whose cells are (0, 0) to (width - 1, height - 1). `Fence.escaped` is the list of the names of the robots it halted.",
+  "why": "The bus goes over a copy of its handlers but still calls them at once, so the fence can stop a robot on the spot."
+}

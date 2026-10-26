@@ -1,0 +1,37 @@
+diff --git a/payrun/deductions.py b/payrun/deductions.py
+index ba0384a..463f719 100644
+--- a/payrun/deductions.py
++++ b/payrun/deductions.py
+@@ -26,13 +26,18 @@ def pension(pay: Pay) -> Decimal:
+     return basis * rate
+ 
+ 
++@deduction("union_dues")
++def union_dues(pay: Pay) -> Decimal:
++    return pay.employee.union_dues
++
++
+ TAX_FREE = Decimal(240)
+ 
+ 
+ @deduction("tax")
+ def tax(pay: Pay) -> Decimal:
+-    """Twenty percent of the gross above the weekly allowance; pension contributions are not taxed."""
+-    exempt = pay.taken.get("pension", Decimal(0))
++    """Twenty percent of the gross above the weekly allowance; pension and union dues are not taxed."""
++    exempt = pay.taken.get("pension", Decimal(0)) + pay.taken.get("union_dues", Decimal(0))
+     taxable = pay.gross - exempt - TAX_FREE
+     return max(taxable, Decimal(0)) * Decimal("0.20")
+ 
+diff --git a/payrun/model.py b/payrun/model.py
+index 8796189..c7688e4 100644
+--- a/payrun/model.py
++++ b/payrun/model.py
+@@ -8,6 +8,7 @@ from decimal import Decimal
+ class Employee:
+     name: str
+     rate: Decimal  # per hour
++    union_dues: Decimal = Decimal(0)  # per week
+ 
+ 
+ @dataclass

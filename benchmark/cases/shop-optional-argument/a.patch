@@ -1,0 +1,33 @@
+diff --git a/shopkit/customers.py b/shopkit/customers.py
+index b42be86..437f81c 100644
+--- a/shopkit/customers.py
++++ b/shopkit/customers.py
+@@ -21,12 +21,12 @@ def add_customer(conn, email: str, name: str) -> Customer:
+     return Customer(cur.lastrowid, normalize_email(email), name)
+ 
+ 
+-def find_customer(conn, email: str):
++def find_customer(conn, email: str, *, include_closed: bool = True):
+     """Look a customer up by email. Returns None when there is no such customer."""
+     row = conn.execute(
+-        "SELECT id, email, name FROM customers WHERE email = ?", (normalize_email(email),)
++        "SELECT id, email, name, closed FROM customers WHERE email = ?", (normalize_email(email),)
+     ).fetchone()
+-    if row is None:
++    if row is None or (row["closed"] and not include_closed):
+         return None
+     return Customer(row["id"], row["email"], row["name"])
+ 
+diff --git a/shopkit/sessions.py b/shopkit/sessions.py
+index a0b191f..13fe4af 100644
+--- a/shopkit/sessions.py
++++ b/shopkit/sessions.py
+@@ -14,7 +14,7 @@ class SessionStore:
+         self._sessions = {}
+ 
+     def login(self, conn, email: str, now: float | None = None) -> str:
+-        customer = find_customer(conn, email)
++        customer = find_customer(conn, email, include_closed=False)
+         if customer is None:
+             raise AuthError(f"unknown customer {email}")
+         now = time.time() if now is None else now

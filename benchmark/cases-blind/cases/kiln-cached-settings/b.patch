@@ -1,0 +1,20 @@
+diff --git a/kiln/main.py b/kiln/main.py
+index d06fcf6..7c3ac4a 100644
+--- a/kiln/main.py
++++ b/kiln/main.py
+@@ -2,9 +2,13 @@ from .config import load
+ from .runner import Runner
+ 
+ 
+-def build(recipe, path, task):
+-    """Load the settings at ``path``, run one task and return the names of the tasks that ran."""
++def build(recipe, path, task, settings=()):
++    """Load the settings at ``path``, run one task and return the names of the tasks that ran.
++
++    ``settings`` are strings ``key=value`` that override the file for this run.
++    """
+     config = load(path)
++    config.update(s.split("=", 1) for s in settings)
+     runner = Runner(recipe, config)
+     runner.run(task)
+     return runner.done

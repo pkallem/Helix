@@ -1,0 +1,11 @@
+diff --git a/src/dotenv/redact.py b/src/dotenv/redact.py
+index 7ea5726..8f70899 100644
+--- a/src/dotenv/redact.py
++++ b/src/dotenv/redact.py
+@@ -12,5 +12,5 @@ def blank_keys(dotenv_path: StrPath, keys: Iterable[str]) -> List[str]:
+     present = dotenv_values(dotenv_path, interpolate=False)
+     blanked = [key for key in keys if key in present]
+     for key in blanked:
+-        set_key(dotenv_path, key, "")
++        set_key(dotenv_path, key, "", allow_empty=True)
+     return blanked

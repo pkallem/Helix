@@ -1,0 +1,28 @@
+diff --git a/relay/bus.py b/relay/bus.py
+index 975fbba..5be629c 100644
+--- a/relay/bus.py
++++ b/relay/bus.py
+@@ -33,7 +33,7 @@ class Bus:
+         except Exception as error:
+             message["attempts"] = message.get("attempts", 0) + 1
+             if message["attempts"] < ATTEMPTS:
+-                self.queue.put(message)
++                self.queue.put_back(message)
+             else:
+                 self.failed.append((message, error))
+         return True
+diff --git a/relay/queue.py b/relay/queue.py
+index 6871cc7..b663b01 100644
+--- a/relay/queue.py
++++ b/relay/queue.py
+@@ -14,6 +14,10 @@ class Queue:
+         self._seen.add(message["id"])
+         self._messages.append(message)
+ 
++    def put_back(self, message: dict) -> None:
++        """Queue a message again that was taken before."""
++        self._messages.append(message)
++
+     def take(self) -> dict | None:
+         """Remove and return the next message, or None if there is none."""
+         if not self._messages:

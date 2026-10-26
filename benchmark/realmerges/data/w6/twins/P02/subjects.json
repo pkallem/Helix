@@ -1,0 +1,4 @@
+{
+  "a": "Find the interpreter after variable assignments in env -S shebangs",
+  "b": "Add shebang_variables_from_file"
+}

@@ -1,0 +1,21 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index 181324e4..e747644b 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -82,6 +82,8 @@ def find_lexer_class(name):
+     """
+     Return the `Lexer` subclass that with the *name* attribute as given by
+     the *name* argument.
++
++    Will raise :exc:`pygments.util.ClassNotFound` if there is no such lexer.
+     """
+     if name in _lexer_cache:
+         return _lexer_cache[name]
+@@ -94,6 +96,7 @@ def find_lexer_class(name):
+     for cls in find_plugin_lexers():
+         if cls.name == name:
+             return cls
++    raise ClassNotFound(f'no lexer with name {name!r} found')
+ 
+ 
+ def find_lexer_class_by_name(_alias):

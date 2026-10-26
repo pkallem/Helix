@@ -1,0 +1,20 @@
+diff --git a/clinicq/tidy.py b/clinicq/tidy.py
+new file mode 100644
+index 0000000..055c536
+--- /dev/null
++++ b/clinicq/tidy.py
+@@ -0,0 +1,14 @@
++"""Clean-up of data that was typed in by hand."""
++
++import re
++
++
++def tidy_phones(desk):
++    """Reduce phone numbers to digits and a leading +. Returns the number of patients changed."""
++    changed = 0
++    for pid, phone in desk.conn.execute("SELECT id, phone FROM patients WHERE phone IS NOT NULL").fetchall():
++        tidy = ("+" if phone.strip().startswith("+") else "") + re.sub(r"\D", "", phone)
++        if tidy != phone:
++            desk.update_phone(pid, tidy)
++            changed += 1
++    return changed

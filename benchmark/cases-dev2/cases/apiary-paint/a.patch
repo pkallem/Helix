@@ -1,0 +1,48 @@
+diff --git a/apiary/hives.py b/apiary/hives.py
+index bdb5311..96e5ca3 100644
+--- a/apiary/hives.py
++++ b/apiary/hives.py
+@@ -1,16 +1,16 @@
+ """Functions on the hives. All take the database first."""
+ 
+ 
+-def add_hive(db, name, yard, queen=None, split_from=None, colour="white"):
++def add_hive(db, name, yard, queen=None, split_from=None, paint="white"):
+     cursor = db.execute(
+-        "INSERT INTO hives (name, yard, queen, split_from, colour) VALUES (?, ?, ?, ?, ?)",
+-        [name, yard, queen, split_from, colour],
++        "INSERT INTO hives (name, yard, queen, split_from, paint) VALUES (?, ?, ?, ?, ?)",
++        [name, yard, queen, split_from, paint],
+     )
+     return cursor.lastrowid
+ 
+ 
+-def colour_of(db, hive):
+-    return db.execute("SELECT colour FROM hives WHERE id = ?", [hive]).fetchone()[0]
++def paint_of(db, hive):
++    return db.execute("SELECT paint FROM hives WHERE id = ?", [hive]).fetchone()[0]
+ 
+ 
+ def queen_of(db, hive):
+diff --git a/apiary/sql/steps/0003-paint.sql b/apiary/sql/steps/0003-paint.sql
+new file mode 100644
+index 0000000..a1bb310
+--- /dev/null
++++ b/apiary/sql/steps/0003-paint.sql
+@@ -0,0 +1 @@
++ALTER TABLE hives RENAME COLUMN colour TO paint;
+diff --git a/tests/test_apiary.py b/tests/test_apiary.py
+index 7436341..1f0d635 100644
+--- a/tests/test_apiary.py
++++ b/tests/test_apiary.py
+@@ -11,8 +11,8 @@ def db():
+ 
+ def test_living_hives(db):
+     hives.add_hive(db, "Oak", "orchard", queen="B12")
+-    elm = hives.add_hive(db, "Elm", "orchard", colour="blue")
+-    assert hives.colour_of(db, elm) == "blue"
++    elm = hives.add_hive(db, "Elm", "orchard", paint="blue")
++    assert hives.paint_of(db, elm) == "blue"
+     assert hives.living(db, "orchard") == ["Elm", "Oak"]
+     hives.mark_dead(db, elm)
+     assert hives.living(db, "orchard") == ["Oak"]

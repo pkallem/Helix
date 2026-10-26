@@ -1,0 +1,19 @@
+diff --git a/kiln/config.py b/kiln/config.py
+index 28be528..77d6be7 100644
+--- a/kiln/config.py
++++ b/kiln/config.py
+@@ -1,6 +1,7 @@
+ """Settings of a project."""
+ 
+ import configparser
++import os
+ 
+ DEFAULTS = {"name": "project", "jobs": "2", "out": "dist"}
+ 
+@@ -14,4 +15,6 @@ def load(path):
+     if parser.has_section("kiln"):
+         values.update(parser["kiln"])
+ 
++    for key in values:
++        values[key] = os.environ.get("KILN_" + key.upper(), values[key])
+     return values

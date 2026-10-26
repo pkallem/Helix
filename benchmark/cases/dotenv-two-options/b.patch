@@ -1,0 +1,25 @@
+diff --git a/src/dotenv/prefix.py b/src/dotenv/prefix.py
+new file mode 100644
+index 0000000..48bee59
+--- /dev/null
++++ b/src/dotenv/prefix.py
+@@ -0,0 +1,19 @@
++import os
++from typing import Dict
++
++from .main import StrPath, dotenv_values
++
++
++def load_prefixed(dotenv_path: StrPath, prefix: str) -> Dict[str, str]:
++    """
++    Load the variables whose name starts with `prefix`; existing ones win.
++
++    Returns the variables that were set.
++    """
++    loaded = {
++        key: value
++        for key, value in dotenv_values(dotenv_path).items()
++        if value is not None and key.startswith(prefix) and key not in os.environ
++    }
++    os.environ.update(loaded)
++    return loaded

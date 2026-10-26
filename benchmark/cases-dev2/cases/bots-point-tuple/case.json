@@ -1,0 +1,12 @@
+{
+  "id": "bots-point-tuple",
+  "repo": "gridbots",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Names for coordinates",
+  "task_a": "`pos[0]` and `pos[1]` are hard to read. Add a named tuple `Point` with `x` and `y` in `gridbots/point.py` and let `Robot.pos` be one. The constructor of Robot still takes a pair.",
+  "title_b": "Way home",
+  "task_b": "Add `gridbots/home.py` with `route_home(robot)`: a route that takes a robot back to (0, 0), first along the x axis and then along the y axis, e.g. `WWS` from (2, 1). It is empty at home.",
+  "why": "A position gets named coordinates but is still a tuple, so unpacking it works."
+}

@@ -1,0 +1,13 @@
+diff --git a/toolz/sandbox/ranking.py b/toolz/sandbox/ranking.py
+index 17d2d29..5219d4e 100644
+--- a/toolz/sandbox/ranking.py
++++ b/toolz/sandbox/ranking.py
+@@ -8,6 +8,5 @@ def top_by_group(n, key, rank, seq):
+     {2: ['ox'], 3: ['dog']}
+     """
+     groups = groupby(key, seq)
+-    for items in groups.values():
+-        items.sort(key=rank, reverse=True)
+-    return {k: items[:n] for k, items in groups.items()}
++    return {k: sorted(items, key=rank, reverse=True)[:n]
++            for k, items in groups.items()}

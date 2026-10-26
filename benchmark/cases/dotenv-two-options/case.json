@@ -1,0 +1,12 @@
+{
+  "id": "dotenv-two-options",
+  "repo": "python-dotenv",
+  "category": "configuration",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Default for get_key",
+  "task_a": "Add a `default=None` argument to `get_key` in src/dotenv/main.py. It is returned when the key is not in the file or has no value.",
+  "title_b": "Load only some variables",
+  "task_b": "Add `load_prefixed(dotenv_path, prefix)` in a new module src/dotenv/prefix.py: set only those variables of the file in os.environ whose name starts with the prefix, without overwriting variables that are already set. Return a dict of the variables it set. Skip names without a value.",
+  "why": "Independent additions around the same parser."
+}

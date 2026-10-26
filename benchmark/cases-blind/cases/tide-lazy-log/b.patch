@@ -1,0 +1,17 @@
+diff --git a/tidewatch/summary.py b/tidewatch/summary.py
+index f352086..f7ae6c9 100644
+--- a/tidewatch/summary.py
++++ b/tidewatch/summary.py
+@@ -6,6 +6,12 @@ def mean(readings):
+     return sum(levels) / len(levels)
+ 
+ 
++def residuals(readings):
++    """The difference of every level from the mean level, in metres."""
++    middle = mean(readings)
++    return [round(r["level"] - middle, 3) for r in readings]
++
++
+ def highest(readings):
+     return max(readings, key=lambda r: r["level"])
+ 

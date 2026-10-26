@@ -1,0 +1,16 @@
+diff --git a/toolz/sandbox/records.py b/toolz/sandbox/records.py
+new file mode 100644
+index 0000000..ad54226
+--- /dev/null
++++ b/toolz/sandbox/records.py
+@@ -0,0 +1,10 @@
++from toolz.dicttoolz import get_in
++
++
++def pluck_in(keys, seqs, default=None):
++    """ Follow a path of keys into every record
++
++    >>> list(pluck_in(['a', 'b'], [{'a': {'b': 1}}, {}], default=0))
++    [1, 0]
++    """
++    return (get_in(keys, record, default) for record in seqs)

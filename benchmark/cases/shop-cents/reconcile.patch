@@ -1,0 +1,12 @@
+diff --git a/shopkit/shipping.py b/shopkit/shipping.py
+index f078c62..287be40 100644
+--- a/shopkit/shipping.py
++++ b/shopkit/shipping.py
+@@ -8,6 +8,6 @@ FLAT_RATE = 4.95
+ 
+ def shipping_cost(conn, order_id: int) -> float:
+     """Dollars charged for shipping an order."""
+-    if order_total(conn, order_id) >= FREE_FROM:
++    if order_total(conn, order_id) >= FREE_FROM * 100:
+         return 0.0
+     return FLAT_RATE

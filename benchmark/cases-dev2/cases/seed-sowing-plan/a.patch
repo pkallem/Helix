@@ -1,0 +1,46 @@
+diff --git a/seedbank/cli.py b/seedbank/cli.py
+index 5cbf32b..51abeb4 100644
+--- a/seedbank/cli.py
++++ b/seedbank/cli.py
+@@ -14,8 +14,8 @@ def cmd_add(store, args):
+ 
+ 
+ def cmd_take(store, args):
+-    left = store.take(args.name, args.packets)
+-    print(f"{left} left")
++    left, low = store.take(args.name, args.packets)
++    print(f"{left} left, order more" if low else f"{left} left")
+ 
+ 
+ def build_parser():
+diff --git a/seedbank/store.py b/seedbank/store.py
+index b2cb4a7..908be90 100644
+--- a/seedbank/store.py
++++ b/seedbank/store.py
+@@ -1,8 +1,14 @@
+ import csv
++from typing import NamedTuple
+ 
+ FIELDS = ["name", "packets", "year"]
+ 
+ 
++class Taken(NamedTuple):
++    left: int
++    low: bool
++
++
+ class Store:
+     """The seeds in the drawer, kept in a CSV file."""
+ 
+@@ -32,9 +38,9 @@ class Store:
+         self.rows.append({"name": name, "packets": packets, "year": year})
+ 
+     def take(self, name, packets):
+-        """Remove packets and return how many are left."""
++        """Remove packets and return what is left."""
+         row = self.find(name)
+         if packets > row["packets"]:
+             raise ValueError(f"only {row['packets']} packets of {name}")
+         row["packets"] -= packets
+-        return row["packets"]
++        return Taken(row["packets"], row["packets"] < 3)

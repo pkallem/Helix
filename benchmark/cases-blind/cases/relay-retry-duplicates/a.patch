@@ -1,0 +1,27 @@
+diff --git a/relay/bus.py b/relay/bus.py
+index 20128c3..975fbba 100644
+--- a/relay/bus.py
++++ b/relay/bus.py
+@@ -4,6 +4,9 @@ from collections import defaultdict
+ from .queue import Queue
+ 
+ 
++ATTEMPTS = 3
++
++
+ class Bus:
+     def __init__(self, queue: Queue | None = None):
+         self.queue = Queue() if queue is None else queue
+@@ -28,7 +31,11 @@ class Bus:
+             for handler in self.handlers[message["topic"]]:
+                 handler(message)
+         except Exception as error:
+-            self.failed.append((message, error))
++            message["attempts"] = message.get("attempts", 0) + 1
++            if message["attempts"] < ATTEMPTS:
++                self.queue.put(message)
++            else:
++                self.failed.append((message, error))
+         return True
+ 
+     def run(self) -> None:

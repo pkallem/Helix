@@ -1,0 +1,22 @@
+diff --git a/authlib/common/urls.py b/authlib/common/urls.py
+index e2a8b855..0bf5eb54 100644
+--- a/authlib/common/urls.py
++++ b/authlib/common/urls.py
+@@ -79,11 +79,16 @@ def url_decode(query):
+ 
+ 
+ def add_params_to_qs(query, params):
+-    """Extend a query with a list of two-tuples."""
++    """Add a list of two-tuples to a query. A parameter that the query already
++    has is replaced, since OAuth parameters must not be included twice.
++    """
+     if isinstance(params, dict):
+         params = params.items()
+ 
++    params = [(to_unicode(k), v) for k, v in params]
++    names = {k for k, _ in params}
+     qs = urlparse.parse_qsl(query, keep_blank_values=True)
++    qs = [(k, v) for k, v in qs if k not in names]
+     qs.extend(params)
+     return url_encode(qs)
+ 

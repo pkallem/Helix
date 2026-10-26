@@ -1,0 +1,11 @@
+diff --git a/helpdesk/payload.py b/helpdesk/payload.py
+index a6280a8..b0ef18b 100644
+--- a/helpdesk/payload.py
++++ b/helpdesk/payload.py
+@@ -9,4 +9,6 @@ def to_payload(ticket: Ticket) -> dict:
+         "title": ticket.title,
+         "status": ticket.status,
+         "assignee": ticket.assignee,
++        "created": ticket.created,
++        "urgent": ticket.urgent,
+     }

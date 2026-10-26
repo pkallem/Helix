@@ -1,0 +1,19 @@
+diff --git a/racebook/limits.py b/racebook/limits.py
+index 3f3cf6e..799a36f 100644
+--- a/racebook/limits.py
++++ b/racebook/limits.py
+@@ -1,4 +1,5 @@
+ """How long the road stays closed for a race."""
++from datetime import timedelta
+ 
+ 
+ def load_limits(path):
+@@ -7,7 +8,7 @@ def load_limits(path):
+         for line in f:
+             race, limit = line.split()
+             hours, minutes, *rest = (int(part) for part in limit.split(":"))
+-            limits[race] = hours * 3600 + minutes * 60 + sum(rest)
++            limits[race] = timedelta(hours=hours, minutes=minutes, seconds=sum(rest))
+     return limits
+ 
+ 

@@ -1,0 +1,12 @@
+{
+  "id": "shop-discount-rules",
+  "repo": "shopkit",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Cap discounts",
+  "task_a": "Sales went overboard once. No line may ever be discounted by more than 30 percent, whatever the discount rules say. Enforce this in `line_total` in shopkit/pricing.py with a `MAX_DISCOUNT` constant.",
+  "title_b": "Bigger bulk discount",
+  "task_b": "Add a new step to `bulk_discount` in shopkit/pricing.py: 25 or more of the same product gives 20 percent off. The existing steps stay: 10 or more is 10 percent, 50 or more is 25 percent.",
+  "why": "One rule limits discounts and the other raises them, in the same file, yet every step stays below the cap."
+}

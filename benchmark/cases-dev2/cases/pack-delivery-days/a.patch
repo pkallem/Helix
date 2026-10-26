@@ -1,0 +1,39 @@
+diff --git a/packmule/services.py b/packmule/services.py
+index 54d9c7f..9029945 100644
+--- a/packmule/services.py
++++ b/packmule/services.py
+@@ -15,3 +15,10 @@ def load_service(code):
+ 
+ def accepts(service, parcel):
+     return parcel.weight_kg <= service["max_weight"]
++
++
++def delivery_time(service):
++    days = service.get("days")
++    if days is None:
++        return "unknown"
++    return "1 day" if days == 1 else f"{days} days"
+diff --git a/packmule/services/express.json b/packmule/services/express.json
+index cbcaf65..2324fb6 100644
+--- a/packmule/services/express.json
++++ b/packmule/services/express.json
+@@ -2,5 +2,6 @@
+   "name": "Express",
+   "base": 9.0,
+   "per_kg": 1.5,
+-  "max_weight": 20
++  "max_weight": 20,
++  "days": 1
+ }
+diff --git a/packmule/services/ground.json b/packmule/services/ground.json
+index 4e96fe0..27da137 100644
+--- a/packmule/services/ground.json
++++ b/packmule/services/ground.json
+@@ -2,5 +2,6 @@
+   "name": "Ground",
+   "base": 4.0,
+   "per_kg": 0.5,
+-  "max_weight": 30
++  "max_weight": 30,
++  "days": 4
+ }

@@ -1,0 +1,4 @@
+{
+  "a": "Add Group.walk_commands to iterate over nested commands",
+  "b": "Leave hidden commands out of Group.list_commands"
+}

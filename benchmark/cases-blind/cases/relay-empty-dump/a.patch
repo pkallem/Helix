@@ -1,0 +1,54 @@
+diff --git a/relay/bus.py b/relay/bus.py
+index 20128c3..252a964 100644
+--- a/relay/bus.py
++++ b/relay/bus.py
+@@ -1,7 +1,7 @@
+ import uuid
+ from collections import defaultdict
+ 
+-from .queue import Queue
++from .queue import Empty, Queue
+ 
+ 
+ class Bus:
+@@ -21,8 +21,9 @@ class Bus:
+ 
+     def deliver_next(self) -> bool:
+         """Hand the next message to its handlers. False if there was none."""
+-        message = self.queue.take()
+-        if message is None:
++        try:
++            message = self.queue.take()
++        except Empty:
+             return False
+         try:
+             for handler in self.handlers[message["topic"]]:
+diff --git a/relay/queue.py b/relay/queue.py
+index 15b8f1a..0e995de 100644
+--- a/relay/queue.py
++++ b/relay/queue.py
+@@ -1,6 +1,10 @@
+ from collections import deque
+ 
+ 
++class Empty(Exception):
++    """There is no message in the queue."""
++
++
+ class Queue:
+     """First in, first out."""
+ 
+@@ -10,10 +14,10 @@ class Queue:
+     def put(self, message: dict) -> None:
+         self._messages.append(message)
+ 
+-    def take(self) -> dict | None:
+-        """Remove and return the next message, or None if there is none."""
++    def take(self) -> dict:
++        """Remove and return the next message. Raises Empty if there is none."""
+         if not self._messages:
+-            return None
++            raise Empty
+         return self._messages.popleft()
+ 
+     def __len__(self) -> int:

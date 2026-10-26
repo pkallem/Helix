@@ -1,0 +1,37 @@
+diff --git a/apiary/hives.py b/apiary/hives.py
+index bdb5311..560dba0 100644
+--- a/apiary/hives.py
++++ b/apiary/hives.py
+@@ -1,14 +1,23 @@
+ """Functions on the hives. All take the database first."""
+ 
+ 
++def queen_number(text):
++    return text.replace(" ", "").replace("-", "").upper()
++
++
+ def add_hive(db, name, yard, queen=None, split_from=None, colour="white"):
+     cursor = db.execute(
+         "INSERT INTO hives (name, yard, queen, split_from, colour) VALUES (?, ?, ?, ?, ?)",
+-        [name, yard, queen, split_from, colour],
++        [name, yard, queen and queen_number(queen), split_from, colour],
+     )
+     return cursor.lastrowid
+ 
+ 
++def hives_of_queen(db, queen):
++    rows = db.execute("SELECT name FROM hives WHERE queen = ? ORDER BY name", [queen_number(queen)])
++    return [name for name, in rows]
++
++
+ def colour_of(db, hive):
+     return db.execute("SELECT colour FROM hives WHERE id = ?", [hive]).fetchone()[0]
+ 
+diff --git a/apiary/sql/steps/0003-queen-index.sql b/apiary/sql/steps/0003-queen-index.sql
+new file mode 100644
+index 0000000..47cd327
+--- /dev/null
++++ b/apiary/sql/steps/0003-queen-index.sql
+@@ -0,0 +1,2 @@
++UPDATE hives SET queen = upper(replace(replace(queen, ' ', ''), '-', ''));
++CREATE INDEX hives_by_queen ON hives (queen);

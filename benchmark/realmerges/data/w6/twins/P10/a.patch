@@ -1,0 +1,33 @@
+diff --git a/rich/traceback.py b/rich/traceback.py
+index 86371d6f..8ba59877 100644
+--- a/rich/traceback.py
++++ b/rich/traceback.py
+@@ -44,6 +44,11 @@ LOCALS_MAX_LENGTH = 10
+ LOCALS_MAX_STRING = 80
+ 
+ 
++def _get_character_column(line: str, byte_column: int) -> int:
++    """Convert a column reported by Python (a UTF-8 byte offset) to an index in to the line."""
++    return len(line.encode("utf-8")[:byte_column].decode("utf-8", "ignore"))
++
++
+ def _iter_syntax_lines(
+     start: SyntaxPosition, end: SyntaxPosition
+ ) -> Iterable[Tuple[int, int, int]]:
+@@ -776,7 +781,15 @@ class Traceback:
+                     )
+                 else:
+                     if frame.last_instruction is not None:
+-                        start, end = frame.last_instruction
++                        start, end = (
++                            (
++                                line_no,
++                                _get_character_column(
++                                    linecache.getline(frame.filename, line_no), column
++                                ),
++                            )
++                            for line_no, column in frame.last_instruction
++                        )
+ 
+                         # Stylize a line at a time
+                         # So that indentation isn't underlined (which looks bad)

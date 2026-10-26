@@ -1,0 +1,4 @@
+{
+  "a": "Skip loaders without template listing in ChoiceLoader.list_templates",
+  "b": "Add Environment.has_template"
+}

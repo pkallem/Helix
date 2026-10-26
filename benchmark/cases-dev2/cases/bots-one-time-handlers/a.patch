@@ -1,0 +1,18 @@
+diff --git a/gridbots/bus.py b/gridbots/bus.py
+index 9e6df2a..e840e1e 100644
+--- a/gridbots/bus.py
++++ b/gridbots/bus.py
+@@ -11,6 +11,12 @@ class Bus:
+     def off(self, topic, handler):
+         self._handlers[topic].remove(handler)
+ 
++    def once(self, topic, handler):
++        def call(**data):
++            self.off(topic, call)
++            handler(**data)
++        self.on(topic, call)
++
+     def emit(self, topic, **data):
+-        for handler in self._handlers[topic]:
++        for handler in list(self._handlers[topic]):
+             handler(**data)

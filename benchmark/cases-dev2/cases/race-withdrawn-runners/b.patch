@@ -1,0 +1,21 @@
+diff --git a/racebook/announcer.py b/racebook/announcer.py
+index 2959a60..c9e9fdc 100644
+--- a/racebook/announcer.py
++++ b/racebook/announcer.py
+@@ -1,4 +1,5 @@
+ """What the speaker reads out."""
++from .clock import show_time
+ from .results import load_results
+ 
+ 
+@@ -11,7 +12,9 @@ def headline(results):
+             winner = result
+     if winner is None:
+         return "Nobody has finished yet."
+-    return f"{runners} runners have finished, {winner.runner} leads."
++    times = sorted(result.time for result in results)
++    median = show_time(times[(runners - 1) // 2])
++    return f"{runners} runners have finished, {winner.runner} leads. Half of them took {median} or less."
+ 
+ 
+ def announce(path):

@@ -1,0 +1,22 @@
+diff --git a/schedule/monitor.py b/schedule/monitor.py
+new file mode 100644
+index 0000000..7d2b878
+--- /dev/null
++++ b/schedule/monitor.py
+@@ -0,0 +1,16 @@
++"""Spotting jobs that are not being run."""
++
++import datetime
++from typing import List
++
++from . import Job, Scheduler
++
++
++def overdue_jobs(scheduler: Scheduler, grace_seconds: float) -> List[Job]:
++    """Jobs whose run is more than `grace_seconds` late, most overdue first."""
++    limit = datetime.datetime.now() - datetime.timedelta(seconds=grace_seconds)
++    return sorted(
++        job
++        for job in scheduler.get_jobs()
++        if job.next_run is not None and job.next_run < limit
++    )

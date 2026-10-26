@@ -1,0 +1,43 @@
+diff --git a/schedule/__init__.py b/schedule/__init__.py
+index 8e12eeb..0ab3a25 100644
+--- a/schedule/__init__.py
++++ b/schedule/__init__.py
+@@ -132,20 +132,22 @@ class Scheduler:
+         else:
+             return [job for job in self.jobs if tag in job.tags]
+ 
+-    def clear(self, tag: Optional[Hashable] = None) -> None:
++    def clear(self, tag: Optional[Hashable] = None) -> int:
+         """
+         Deletes scheduled jobs marked with the given tag, or all jobs
+-        if tag is omitted.
++        if tag is omitted. Returns the number of deleted jobs.
+ 
+         :param tag: An identifier used to identify a subset of
+                     jobs to delete
+         """
++        before = len(self.jobs)
+         if tag is None:
+             logger.debug("Deleting *all* jobs")
+             del self.jobs[:]
+         else:
+             logger.debug('Deleting all jobs tagged "%s"', tag)
+             self.jobs[:] = (job for job in self.jobs if tag not in job.tags)
++        return before - len(self.jobs)
+ 
+     def cancel_job(self, job: "Job") -> None:
+         """
+@@ -868,11 +870,11 @@ def get_jobs(tag: Optional[Hashable] = None) -> List[Job]:
+     return default_scheduler.get_jobs(tag)
+ 
+ 
+-def clear(tag: Optional[Hashable] = None) -> None:
++def clear(tag: Optional[Hashable] = None) -> int:
+     """Calls :meth:`clear <Scheduler.clear>` on the
+     :data:`default scheduler instance <default_scheduler>`.
+     """
+-    default_scheduler.clear(tag)
++    return default_scheduler.clear(tag)
+ 
+ 
+ def cancel_job(job: Job) -> None:

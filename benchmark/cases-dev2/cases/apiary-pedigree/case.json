@@ -1,0 +1,12 @@
+{
+  "id": "apiary-pedigree",
+  "repo": "apiary",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Pedigree",
+  "task_a": "Buyers ask where a colony comes from. Add a derived table `pedigree` with the columns `hive` and `parent` (names) for all hives that were split from another, and `apiary/breeding.py` with `ancestors(db, name)`, the names from the parent upwards.",
+  "title_b": "Weigh the hives",
+  "task_b": "We have bought a hive scale. Add a table for weighings with a schema step, and `apiary/scale.py` with `weigh(db, hive, day, kilos)`, where a second weighing on the same day replaces the first, and `gain(db, hive)`, the difference between the last and the first weighing (0 if there are none).",
+  "why": "Both add an SQL file number 3, but one makes a derived table, and those are all made anew on every start."
+}

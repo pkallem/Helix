@@ -1,0 +1,5 @@
+{
+ "command": "cd benchmark/realmerges/data/w6; find planted twins -type f | LC_ALL=C sort | xargs shasum -a 256 | shasum -a 256",
+ "sha256": "35e279d8a7ca0838dee2ee0e3444f433833c7518ccb607399d87425f4287ef3b",
+ "stored": "2026-12-27, before the dry run"
+}

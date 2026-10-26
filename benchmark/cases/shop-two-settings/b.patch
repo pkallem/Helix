@@ -1,0 +1,36 @@
+diff --git a/shopkit/config.py b/shopkit/config.py
+index 9e4e9b2..74e7528 100644
+--- a/shopkit/config.py
++++ b/shopkit/config.py
+@@ -11,6 +11,7 @@ class Settings:
+ 
+     # sessions: how long a login stays valid, in seconds
+     session_ttl: int = 1800
++    max_logins: int = 3
+ 
+     # orders
+     currency: str = "USD"
+@@ -29,6 +30,9 @@ def load(env=None) -> Settings:
+     if "SHOP_SESSION_TTL" in env:
+         values["session_ttl"] = int(env["SHOP_SESSION_TTL"])
+ 
++    if "SHOP_MAX_LOGINS" in env:
++        values["max_logins"] = int(env["SHOP_MAX_LOGINS"])
++
+     if "SHOP_CURRENCY" in env:
+         values["currency"] = env["SHOP_CURRENCY"].upper()
+ 
+diff --git a/shopkit/sessions.py b/shopkit/sessions.py
+index a0b191f..9c122ad 100644
+--- a/shopkit/sessions.py
++++ b/shopkit/sessions.py
+@@ -18,6 +18,9 @@ class SessionStore:
+         if customer is None:
+             raise AuthError(f"unknown customer {email}")
+         now = time.time() if now is None else now
++        mine = [t for t, (cid, end) in self._sessions.items() if cid == customer.id and now < end]
++        while len(mine) >= self.settings.max_logins:
++            del self._sessions[mine.pop(0)]
+         token = secrets.token_hex(8)
+         self._sessions[token] = (customer.id, now + self.settings.session_ttl)
+         return token

@@ -1,0 +1,12 @@
+{
+  "id": "hd-assignee-object",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Send the assignee as an object",
+  "task_a": "The web client wants to show an avatar. In `to_payload`, make `assignee` an object `{\"name\": ..., \"initial\": ...}` where initial is the upper-case first letter of the name, or null when nobody is assigned.",
+  "title_b": "Workload report",
+  "task_b": "Team leads want to see who is overloaded. Add helpdesk/workload.py with `workload(payloads)`, which takes a list of ticket payloads (what `to_payload` returns, since the report runs on the client side of the API) and returns a dict with the number of tickets that are not closed for each assignee. Unassigned tickets count under None.",
+  "why": "B uses the assignee of a payload as a dictionary key; A turns it into an object."
+}

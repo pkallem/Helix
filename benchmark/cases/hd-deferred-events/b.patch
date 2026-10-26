@@ -1,0 +1,20 @@
+diff --git a/helpdesk/survey.py b/helpdesk/survey.py
+new file mode 100644
+index 0000000..db90392
+--- /dev/null
++++ b/helpdesk/survey.py
+@@ -0,0 +1,14 @@
++"""Asks people how we did once their ticket is closed."""
++
++from . import events, mailer
++from .tickets import get_ticket
++
++
++def _ask(conn, ticket_id: int) -> None:
++    ticket = get_ticket(conn, ticket_id)
++    mailer.send(ticket.requester, f"How did we do on: {ticket.title}?")
++
++
++def install() -> None:
++    """Start sending surveys."""
++    events.subscribe("ticket.closed", _ask)

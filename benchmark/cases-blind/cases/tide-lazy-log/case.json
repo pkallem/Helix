@@ -1,0 +1,12 @@
+{
+  "id": "tide-lazy-log",
+  "repo": "tidewatch",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Read the log lazily",
+  "task_a": "Our logs have grown to several gigabytes and `readings.read` runs out of memory. Make it yield the readings one at a time instead of building a list. Adapt the overview in `__main__.py`, which needs the number of readings.",
+  "title_b": "Residuals",
+  "task_b": "Add `residuals(readings)` to tidewatch/summary.py: for each reading, in order, its level minus the mean level of all of them, rounded to millimetres (three decimals). It is used on the readings of one station, e.g. `residuals(read(path, \"HOOK\"))`.",
+  "why": "read() returns a generator on the merge. residuals() first computes the mean, which exhausts it, and then finds nothing left to iterate over."
+}

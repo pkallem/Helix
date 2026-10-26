@@ -1,0 +1,1000 @@
+{"clean, code differs": 1, "clean, same tree": 153, "head": "f92222c5881d50c9cfe7efcac0bd48c52b177fad", "merges": 160, "project": "idna", "rank": 5, "seconds": 0.3, "textual conflict": 6, "url": "https://github.com/kjd/idna", "version": "3.22"}
+{"clean, same tree": 302, "head": "0484f3b0ac17c056a1ddcb0edf1cde924146b63f", "merges": 305, "project": "pluggy", "rank": 11, "seconds": 0.1, "textual conflict": 3, "url": "https://github.com/pytest-dev/pluggy", "version": "1.7.0"}
+{"clean, code differs": 72, "clean, no program file differs": 96, "clean, only comments, layout or version differ": 3, "clean, same tree": 953, "head": "b6a9f08256a5314f744339018276c45c0026f28f", "merges": 1414, "project": "pygments", "rank": 15, "seconds": 14.4, "textual conflict": 290, "url": "https://github.com/pygments/pygments", "version": "2.21.1"}
+{"clean, no program file differs": 1, "clean, same tree": 1109, "head": "fb0a8e1a6283e5267478120a6cc0a01909fff3b0", "merges": 1234, "project": "click", "rank": 19, "seconds": 0.6, "textual conflict": 124, "url": "https://github.com/pallets/click", "version": "8.5.1"}
+{"clean, code differs": 1, "clean, no program file differs": 1, "clean, same tree": 688, "head": "b09c8735acaa4c2672efd24a254c417c161c0ded", "merges": 774, "project": "jinja2", "rank": 42, "seconds": 0.6, "textual conflict": 84, "url": "https://github.com/pallets/jinja", "version": "3.1.6"}
+{"clean, same tree": 970, "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97", "merges": 1076, "project": "rich", "rank": 55, "seconds": 0.4, "textual conflict": 106, "url": "https://github.com/textualize/rich", "version": "15.0.0"}
+{"clean, same tree": 158, "head": "71835a81186ff45c1f335d26d4c15fb262cbd1a1", "merges": 162, "project": "wrapt", "rank": 79, "seconds": 0.1, "textual conflict": 4, "url": "https://github.com/grahamdumpleton/wrapt", "version": "2.5.2"}
+{"clean, no program file differs": 1, "clean, same tree": 109, "head": "dc7de0b7207f8bd4321317c8900d22f36289f86b", "merges": 152, "project": "zipp", "rank": 95, "seconds": 0.2, "textual conflict": 42, "url": "https://github.com/jaraco/zipp", "version": "4.1.2"}
+{"clean, code differs": 1, "clean, no program file differs": 4, "clean, same tree": 254, "head": "7e35ac1e6f23e92c66279837b17ce3847434c846", "merges": 367, "project": "importlib-metadata", "rank": 99, "seconds": 0.5, "textual conflict": 108, "url": "https://github.com/python/importlib_metadata", "version": "10.2.0"}
+{"clean, no program file differs": 4, "clean, same tree": 134, "head": "7a4dddec8bae0e8a93c707ec96773afb5a293193", "merges": 140, "project": "sse-starlette", "rank": 105, "seconds": 0.2, "textual conflict": 2, "url": "https://github.com/sysid/sse-starlette", "version": "4.0.3"}
+{"clean, same tree": 186, "head": "f33dac32bd065b835b34e7f0a48025700aae1e31", "merges": 197, "project": "requests-oauthlib", "rank": 131, "seconds": 0.1, "textual conflict": 11, "url": "https://github.com/requests/requests-oauthlib", "version": "2.0.0"}
+{"clean, same tree": 470, "head": "179287a5f9067aac7b1c0d71c4c5e083ccbf58f2", "merges": 499, "project": "oauthlib", "rank": 132, "seconds": 0.2, "textual conflict": 29, "url": "https://github.com/oauthlib/oauthlib", "version": "4.0.1"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 700, "head": "dee080e17b6f9130c3e381f49578caa258e08a36", "merges": 739, "project": "more-itertools", "rank": 134, "seconds": 0.5, "textual conflict": 38, "url": "https://github.com/more-itertools/more-itertools", "version": "11.2.1"}
+{"clean, no program file differs": 1, "clean, same tree": 1442, "head": "48d43973bb934b4dd918a071f88c59deea84fdf0", "merges": 1623, "project": "werkzeug", "rank": 137, "seconds": 0.9, "textual conflict": 180, "url": "https://github.com/pallets/werkzeug", "version": "3.1.9"}
+{"clean, same tree": 250, "head": "a7db0e4b328590b50bc468658600470561c512a7", "merges": 253, "project": "alembic", "rank": 145, "seconds": 0.2, "textual conflict": 3, "url": "https://github.com/sqlalchemy/alembic", "version": "1.20.1"}
+{"clean, same tree": 132, "head": "268615a5c27dc40e5c22454c07b44d5c50410da0", "merges": 152, "project": "tabulate", "rank": 154, "seconds": 0.1, "textual conflict": 20, "url": "https://github.com/astanin/python-tabulate", "version": "0.10.0"}
+{"clean, no program file differs": 2, "clean, same tree": 1603, "head": "49943b5a94413a530761350f04e896f76e8d620e", "merges": 1734, "project": "flask", "rank": 186, "seconds": 0.8, "textual conflict": 129, "url": "https://github.com/pallets/flask", "version": "3.1.3"}
+{"clean, no program file differs": 5, "clean, same tree": 1065, "head": "5eb575b01de0dee1e72294b4f70e02056eef331c", "merges": 1122, "project": "docker", "rank": 217, "seconds": 0.5, "textual conflict": 52, "url": "https://github.com/docker/docker-py", "version": "7.2.0"}
+{"clean, no program file differs": 1, "clean, same tree": 320, "head": "fad2222c193c8efdbb39bc9c78dc2fbcc76b13f8", "merges": 345, "project": "authlib", "rank": 218, "seconds": 0.2, "textual conflict": 24, "url": "https://github.com/authlib/authlib", "version": "1.10.0"}
+{"clean, same tree": 434, "head": "94ca31695f122a5e07178be8e3d5f76adcf69782", "merges": 434, "project": "identify", "rank": 222, "seconds": 0.1, "url": "https://github.com/pre-commit/identify", "version": "2.6.20"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "typing-extensions", "rank": 3, "seconds": 0.5, "url": "https://github.com/python/typing_extensions", "version": "4.16.0"}
+{"drop": "license", "project": "certifi", "rank": 4, "seconds": 0.0, "url": "https://github.com/certifi/python-certifi", "version": "2026.11.20"}
+{"clean, same tree": 88, "head": "219904a1428b96bf7031d11738dc45b42c241b2b", "merges": 88, "project": "packaging", "rank": 2, "seconds": 1.6, "url": "https://github.com/pypa/packaging", "version": "26.4"}
+{"drop": "fewer than 50 merges", "merges": 34, "project": "charset-normalizer", "rank": 7, "seconds": 0.4, "url": "https://github.com/jawah/charset_normalizer", "version": "3.5.3"}
+{"clean, no program file differs": 1, "clean, only comments, layout or version differ": 1, "clean, same tree": 692, "head": "31cfc875c52eafbbebc467673c4945fc5381d1db", "merges": 736, "project": "urllib3", "rank": 6, "seconds": 1.8, "textual conflict": 42, "url": "https://github.com/urllib3/urllib3", "version": "2.8.1"}
+{"drop": "no pure wheel", "project": "cryptography", "rank": 9, "seconds": 0.0, "url": "https://github.com/pyca/cryptography", "version": "51.0.1"}
+{"drop": "no pure wheel", "project": "pyyaml", "rank": 10, "seconds": 0.0, "url": "https://github.com/yaml/pyyaml", "version": "6.0.5"}
+{"drop": "no pure wheel", "project": "cffi", "rank": 12, "seconds": 0.0, "url": "https://github.com/python-cffi/cffi", "version": "2.1.1"}
+{"clean, same tree": 2605, "head": "c847a5a756362f986a2d9b270f27d5e3940b7bf3", "merges": 2605, "project": "boto3", "rank": 1, "seconds": 2.9, "url": "https://github.com/boto/boto3", "version": "1.45.8"}
+{"clean, same tree": 1560, "head": "411597aec6a58dd07c89e27edfd3c092fc5a9cb8", "merges": 1612, "project": "requests", "rank": 8, "seconds": 2.0, "textual conflict": 52, "url": "https://github.com/psf/requests", "version": "2.34.2"}
+{"clean, code differs": 1, "clean, same tree": 456, "head": "b06a4e661a5439e7214497413363c81686d8e1e0", "merges": 464, "project": "python-dateutil", "rank": 13, "seconds": 1.8, "textual conflict": 7, "url": "https://github.com/dateutil/dateutil", "version": "4.0.0"}
+{"drop": "repository already seen", "project": "pydantic-core", "rank": 17, "seconds": 0.0, "url": "https://github.com/pydantic/pydantic", "version": "2.50.5"}
+{"drop": "no pure wheel", "project": "numpy", "rank": 18, "seconds": 0.0, "url": "https://github.com/numpy/numpy", "version": "2.5.5"}
+{"clean, same tree": 50, "head": "b57988b8a3bcabdfe8f11e91b9e8010d4cff3821", "merges": 52, "project": "pycparser", "rank": 14, "seconds": 1.5, "textual conflict": 2, "url": "https://github.com/eliben/pycparser", "version": "3.12"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "pydantic", "rank": 16, "seconds": 0.5, "url": "https://github.com/pydantic/pydantic", "version": "2.14.4"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "anyio", "rank": 21, "seconds": 0.4, "url": "https://github.com/agronholm/anyio", "version": "4.16.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "typing-inspection", "rank": 22, "seconds": 0.3, "url": "https://github.com/pydantic/typing-inspection", "version": "0.4.5"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "annotated-types", "rank": 23, "seconds": 0.6, "url": "https://github.com/annotated-types/annotated-types", "version": "0.8.0"}
+{"drop": "fewer than 50 merges", "merges": 44, "project": "h11", "rank": 25, "seconds": 0.4, "url": "https://github.com/python-hyper/h11", "version": "0.16.0"}
+{"drop": "fewer than 50 merges", "merges": 49, "project": "iniconfig", "rank": 26, "seconds": 0.3, "url": "https://github.com/pytest-dev/iniconfig", "version": "2.3.1"}
+{"clean, code differs": 2, "clean, no program file differs": 13, "clean, only comments, layout or version differ": 6, "clean, same tree": 4506, "head": "2519273002dacc5ac8902cea14145f82628a8584", "merges": 4712, "project": "pytest", "rank": 24, "seconds": 7.5, "textual conflict": 185, "url": "https://github.com/pytest-dev/pytest", "version": "9.2.0"}
+{"drop": "fewer than 50 merges", "merges": 47, "project": "six", "rank": 28, "seconds": 0.4, "url": "https://github.com/benjaminp/six", "version": "1.17.0"}
+{"drop": "fewer than 50 merges", "merges": 15, "project": "attrs", "rank": 29, "seconds": 0.5, "url": "https://github.com/python-attrs/attrs", "version": "26.1.0"}
+{"drop": "no pure wheel", "project": "markupsafe", "rank": 30, "seconds": 0.0, "url": "https://github.com/pallets/markupsafe", "version": "3.0.4"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "httpx", "rank": 31, "seconds": 0.6, "url": "https://github.com/encode/httpx", "version": "0.29.0"}
+{"clean, code differs": 8, "clean, no program file differs": 28, "clean, only comments, layout or version differ": 1, "clean, same tree": 2299, "head": "049ae8e3083514378aedb352a2017fbc306bd126", "merges": 2789, "more than two parents": 4, "project": "setuptools", "rank": 20, "seconds": 11.0, "textual conflict": 449, "url": "https://github.com/pypa/setuptools", "version": "84.2.1"}
+{"drop": "no GitHub repository", "project": "protobuf", "rank": 33, "seconds": 0.0, "url": null, "version": "7.37.1"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "httpcore", "rank": 32, "seconds": 1.4, "url": "https://github.com/encode/httpcore", "version": "1.0.9"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "python-dotenv", "rank": 34, "seconds": 0.4, "url": "https://github.com/theskumar/python-dotenv", "version": "1.2.5"}
+{"clean, same tree": 122, "head": "690858164defad7b191b9ed8d760cbca445c6df8", "merges": 124, "project": "pyjwt", "rank": 35, "seconds": 1.5, "textual conflict": 2, "url": "https://github.com/jpadilla/pyjwt", "version": "2.15.1"}
+{"clean, same tree": 212, "head": "e024176ca4b0b7c2316ca48c0cf4894241122d1e", "merges": 213, "project": "s3transfer", "rank": 36, "seconds": 1.5, "textual conflict": 1, "url": "https://github.com/boto/s3transfer", "version": "0.19.5"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 3837, "project": "botocore", "rank": 27, "seconds": 10.9, "url": "https://github.com/boto/botocore", "version": "1.45.8"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "opentelemetry-api", "rank": 37, "seconds": 0.4, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"drop": "no pure wheel", "project": "pandas", "rank": 40, "seconds": 0.0, "url": "https://github.com/pandas-dev/pandas", "version": "3.1.2"}
+{"drop": "no pure wheel", "project": "pillow", "rank": 41, "seconds": 0.0, "url": "https://github.com/python-pillow/pillow", "version": "13.0.0"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "tzdata", "rank": 38, "seconds": 0.3, "url": "https://github.com/python/tzdata", "version": "2026.6"}
+{"drop": "no pure wheel", "project": "rpds-py", "rank": 44, "seconds": 0.0, "url": "https://github.com/crate-py/rpds", "version": "2026.12.2"}
+{"clean, same tree": 71, "head": "a82d6354056b4a4e6454d95868677077b7fbb60d", "merges": 72, "project": "starlette", "rank": 39, "seconds": 1.5, "textual conflict": 1, "url": "https://github.com/kludex/starlette", "version": "1.11.2"}
+{"clean, same tree": 96, "head": "2a9369d442e16d565f51f70d3520dfd7cfcbc87b", "merges": 103, "project": "uvicorn", "rank": 43, "seconds": 1.4, "textual conflict": 7, "url": "https://github.com/kludex/uvicorn", "version": "0.58.0"}
+{"clean, same tree": 305, "head": "393feaf258a90a54fbc30011521e6b4164d84e95", "merges": 305, "project": "referencing", "rank": 47, "seconds": 1.0, "url": "https://github.com/python-jsonschema/referencing", "version": "0.37.0"}
+{"clean, no program file differs": 11, "clean, same tree": 455, "head": "cb35553e8e5b702b1043a90aa049e65a4573d737", "merges": 537, "project": "jsonschema", "rank": 45, "seconds": 2.3, "textual conflict": 71, "url": "https://github.com/python-jsonschema/jsonschema", "version": "4.26.0"}
+{"drop": "license", "project": "pathspec", "rank": 49, "seconds": 0.0, "url": "https://github.com/cpburnz/python-pathspec", "version": "1.1.1"}
+{"clean, same tree": 58, "head": "17cc55352f7b0392be5ef000e87e70afb51692fb", "merges": 62, "project": "platformdirs", "rank": 46, "seconds": 1.5, "textual conflict": 4, "url": "https://github.com/tox-dev/platformdirs", "version": "4.16.0"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "filelock", "rank": 50, "seconds": 0.6, "url": "https://github.com/tox-dev/filelock", "version": "4.7.0"}
+{"clean, same tree": 144, "head": "8d722852a2f71d0e1398f6db654a39477090100c", "merges": 144, "project": "jsonschema-specifications", "rank": 48, "seconds": 1.0, "url": "https://github.com/python-jsonschema/jsonschema-specifications", "version": "2025.9.1"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "markdown-it-py", "rank": 52, "seconds": 0.5, "url": "https://github.com/executablebooks/markdown-it-py", "version": "4.4.0"}
+{"drop": "fewer than 50 merges", "merges": 43, "project": "tomlkit", "rank": 54, "seconds": 0.4, "url": "https://github.com/python-poetry/tomlkit", "version": "0.15.3"}
+{"clean, same tree": 152, "head": "2812594e69d43098ef60f81f4efc404c071b0418", "merges": 155, "project": "jmespath", "rank": 51, "seconds": 1.6, "textual conflict": 3, "url": "https://github.com/jmespath/jmespath.py", "version": "1.1.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "mdurl", "rank": 57, "seconds": 0.3, "url": "https://github.com/executablebooks/mdurl", "version": "0.1.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "annotated-doc", "rank": 58, "seconds": 0.4, "url": "https://github.com/fastapi/annotated-doc", "version": "0.0.7"}
+{"clean, same tree": 470, "head": "fb4acc383ea0c3caa96f420ebdce8a9b294bcff3", "merges": 486, "project": "fsspec", "rank": 56, "seconds": 2.1, "textual conflict": 16, "url": "https://github.com/fsspec/filesystem_spec", "version": "2026.9.0"}
+{"clean, same tree": 50, "head": "969ff2c6e799e4ee590911abed91b0a780889bbd", "merges": 52, "project": "multidict", "rank": 59, "seconds": 2.1, "textual conflict": 2, "url": "https://github.com/aio-libs/multidict", "version": "7.3.0"}
+{"clean, same tree": 249, "head": "393de6479f7d2516602139926afbe2959682077e", "merges": 256, "project": "aiobotocore", "rank": 60, "seconds": 2.2, "textual conflict": 7, "url": "https://github.com/aio-libs/aiobotocore", "version": "3.10.0"}
+{"clean, no program file differs": 2, "clean, same tree": 74, "head": "e936384706974f211d2074e2867bfcec34daff39", "merges": 82, "more than two parents": 1, "project": "yarl", "rank": 61, "seconds": 1.7, "textual conflict": 5, "url": "https://github.com/aio-libs/yarl", "version": "1.25.1"}
+{"clean, code differs": 1, "clean, no program file differs": 3, "clean, only comments, layout or version differ": 1, "clean, same tree": 4089, "head": "031a26a7839ac24c63f0197bd01473f8b98ab400", "merges": 4298, "project": "pip", "rank": 53, "seconds": 6.0, "textual conflict": 204, "url": "https://github.com/pypa/pip", "version": "26.3.1"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "fastapi", "rank": 63, "seconds": 0.5, "url": "https://github.com/fastapi/fastapi", "version": "0.168.5"}
+{"drop": "fewer than 50 merges", "merges": 23, "project": "websockets", "rank": 64, "seconds": 0.4, "url": "https://github.com/python-websockets/websockets", "version": "17.4"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "propcache", "rank": 65, "seconds": 0.4, "url": "https://github.com/aio-libs/propcache", "version": "0.5.4"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "python-multipart", "rank": 66, "seconds": 0.4, "url": "https://github.com/kludex/python-multipart", "version": "0.0.37"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "frozenlist", "rank": 67, "seconds": 0.6, "url": "https://github.com/aio-libs/frozenlist", "version": "1.8.0"}
+{"drop": "fewer than 50 merges", "merges": 20, "project": "sniffio", "rank": 68, "seconds": 0.4, "url": "https://github.com/python-trio/sniffio", "version": "1.3.1"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pydantic-settings", "rank": 69, "seconds": 0.4, "url": "https://github.com/pydantic/pydantic-settings", "version": "2.16.4"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "aiosignal", "rank": 70, "seconds": 0.4, "url": "https://github.com/aio-libs/aiosignal", "version": "1.4.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "aiohappyeyeballs", "rank": 71, "seconds": 0.5, "url": "https://github.com/aio-libs/aiohappyeyeballs", "version": "2.7.1"}
+{"drop": "license", "project": "tqdm", "rank": 73, "seconds": 0.0, "url": "https://github.com/tqdm/tqdm", "version": "4.70.2"}
+{"clean, same tree": 59, "head": "e24fa719428229db5efeb8aee74ce6d03329df5d", "merges": 75, "project": "pyasn1", "rank": 74, "seconds": 1.6, "textual conflict": 16, "url": "https://github.com/pyasn1/pyasn1", "version": "0.6.5"}
+{"clean, same tree": 57, "head": "7eadfa35de4557c1b3486be8496cc7f6052daca6", "merges": 93, "project": "pytz", "rank": 75, "seconds": 1.6, "textual conflict": 36, "url": "https://github.com/stub42/pytz", "version": "2026.6"}
+{"drop": "fewer than 50 merges", "merges": 42, "project": "httpx2", "rank": 76, "seconds": 0.6, "url": "https://github.com/pydantic/httpx2", "version": "2.18.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "truststore", "rank": 77, "seconds": 0.3, "url": "https://github.com/sethmlarson/truststore", "version": "0.10.5"}
+{"drop": "repository already seen", "project": "httpcore2", "rank": 78, "seconds": 0.0, "url": "https://github.com/pydantic/httpx2", "version": "2.18.2"}
+{"drop": "no pure wheel", "project": "ruff", "rank": 80, "seconds": 0.0, "url": "https://github.com/astral-sh/ruff", "version": "0.17.8"}
+{"drop": "repository already seen", "project": "google-auth", "rank": 81, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.63.7"}
+{"drop": "no pure wheel", "project": "lxml", "rank": 82, "seconds": 0.0, "url": "https://github.com/lxml/lxml", "version": "6.2.1"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "trove-classifiers", "rank": 83, "seconds": 0.3, "url": "https://github.com/pypa/trove-classifiers", "version": "2026.9.21.13"}
+{"drop": "no pure wheel", "project": "jiter", "rank": 84, "seconds": 0.0, "url": "https://github.com/pydantic/jiter", "version": "0.21.0"}
+{"clean, code differs": 2, "clean, no program file differs": 11, "clean, same tree": 776, "head": "8d67a9e4d5ab98ebb55a20f231537bf35a8fd6e4", "merges": 1055, "project": "aiohttp", "rank": 62, "seconds": 7.7, "textual conflict": 266, "url": "https://github.com/aio-libs/aiohttp", "version": "3.14.5"}
+{"drop": "no pure wheel", "project": "scipy", "rank": 86, "seconds": 0.0, "url": "https://github.com/scipy/scipy", "version": "1.18.1"}
+{"clean, same tree": 100, "head": "72a0d432ffbd14ef7f5d8d41798a3c296db53cfd", "merges": 100, "project": "tenacity", "rank": 87, "seconds": 1.1, "url": "https://github.com/jd/tenacity", "version": "9.2.1"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "hatchling", "rank": 88, "seconds": 0.4, "url": "https://github.com/pypa/hatch", "version": "1.33.0"}
+{"drop": "no pure wheel", "project": "pyarrow", "rank": 89, "seconds": 0.0, "url": "https://github.com/apache/arrow", "version": "27.0.0"}
+{"drop": "no pure wheel", "project": "greenlet", "rank": 90, "seconds": 0.0, "url": "https://github.com/python-greenlet/greenlet", "version": "3.5.6"}
+{"drop": "no pure wheel", "project": "regex", "rank": 91, "seconds": 0.0, "url": "https://github.com/mrabarnett/mrab-regex", "version": "2026.12.26"}
+{"clean, same tree": 45, "head": "0c614e2d8a1d0d15e7b88b577dc71d0280210b0e", "merges": 61, "project": "pyparsing", "rank": 92, "seconds": 3.1, "textual conflict": 16, "url": "https://github.com/pyparsing/pyparsing", "version": "3.3.4"}
+{"drop": "no pure wheel", "project": "psutil", "rank": 93, "seconds": 0.0, "url": "https://github.com/giampaolo/psutil", "version": "7.2.2"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "pyasn1-modules", "rank": 94, "seconds": 0.3, "url": "https://github.com/pyasn1/pyasn1-modules", "version": "0.4.2"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "openai", "rank": 96, "seconds": 0.5, "url": "https://github.com/openai/openai-python", "version": "3.76.1"}
+{"drop": "no pure wheel", "project": "watchfiles", "rank": 97, "seconds": 0.0, "url": "https://github.com/samuelcolvin/watchfiles", "version": "1.3.0"}
+{"drop": "no GitHub repository", "project": "grpcio-status", "rank": 98, "seconds": 0.0, "url": null, "version": "1.86.1"}
+{"drop": "no pure wheel", "project": "grpcio", "rank": 100, "seconds": 0.0, "url": "https://github.com/grpc/grpc", "version": "1.86.1"}
+{"drop": "no GitHub repository", "project": "openpyxl", "rank": 101, "seconds": 0.0, "url": null, "version": "3.1.5"}
+{"drop": "no GitHub repository", "project": "et-xmlfile", "rank": 102, "seconds": 0.0, "url": null, "version": "2.0.0"}
+{"drop": "fewer than 50 merges", "merges": 45, "project": "wheel", "rank": 103, "seconds": 0.4, "url": "https://github.com/pypa/wheel", "version": "0.48.0"}
+{"drop": "fewer than 50 merges", "merges": 49, "project": "soupsieve", "rank": 104, "seconds": 0.4, "url": "https://github.com/facelessuser/soupsieve", "version": "4.1.6"}
+{"drop": "repository already seen", "project": "opentelemetry-semantic-conventions", "rank": 106, "seconds": 0.0, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "0.67b2"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 2633, "project": "googleapis-common-protos", "rank": 72, "seconds": 11.7, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.76.0"}
+{"drop": "repository already seen", "project": "opentelemetry-sdk", "rank": 108, "seconds": 0.0, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"drop": "repository already seen", "project": "google-api-core", "rank": 109, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.46.2"}
+{"clean, no program file differs": 2, "clean, same tree": 149, "head": "844c77e3b443a1b615e42ba68e47ca1a6779850f", "merges": 176, "project": "coverage", "rank": 107, "seconds": 2.3, "textual conflict": 25, "url": "https://github.com/coveragepy/coveragepy", "version": "7.18.0"}
+{"clean, code differs": 2, "clean, no program file differs": 6, "clean, same tree": 2824, "head": "2f22510e534e46d6260074955fa6bbc3701dcf80", "merges": 2893, "project": "sqlalchemy", "rank": 85, "seconds": 8.8, "textual conflict": 61, "url": "https://github.com/sqlalchemy/sqlalchemy", "version": "2.1.10"}
+{"drop": "no GitHub repository", "project": "beautifulsoup4", "rank": 112, "seconds": 0.0, "url": null, "version": "4.15.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "shellingham", "rank": 113, "seconds": 0.3, "url": "https://github.com/sarugaku/shellingham", "version": "1.5.4"}
+{"clean, same tree": 88, "head": "528341bdd3b0a60b68823050865b18243e6c49ac", "merges": 96, "project": "mcp", "rank": 110, "seconds": 2.5, "textual conflict": 8, "url": "https://github.com/modelcontextprotocol/python-sdk", "version": "2.4.1"}
+{"clean, same tree": 97, "head": "32d4566aaa9cfb0fac45de4c27a2d1de1ce2c030", "merges": 101, "project": "distro", "rank": 111, "seconds": 0.9, "textual conflict": 4, "url": "https://github.com/python-distro/distro", "version": "1.9.0"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "mypy-extensions", "rank": 114, "seconds": 0.4, "url": "https://github.com/python/mypy_extensions", "version": "1.2.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "typer", "rank": 115, "seconds": 0.5, "url": "https://github.com/fastapi/typer", "version": "0.30.1"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "docstring-parser", "rank": 116, "seconds": 0.5, "url": "https://github.com/rr-/docstring_parser", "version": "0.18.0"}
+{"drop": "fewer than 50 merges", "merges": 10, "project": "huggingface-hub", "rank": 118, "seconds": 0.4, "url": "https://github.com/huggingface/huggingface_hub", "version": "2.8.0"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "defusedxml", "rank": 120, "seconds": 0.3, "url": "https://github.com/tiran/defusedxml", "version": "0.7.1"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "editables", "rank": 121, "seconds": 0.4, "url": "https://github.com/pfmoore/editables", "version": "0.6"}
+{"clean, same tree": 319, "head": "82ec154bcdfad06492a23df76d6146b5ee6a3e66", "merges": 320, "project": "dnspython", "rank": 117, "seconds": 1.5, "textual conflict": 1, "url": "https://github.com/rthalley/dnspython", "version": "2.9.2"}
+{"clean, same tree": 51, "head": "441aad3cf5164ed0d3453f4fb9c9bfc4db15662f", "merges": 60, "project": "wcwidth", "rank": 119, "seconds": 1.9, "textual conflict": 9, "url": "https://github.com/jquast/wcwidth", "version": "0.9.6"}
+{"drop": "no pure wheel", "project": "uvloop", "rank": 124, "seconds": 0.0, "url": "https://github.com/magicstack/uvloop", "version": "0.24.0"}
+{"clean, same tree": 100, "head": "841634ed2a0da5d5ac2d867db533da8131266cb2", "merges": 101, "project": "colorama", "rank": 123, "seconds": 1.1, "textual conflict": 1, "url": "https://github.com/tartley/colorama", "version": "0.4.6"}
+{"drop": "repository already seen", "project": "opentelemetry-proto", "rank": 126, "seconds": 0.0, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"drop": "fewer than 50 merges", "merges": 23, "project": "cachetools", "rank": 125, "seconds": 0.3, "url": "https://github.com/tkem/cachetools", "version": "8.0.5"}
+{"drop": "repository already seen", "project": "proto-plus", "rank": 128, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.29.0"}
+{"drop": "no pure wheel", "project": "httptools", "rank": 129, "seconds": 0.0, "url": "https://github.com/magicstack/httptools", "version": "0.9.0"}
+{"drop": "fewer than 50 merges", "merges": 23, "project": "pytest-asyncio", "rank": 127, "seconds": 0.4, "url": "https://github.com/pytest-dev/pytest-asyncio", "version": "1.5.0"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-otlp-proto-common", "rank": 133, "seconds": 0.0, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"clean, same tree": 75, "head": "a8cb1260170754f2aff9022cfd252c488098e813", "merges": 81, "project": "pytest-cov", "rank": 135, "seconds": 1.1, "textual conflict": 6, "url": "https://github.com/pytest-dev/pytest-cov", "version": "7.1.0"}
+{"clean, same tree": 899, "head": "b8ddbea92fd41f6c6086d73197922bceed6d9924", "merges": 949, "project": "networkx", "rank": 122, "seconds": 3.2, "textual conflict": 50, "url": "https://github.com/networkx/networkx", "version": "3.7"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "tomli", "rank": 136, "seconds": 0.5, "url": "https://github.com/hukkin/tomli", "version": "2.5.0"}
+{"drop": "no pure wheel", "project": "hf-xet", "rank": 139, "seconds": 0.0, "url": "https://github.com/huggingface/xet-core", "version": "1.8.2"}
+{"clean, same tree": 1626, "head": "950200bd5de6482b63694014ffc80cdb95075a32", "merges": 1658, "no common history": 3, "project": "fonttools", "rank": 130, "seconds": 3.9, "textual conflict": 29, "url": "https://github.com/fonttools/fonttools", "version": "4.69.1"}
+{"drop": "no GitHub repository", "project": "sortedcontainers", "rank": 141, "seconds": 0.0, "url": null, "version": "2.4.0"}
+{"clean, same tree": 240, "head": "42c88d42bcedf7f00cdf886aa6a3082a116dbde3", "merges": 260, "project": "s3fs", "rank": 142, "seconds": 1.1, "textual conflict": 20, "url": "https://github.com/fsspec/s3fs", "version": "2026.9.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "exceptiongroup", "rank": 143, "seconds": 0.5, "url": "https://github.com/agronholm/exceptiongroup", "version": "1.3.2"}
+{"clean, no program file differs": 1, "clean, same tree": 153, "head": "63129fe2c1a9afa0d84cca0aa991a803ff9d19ce", "merges": 154, "project": "virtualenv", "rank": 140, "seconds": 4.4, "url": "https://github.com/pypa/virtualenv", "version": "21.19.0"}
+{"drop": "no pure wheel", "project": "msgpack", "rank": 146, "seconds": 0.0, "url": "https://github.com/msgpack/msgpack-python", "version": "1.2.4"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-otlp-proto-http", "rank": 147, "seconds": 0.0, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"drop": "license", "project": "psycopg2-binary", "rank": 148, "seconds": 0.0, "url": "https://github.com/psycopg/psycopg2", "version": "2.9.13"}
+{"clean, same tree": 266, "head": "c1cf11f90790154ce94d09da017d3a52b89c7615", "merges": 290, "project": "redis", "rank": 138, "seconds": 4.5, "textual conflict": 24, "url": "https://github.com/redis/redis-py", "version": "8.2.1"}
+{"drop": "fewer than 50 merges", "merges": 26, "project": "distlib", "rank": 150, "seconds": 0.4, "url": "https://github.com/pypa/distlib", "version": "0.4.5"}
+{"drop": "license", "project": "psycopg", "rank": 151, "seconds": 0.0, "url": "https://github.com/psycopg/psycopg", "version": "3.3.11"}
+{"drop": "no pure wheel", "project": "tiktoken", "rank": 152, "seconds": 0.0, "url": "https://github.com/openai/tiktoken", "version": "0.14.0"}
+{"clean, same tree": 57, "head": "11d5760795f7b0166d824fbbf7d201e72a7ea1e0", "merges": 60, "project": "mako", "rank": 144, "seconds": 1.4, "textual conflict": 3, "url": "https://github.com/sqlalchemy/mako", "version": "1.4.3"}
+{"drop": "license", "project": "orjson", "rank": 155, "seconds": 0.0, "url": "https://github.com/ijl/orjson", "version": "3.13.0"}
+{"drop": "no pure wheel", "project": "tokenizers", "rank": 156, "seconds": 0.0, "url": "https://github.com/huggingface/tokenizers", "version": "1.0.1"}
+{"drop": "license", "project": "psycopg-binary", "rank": 157, "seconds": 0.0, "url": "https://github.com/psycopg/psycopg", "version": "3.3.11"}
+{"drop": "no pure wheel", "project": "scikit-learn", "rank": 158, "seconds": 0.0, "url": "https://github.com/scikit-learn/scikit-learn", "version": "1.10.0"}
+{"drop": "no GitHub repository", "project": "execnet", "rank": 159, "seconds": 0.0, "url": null, "version": "2.1.2"}
+{"drop": "fewer than 50 merges", "merges": 17, "project": "threadpoolctl", "rank": 153, "seconds": 0.4, "url": "https://github.com/joblib/threadpoolctl", "version": "3.8.0"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "prompt-toolkit", "rank": 161, "seconds": 0.5, "url": "https://github.com/prompt-toolkit/python-prompt-toolkit", "version": "3.0.53"}
+{"clean, same tree": 55, "head": "b92b61d6fc4f01fd5670073449e04ba06a280fb6", "merges": 55, "project": "cloudpickle", "rank": 149, "seconds": 1.6, "url": "https://github.com/cloudpipe/cloudpickle", "version": "3.1.3"}
+{"clean, same tree": 365, "head": "a0764f3e6c86183a5549b040295ba0e8b326e087", "merges": 371, "project": "pytest-xdist", "rank": 160, "seconds": 1.5, "textual conflict": 6, "url": "https://github.com/pytest-dev/pytest-xdist", "version": "3.9.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "email-validator", "rank": 164, "seconds": 0.5, "url": "https://github.com/joshdata/python-email-validator", "version": "2.4.0"}
+{"clean, same tree": 228, "head": "672971d66a2ef9f85151e53283113f33d642dabd", "merges": 241, "project": "itsdangerous", "rank": 163, "seconds": 1.0, "textual conflict": 13, "url": "https://github.com/pallets/itsdangerous", "version": "2.2.0"}
+{"clean, same tree": 140, "head": "bcd5f7be229e14089052be7e3b527ebcea0ae7b8", "merges": 142, "project": "requests-toolbelt", "rank": 165, "seconds": 1.1, "textual conflict": 2, "url": "https://github.com/requests/toolbelt", "version": "1.0.0"}
+{"clean, same tree": 123, "head": "94bc845ca04d1cf417a27fecad2a6352a4d71d2a", "merges": 129, "project": "pypdf", "rank": 162, "seconds": 2.9, "textual conflict": 6, "url": "https://github.com/py-pdf/pypdf", "version": "7.4.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "httpx-sse", "rank": 168, "seconds": 0.3, "url": "https://github.com/florimondmanca/httpx-sse", "version": "0.4.3"}
+{"drop": "no pure wheel", "project": "uv", "rank": 169, "seconds": 0.0, "url": "https://github.com/astral-sh/uv", "version": "0.14.0"}
+{"drop": "no pure wheel", "project": "matplotlib", "rank": 170, "seconds": 0.0, "url": "https://github.com/matplotlib/matplotlib", "version": "3.11.2"}
+{"clean, same tree": 111, "head": "ecd62cea7a258be05bc8460d2674ad5c62e97215", "merges": 114, "project": "joblib", "rank": 167, "seconds": 1.5, "textual conflict": 3, "url": "https://github.com/joblib/joblib", "version": "1.6.0"}
+{"clean, same tree": 219, "head": "46d56283ee07b71a11dc77c6bb1858488a3fc82d", "merges": 223, "project": "hpack", "rank": 172, "seconds": 0.9, "textual conflict": 4, "url": "https://github.com/python-hyper/hpack", "version": "4.2.0"}
+{"clean, same tree": 88, "head": "d95e7cfb36b3e0096bb969283ec6e069e849c8b1", "merges": 88, "project": "anthropic", "rank": 166, "seconds": 4.3, "url": "https://github.com/anthropics/anthropic-sdk-python", "version": "2.25.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "isodate", "rank": 174, "seconds": 0.3, "url": "https://github.com/gweis/isodate", "version": "0.7.2"}
+{"clean, same tree": 113, "head": "f2b33e45dae189c1c79df50bd645782af4613f41", "merges": 115, "project": "hyperframe", "rank": 175, "seconds": 1.0, "textual conflict": 2, "url": "https://github.com/python-hyper/hyperframe", "version": "6.2.1"}
+{"clean, same tree": 393, "head": "caff98003483e6cda7fa1e728d0016e56092c0ed", "merges": 399, "project": "h2", "rank": 173, "seconds": 2.3, "textual conflict": 6, "url": "https://github.com/python-hyper/h2", "version": "4.4.1"}
+{"drop": "no pure wheel", "project": "zstandard", "rank": 177, "seconds": 0.0, "url": "https://github.com/indygreg/python-zstandard", "version": "0.26.0"}
+{"drop": "no pure wheel", "project": "kiwisolver", "rank": 178, "seconds": 0.0, "url": "https://github.com/nucleic/kiwi", "version": "1.5.1"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "python-discovery", "rank": 176, "seconds": 0.4, "url": "https://github.com/tox-dev/python-discovery", "version": "1.9.16"}
+{"drop": "fewer than 50 merges", "merges": 31, "project": "tzlocal", "rank": 180, "seconds": 0.3, "url": "https://github.com/regebro/tzlocal", "version": "5.4.5"}
+{"drop": "license", "project": "pymupdf", "rank": 181, "seconds": 0.0, "url": "https://github.com/pymupdf/pymupdf", "version": "2.3"}
+{"drop": "fewer than 50 merges", "merges": 42, "project": "xlsxwriter", "rank": 182, "seconds": 0.4, "url": "https://github.com/jmcnamara/xlsxwriter", "version": "3.3.7"}
+{"clean, same tree": 169, "head": "02812054aec71288b9d5d817090518d039a50073", "merges": 172, "project": "nodeenv", "rank": 179, "seconds": 1.1, "textual conflict": 3, "url": "https://github.com/ekalinin/nodeenv", "version": "1.12.0"}
+{"drop": "no pure wheel", "project": "contourpy", "rank": 184, "seconds": 0.0, "url": "https://github.com/contourpy/contourpy", "version": "1.4.0"}
+{"drop": "license", "project": "azure-core", "rank": 185, "seconds": 0.0, "url": "https://github.com/azure/azure-sdk-for-python", "version": "1.41.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "rsa", "rank": 183, "seconds": 0.4, "url": "https://github.com/sybrenstuvel/python-rsa", "version": "4.9.1"}
+{"drop": "repository already seen", "project": "google-cloud-core", "rank": 188, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.9.2"}
+{"clean, same tree": 435, "head": "51606377bbb1ceb7f557b54dba9bf43fcab4fc4b", "merges": 468, "project": "mypy", "rank": 171, "seconds": 5.8, "textual conflict": 33, "url": "https://github.com/python/mypy", "version": "2.5.0"}
+{"drop": "no GitHub repository", "project": "ruamel-yaml", "rank": 190, "seconds": 0.0, "url": null, "version": "0.19.1"}
+{"clean, same tree": 58, "head": "29c22069853fefb3db3e196adb6fcd63174a852e", "merges": 58, "project": "cycler", "rank": 189, "seconds": 1.4, "url": "https://github.com/matplotlib/cycler", "version": "0.12.1"}
+{"clean, same tree": 112, "head": "90085e176fc807c390a349a196b214325259dd58", "merges": 138, "project": "opentelemetry-instrumentation", "rank": 187, "seconds": 2.2, "textual conflict": 26, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, no program file differs": 1, "clean, same tree": 69, "head": "c3364059663df1ddce32799d6b1922af89a345f6", "merges": 72, "project": "blinker", "rank": 192, "seconds": 1.0, "textual conflict": 2, "url": "https://github.com/pallets-eco/blinker", "version": "1.9.0"}
+{"clean, no program file differs": 30, "clean, same tree": 294, "head": "edd41a01e7853958afe578df97198400fc13c80f", "merges": 352, "project": "pyopenssl", "rank": 191, "seconds": 2.7, "textual conflict": 28, "url": "https://github.com/pyca/pyopenssl", "version": "26.5.1"}
+{"clean, same tree": 253, "head": "b6cff278b0bfa515884da4037a175e2fe9318c7e", "merges": 262, "project": "websocket-client", "rank": 194, "seconds": 1.1, "textual conflict": 9, "url": "https://github.com/websocket-client/websocket-client", "version": "1.9.2"}
+{"clean, code differs": 2, "clean, same tree": 399, "head": "58efb896bd5d332d0afc5c74230a1682187a4087", "merges": 421, "project": "msal", "rank": 195, "seconds": 2.0, "textual conflict": 20, "url": "https://github.com/azuread/microsoft-authentication-library-for-python", "version": "1.40.0"}
+{"clean, same tree": 403, "head": "44379f4a346794d883a246bd302cbb4c3cdd90a0", "merges": 404, "project": "mpmath", "rank": 196, "seconds": 2.1, "textual conflict": 1, "url": "https://github.com/mpmath/mpmath", "version": "1.4.1"}
+{"drop": "no pure wheel", "project": "librt", "rank": 198, "seconds": 0.0, "url": "https://github.com/mypyc/librt", "version": "0.17.0"}
+{"drop": "no pure wheel", "project": "bcrypt", "rank": 199, "seconds": 0.0, "url": "https://github.com/pyca/bcrypt", "version": "5.1.0"}
+{"drop": "repository already seen", "project": "google-crc32c", "rank": 200, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.9.1"}
+{"drop": "no pure wheel", "project": "pynacl", "rank": 201, "seconds": 0.0, "url": "https://github.com/pyca/pynacl", "version": "1.6.2"}
+{"clean, same tree": 69, "head": "ab55f922cc5d7317abbfd09f7ea4ba5f64d7c41a", "merges": 76, "project": "jsonpointer", "rank": 202, "seconds": 0.9, "textual conflict": 7, "url": "https://github.com/stefankoegl/python-json-pointer", "version": "3.13"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "google-genai", "rank": 203, "seconds": 0.5, "url": "https://github.com/googleapis/python-genai", "version": "3.12.0"}
+{"drop": "repository already seen", "project": "google-cloud-storage", "rank": 204, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "3.18.2"}
+{"clean, same tree": 100, "head": "f97233ee386eb076e4892776f8c538783303cab4", "merges": 101, "project": "prometheus-client", "rank": 197, "seconds": 1.9, "textual conflict": 1, "url": "https://github.com/prometheus/client_python", "version": "0.27.0"}
+{"clean, code differs": 1, "clean, same tree": 56, "head": "3ecc8afb63e26e134533f4e80dccae932349f20a", "merges": 61, "project": "chardet", "rank": 206, "seconds": 2.9, "textual conflict": 4, "url": "https://github.com/chardet/chardet", "version": "7.8.0"}
+{"drop": "repository already seen", "project": "google-cloud-bigquery", "rank": 207, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "3.47.2"}
+{"clean, same tree": 201, "head": "9fa92431783bfc91c2ef798db094e60da1cdd5ef", "merges": 212, "project": "narwhals", "rank": 205, "seconds": 3.2, "textual conflict": 11, "url": "https://github.com/narwhals-dev/narwhals", "version": "2.31.0"}
+{"drop": "repository already seen", "project": "google-resumable-media", "rank": 209, "seconds": 0.0, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.11.1"}
+{"clean, same tree": 59, "head": "c675099fbf384a979ca8adb2949690c9c429d3de", "merges": 100, "project": "jaraco-functools", "rank": 208, "seconds": 1.1, "textual conflict": 41, "url": "https://github.com/jaraco/jaraco.functools", "version": "4.6.0"}
+{"drop": "no pure wheel", "project": "onnxruntime", "rank": 211, "seconds": 0.0, "url": "https://github.com/microsoft/onnxruntime", "version": "1.32.0"}
+{"drop": "no pure wheel", "project": "xxhash", "rank": 212, "seconds": 0.0, "url": "https://github.com/ifduyue/python-xxhash", "version": "4.1.0"}
+{"clean, code differs": 1, "clean, no program file differs": 5, "clean, only comments, layout or version differ": 1, "clean, same tree": 233, "head": "99f7ed9850aef2296352234a9ae6298129f350f9", "merges": 341, "project": "keyring", "rank": 210, "seconds": 1.6, "textual conflict": 101, "url": "https://github.com/jaraco/keyring", "version": "25.7.0"}
+{"clean, same tree": 254, "head": "0eece1ac88cc05b524632552654a9c007227f90b", "merges": 261, "project": "flatbuffers", "rank": 213, "seconds": 2.3, "textual conflict": 7, "url": "https://github.com/google/flatbuffers", "version": "26.12.11"}
+{"clean, same tree": 43, "head": "436d6363d13b08f4a164381cc44c57c72832e52d", "merges": 72, "project": "jaraco-classes", "rank": 215, "seconds": 1.7, "textual conflict": 29, "url": "https://github.com/jaraco/jaraco.classes", "version": "3.4.0"}
+{"drop": "repository already seen", "project": "langchain", "rank": 216, "seconds": 0.0, "url": "https://github.com/langchain-ai/langchain", "version": "1.7.1"}
+{"drop": "no GitHub repository", "project": "jeepney", "rank": 219, "seconds": 0.0, "url": null, "version": "0.9.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "asgiref", "rank": 220, "seconds": 0.4, "url": "https://github.com/django/asgiref", "version": "3.14.0"}
+{"clean, same tree": 354, "head": "d891900454f8094de1b20884add75f98bb7ee603", "merges": 361, "project": "dill", "rank": 221, "seconds": 1.0, "textual conflict": 7, "url": "https://github.com/uqfoundation/dill", "version": "0.4.1"}
+{"clean, same tree": 88, "head": "7354c684cc8c0a4bf3aea1f94a8ac5d1a0019d7d", "merges": 91, "project": "decorator", "rank": 223, "seconds": 1.0, "textual conflict": 3, "url": "https://github.com/micheles/decorator", "version": "5.3.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "secretstorage", "rank": 224, "seconds": 0.3, "url": "https://github.com/mitya57/secretstorage", "version": "3.5.0"}
+{"clean, same tree": 47, "head": "7d5dde550ad040a29cfa8f63bb8f0a5234c82691", "merges": 76, "project": "jaraco-context", "rank": 225, "seconds": 1.5, "textual conflict": 29, "url": "https://github.com/jaraco/jaraco.context", "version": "6.1.2"}
+{"clean, code differs": 1, "clean, same tree": 1082, "head": "e2d26b6868e6eeb7cced42d72e49efb5530876d4", "merges": 1090, "project": "pre-commit", "rank": 226, "seconds": 1.8, "textual conflict": 7, "url": "https://github.com/pre-commit/pre-commit", "version": "4.7.0"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 114, "project": "langchain-core", "rank": 214, "seconds": 10.0, "url": "https://github.com/langchain-ai/langchain", "version": "1.9.7"}
+{"drop": "no pure wheel", "project": "asyncpg", "rank": 228, "seconds": 0.2, "url": "https://github.com/magicstack/asyncpg", "version": "0.32.0"}
+{"drop": "no pure wheel", "project": "grpcio-tools", "rank": 229, "seconds": 0.3, "url": "https://github.com/grpc/grpc", "version": "1.86.1"}
+{"clean, same tree": 157, "head": "4cf2047b47f00848790673e8e6242af74184b63e", "merges": 157, "project": "cfgv", "rank": 230, "seconds": 1.1, "url": "https://github.com/asottile/cfgv", "version": "3.5.0"}
+{"drop": "repository already seen", "project": "mcp-types", "rank": 231, "seconds": 0.1, "url": "https://github.com/modelcontextprotocol/python-sdk", "version": "2.4.1"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "webencodings", "rank": 232, "seconds": 0.5, "url": "https://github.com/courtbouillon/webencodings", "version": "0.6.1"}
+{"drop": "fewer than 50 merges", "merges": 26, "project": "deprecated", "rank": 233, "seconds": 0.4, "url": "https://github.com/laurent-laporte-pro/deprecated", "version": "3.0.1"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "joserfc", "rank": 234, "seconds": 0.5, "url": "https://github.com/authlib/joserfc", "version": "1.8.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "python-docx", "rank": 235, "seconds": 0.5, "url": "https://github.com/python-openxml/python-docx", "version": "1.2.0"}
+{"clean, same tree": 382, "head": "5b827c434e2076df28ef708c0ac14cbc8b63fad9", "merges": 455, "project": "sentry-sdk", "rank": 227, "seconds": 5.3, "textual conflict": 73, "url": "https://github.com/getsentry/sentry-python", "version": "3.1.0"}
+{"clean, no program file differs": 1, "clean, same tree": 614, "head": "5cd03f7bad06ade0a7ec1b7eb8988b3166921cc4", "merges": 623, "project": "traitlets", "rank": 236, "seconds": 1.5, "textual conflict": 8, "url": "https://github.com/ipython/traitlets", "version": "5.16.1"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "toml", "rank": 237, "seconds": 0.6, "url": "https://github.com/uiri/toml", "version": "0.10.2"}
+{"drop": "repository already seen", "project": "opentelemetry-util-http", "rank": 239, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, same tree": 49, "head": "d82b23c42d7a7e2402903e71e7a7f03014a00076", "merges": 50, "project": "backoff", "rank": 238, "seconds": 1.0, "textual conflict": 1, "url": "https://github.com/litl/backoff", "version": "2.2.1"}
+{"clean, code differs": 3, "clean, no program file differs": 2, "clean, same tree": 930, "head": "69aaa75b65d1c1eecdd435398ba5c646b0a504bd", "merges": 982, "project": "gitpython", "rank": 240, "seconds": 3.9, "textual conflict": 47, "url": "https://github.com/gitpython-developers/gitpython", "version": "3.2.1"}
+{"drop": "no pure wheel", "project": "rapidfuzz", "rank": 242, "seconds": 0.5, "url": "https://github.com/rapidfuzz/rapidfuzz", "version": "4.0.1"}
+{"drop": "fewer than 50 merges", "merges": 39, "project": "ptyprocess", "rank": 243, "seconds": 0.5, "url": "https://github.com/pexpect/ptyprocess", "version": "0.7.0"}
+{"drop": "no pure wheel", "project": "playwright", "rank": 244, "seconds": 0.2, "url": "https://github.com/microsoft/playwright-python", "version": "1.66.1"}
+{"drop": "no GitHub repository", "project": "docutils", "rank": 245, "seconds": 0.1, "url": null, "version": "0.23.2"}
+{"clean, same tree": 77, "head": "8e46228e5a1ad3f688b21c6b3917d15dd0f7c581", "merges": 77, "project": "uritemplate", "rank": 246, "seconds": 1.6, "url": "https://github.com/python-hyper/uritemplate", "version": "4.2.0"}
+{"clean, code differs": 18, "clean, no program file differs": 9, "clean, only comments, layout or version differ": 1, "clean, same tree": 11359, "head": "0e98924aa6e5aee612cbe94dcce0f2af10583a86", "merges": 12427, "more than two parents": 4, "project": "sympy", "rank": 193, "seconds": 32.7, "textual conflict": 1036, "url": "https://github.com/sympy/sympy", "version": "1.14.0"}
+{"clean, code differs": 1, "clean, same tree": 49, "head": "a767d2daa8ef4549d497b67a0304561c2eb4b858", "merges": 52, "project": "asn1crypto", "rank": 247, "seconds": 1.7, "textual conflict": 2, "url": "https://github.com/wbond/asn1crypto", "version": "1.5.1"}
+{"clean, code differs": 1, "clean, same tree": 127, "head": "5b0b1e1d95a92ed9803e6f5518dc42399bf4e9f0", "merges": 146, "project": "jsonpatch", "rank": 248, "seconds": 1.3, "textual conflict": 18, "url": "https://github.com/stefankoegl/python-json-patch", "version": "1.49"}
+{"drop": "fewer than 50 merges", "merges": 47, "project": "smmap", "rank": 249, "seconds": 0.4, "url": "https://github.com/gitpython-developers/smmap", "version": "5.0.3"}
+{"drop": "fewer than 50 merges", "merges": 17, "project": "aiofiles", "rank": 251, "seconds": 0.6, "url": "https://github.com/tinche/aiofiles", "version": "25.1.0"}
+{"clean, same tree": 57, "head": "1c822e07c803c1e502f1eafe21297319e7a7c898", "merges": 57, "project": "msal-extensions", "rank": 250, "seconds": 1.1, "url": "https://github.com/azuread/microsoft-authentication-extensions-for-python", "version": "1.3.1"}
+{"clean, code differs": 1, "clean, no program file differs": 1, "clean, same tree": 81, "head": "009e227ffa19a2b84704c14e3a99fb1fbd937d5b", "merges": 86, "project": "gitdb", "rank": 252, "seconds": 1.2, "textual conflict": 3, "url": "https://github.com/gitpython-developers/gitdb", "version": "4.0.12"}
+{"drop": "no pure wheel", "project": "pypdfium2", "rank": 254, "seconds": 0.3, "url": "https://github.com/pypdfium2-team/pypdfium2", "version": "5.16.1"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "pytest-timeout", "rank": 255, "seconds": 0.4, "url": "https://github.com/pytest-dev/pytest-timeout", "version": "2.4.0"}
+{"clean, no program file differs": 1, "clean, same tree": 265, "head": "fc8f062518b40bd0862aae870cdedf5d9c0c7fc3", "merges": 281, "project": "pexpect", "rank": 253, "seconds": 1.7, "textual conflict": 15, "url": "https://github.com/pexpect/pexpect", "version": "4.9.0"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-otlp-common", "rank": 256, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "0.67b2"}
+{"drop": "fewer than 50 merges", "merges": 9, "project": "python-pptx", "rank": 257, "seconds": 0.5, "url": "https://github.com/scanny/python-pptx", "version": "1.0.2"}
+{"drop": "fewer than 50 merges", "merges": 27, "project": "structlog", "rank": 259, "seconds": 0.6, "url": "https://github.com/hynek/structlog", "version": "26.1.0"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "executing", "rank": 260, "seconds": 0.4, "url": "https://github.com/alexmojaki/executing", "version": "2.3.0"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 1018, "project": "azure-identity", "rank": 241, "seconds": 12.5, "url": "https://github.com/azure/azure-sdk-for-python", "version": "1.27.1"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "httplib2", "rank": 262, "seconds": 0.5, "url": "https://github.com/httplib2/httplib2", "version": "0.32.1"}
+{"clean, no program file differs": 2, "clean, same tree": 136, "head": "7d5bbe37a381913c2e86c135833ce4329c642cd0", "merges": 149, "project": "sqlparse", "rank": 261, "seconds": 1.4, "textual conflict": 11, "url": "https://github.com/andialbrecht/sqlparse", "version": "0.6.1"}
+{"clean, same tree": 107, "head": "134b7b401c7e2ee8d879994324321b73f2753e0b", "merges": 120, "project": "fastjsonschema", "rank": 263, "seconds": 1.2, "textual conflict": 13, "url": "https://github.com/horejsek/python-fastjsonschema", "version": "2.22.3"}
+{"drop": "repository already seen", "project": "google-auth-httplib2", "rank": 265, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "0.4.4"}
+{"clean, same tree": 621, "head": "5ced50eedef45f46fa77702f6a6c5e3272bb9278", "merges": 635, "project": "gunicorn", "rank": 264, "seconds": 1.8, "textual conflict": 14, "url": "https://github.com/benoitc/gunicorn", "version": "27.0.1"}
+{"drop": "no pure wheel", "project": "tornado", "rank": 267, "seconds": 0.2, "url": "https://github.com/tornadoweb/tornado", "version": "6.6.2"}
+{"clean, same tree": 227, "head": "9406446c506924122ae8766e2ae891bb671a8e97", "merges": 239, "project": "babel", "rank": 266, "seconds": 1.7, "textual conflict": 12, "url": "https://github.com/python-babel/babel", "version": "2.19.0"}
+{"drop": "fewer than 50 merges", "merges": 27, "project": "griffelib", "rank": 269, "seconds": 0.5, "url": "https://github.com/mkdocstrings/griffe", "version": "2.5.0"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-otlp-proto-grpc", "rank": 270, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"drop": "no pure wheel", "project": "brotli", "rank": 271, "seconds": 0.2, "url": "https://github.com/google/brotli", "version": "1.2.1"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "pytest-json-ctrf", "rank": 272, "seconds": 0.4, "url": "https://github.com/infopulse/pytest-common-test-report-json", "version": "0.6.5"}
+{"clean, no program file differs": 1, "clean, same tree": 135, "head": "53dec7a62b2f6ef6d7714fc76a63f9b8f341779e", "merges": 145, "project": "markdown", "rank": 268, "seconds": 1.9, "textual conflict": 9, "url": "https://github.com/python-markdown/markdown", "version": "3.11.5"}
+{"drop": "fewer than 50 merges", "merges": 42, "project": "tinycss2", "rank": 273, "seconds": 0.6, "url": "https://github.com/kozea/tinycss2", "version": "1.5.1"}
+{"drop": "no pure wheel", "project": "pyzmq", "rank": 274, "seconds": 0.3, "url": "https://github.com/zeromq/pyzmq", "version": "27.3.0"}
+{"drop": "repository already seen", "project": "grpc-google-iam-v1", "rank": 275, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "0.14.6"}
+{"drop": "repository already seen", "project": "google-auth-oauthlib", "rank": 277, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.6.0"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 112, "project": "google-api-python-client", "rank": 258, "seconds": 16.5, "url": "https://github.com/googleapis/google-api-python-client", "version": "2.204.1"}
+{"clean, code differs": 17, "clean, no program file differs": 9, "clean, only comments, layout or version differ": 4, "clean, same tree": 6409, "head": "a81db90e7595cf7d77569088b7afcf9c1ca3d6a6", "merges": 6538, "more than two parents": 5, "project": "ipython", "rank": 278, "seconds": 10.7, "textual conflict": 94, "url": "https://github.com/ipython/ipython", "version": "9.19.1"}
+{"clean, no program file differs": 1, "clean, same tree": 52, "head": "eb39be03008100a707df6c361ced685c955fe154", "merges": 54, "project": "parso", "rank": 280, "seconds": 1.2, "textual conflict": 1, "url": "https://github.com/davidhalter/parso", "version": "0.8.8"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-http-transport", "rank": 281, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "0.67b2"}
+{"clean, same tree": 424, "head": "dee5b68dcd0d76db3c57f293a2b2267b2760f913", "merges": 494, "project": "jedi", "rank": 279, "seconds": 3.1, "textual conflict": 70, "url": "https://github.com/davidhalter/jedi", "version": "0.20.2"}
+{"drop": "fewer than 50 merges", "merges": 46, "project": "xmltodict", "rank": 282, "seconds": 0.5, "url": "https://github.com/martinblech/xmltodict", "version": "1.1.1"}
+{"drop": "fewer than 50 merges", "merges": 45, "project": "asttokens", "rank": 283, "seconds": 0.6, "url": "https://github.com/gristlabs/asttokens", "version": "3.0.2"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "async-timeout", "rank": 284, "seconds": 0.6, "url": "https://github.com/aio-libs/async-timeout", "version": "5.0.1"}
+{"drop": "no pure wheel", "project": "ast-serialize", "rank": 285, "seconds": 0.2, "url": "https://github.com/mypyc/ast_serialize", "version": "0.13.1"}
+{"drop": "license", "project": "paramiko", "rank": 287, "seconds": 0.1, "url": "https://github.com/paramiko/paramiko", "version": "5.1.0"}
+{"drop": "fewer than 50 merges", "merges": 28, "project": "matplotlib-inline", "rank": 286, "seconds": 0.5, "url": "https://github.com/ipython/matplotlib-inline", "version": "0.2.2"}
+{"drop": "no pure wheel", "project": "watchdog", "rank": 289, "seconds": 0.2, "url": "https://github.com/gorakhargosh/watchdog", "version": "7.1.1"}
+{"drop": "repository already seen", "project": "azure-storage-blob", "rank": 290, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "12.31.1"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "black", "rank": 288, "seconds": 0.7, "url": "https://github.com/psf/black", "version": "26.12.0"}
+{"drop": "no GitHub repository", "project": "reportlab", "rank": 292, "seconds": 0.2, "url": null, "version": "5.2.0"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 521, "project": "transformers", "rank": 276, "seconds": 14.4, "url": "https://github.com/huggingface/transformers", "version": "5.27.1"}
+{"drop": "no pure wheel", "project": "snowflake-connector-python", "rank": 293, "seconds": 0.2, "url": "https://github.com/snowflakedb/drivers", "version": "5.4.0"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "pure-eval", "rank": 291, "seconds": 0.5, "url": "https://github.com/alexmojaki/pure_eval", "version": "0.2.4"}
+{"drop": "no pure wheel", "project": "litellm", "rank": 294, "seconds": 0.2, "url": "https://github.com/berriai/litellm", "version": "1.115.1"}
+{"drop": "fewer than 50 merges", "merges": 39, "project": "stack-data", "rank": 296, "seconds": 0.6, "url": "https://github.com/alexmojaki/stack_data", "version": "0.6.3"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "beartype", "rank": 297, "seconds": 0.6, "url": "https://github.com/beartype/beartype", "version": "0.23.1"}
+{"drop": "fewer than 50 merges", "merges": 27, "project": "aioitertools", "rank": 298, "seconds": 0.4, "url": "https://github.com/omnilib/aioitertools", "version": "0.13.0"}
+{"clean, same tree": 116, "head": "f713a579a4ea60f3acdc9efaf4f0940a8ec53ca7", "merges": 116, "project": "cachecontrol", "rank": 295, "seconds": 1.1, "url": "https://github.com/psf/cachecontrol", "version": "0.15.0"}
+{"drop": "fewer than 50 merges", "merges": 18, "project": "pyee", "rank": 299, "seconds": 0.6, "url": "https://github.com/jfhbrook/pyee", "version": "16.1.2"}
+{"clean, code differs": 1, "clean, no program file differs": 1, "clean, same tree": 64, "head": "10eb5dd4cd91cd92e2cc6709d8492355c3174859", "merges": 71, "project": "python-json-logger", "rank": 300, "seconds": 1.2, "textual conflict": 5, "url": "https://github.com/nhairs/python-json-logger", "version": "4.2.0"}
+{"clean, same tree": 104, "head": "184c9f56a87ede1276a5b33f5024204adb792cd2", "merges": 112, "project": "pyproject-hooks", "rank": 301, "seconds": 1.2, "textual conflict": 8, "url": "https://github.com/pypa/pyproject-hooks", "version": "1.3.3"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "build", "rank": 303, "seconds": 0.5, "url": "https://github.com/pypa/build", "version": "1.6.1"}
+{"clean, same tree": 140, "head": "c68dbfd922a0e22966cecef4c5140a2a5e54e663", "merges": 141, "project": "jupyter-core", "rank": 304, "seconds": 1.1, "textual conflict": 1, "url": "https://github.com/jupyter/jupyter_core", "version": "5.9.1"}
+{"clean, same tree": 398, "head": "466928eedbfb7df6d332e9d9959f3fc85c8fde7e", "merges": 438, "project": "cyclopts", "rank": 302, "seconds": 2.1, "textual conflict": 40, "url": "https://github.com/brianpugh/cyclopts", "version": "5.10.0"}
+{"clean, same tree": 130, "head": "29abfab1a90255232cd8ab6aab8a41e4f8a717da", "merges": 130, "project": "pathable", "rank": 305, "seconds": 1.1, "url": "https://github.com/p1c2u/pathable", "version": "0.6.0"}
+{"clean, same tree": 260, "head": "cfb73afdd2a7f358953f2a34f747fd0d0e9d6288", "merges": 263, "project": "nbformat", "rank": 307, "seconds": 1.2, "textual conflict": 3, "url": "https://github.com/jupyter/nbformat", "version": "5.11.1"}
+{"clean, same tree": 219, "head": "296bb2bf54fc67dbbb73652775357429c315a522", "merges": 220, "project": "jsonschema-path", "rank": 306, "seconds": 1.8, "textual conflict": 1, "url": "https://github.com/p1c2u/jsonschema-path", "version": "0.5.0"}
+{"clean, same tree": 185, "head": "b09d0bd40cc36ec9f84267cca91da17605aeb69c", "merges": 190, "project": "debugpy", "rank": 308, "seconds": 3.3, "textual conflict": 5, "url": "https://github.com/microsoft/debugpy", "version": "1.8.23"}
+{"drop": "fewer than 50 merges", "merges": 23, "project": "jsonref", "rank": 311, "seconds": 0.5, "url": "https://github.com/gazpachoking/jsonref", "version": "1.1.0"}
+{"clean, same tree": 137, "head": "7e6aacdda11ad89b0a935153b90cf9b91c4e74be", "merges": 145, "project": "croniter", "rank": 312, "seconds": 1.2, "textual conflict": 8, "url": "https://github.com/pallets-eco/croniter", "version": "8.0.1"}
+{"clean, same tree": 150, "head": "d6aef3ee92b5dd4faf7e6f68ab02812c483a284b", "merges": 156, "project": "sqlglot", "rank": 310, "seconds": 3.8, "textual conflict": 6, "url": "https://github.com/tobymao/sqlglot", "version": "30.41.0"}
+{"clean, same tree": 422, "head": "68c8727e1ed13d07c267cd08b780c256b3fee63f", "merges": 465, "project": "lark", "rank": 314, "seconds": 1.9, "textual conflict": 43, "url": "https://github.com/lark-parser/lark", "version": "1.3.1"}
+{"clean, same tree": 99, "head": "9e96552cfb9a7e38372d7c219686ecf6c0ddca17", "merges": 101, "project": "types-pyyaml", "rank": 313, "seconds": 3.0, "textual conflict": 2, "url": "https://github.com/python/typeshed", "version": "6.0.12.20261226"}
+{"clean, same tree": 74, "head": "f5326bfd7c5448b40051dd261a7304657977b838", "merges": 81, "project": "pyperclip", "rank": 316, "seconds": 1.0, "textual conflict": 7, "url": "https://github.com/asweigart/pyperclip", "version": "1.11.0"}
+{"drop": "no pure wheel", "project": "duckdb", "rank": 317, "seconds": 0.3, "url": "https://github.com/duckdb/duckdb-python", "version": "2.0.1"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 65, "head": "d323046752a9590a13f5d3a8ee6489b83ad67caf", "merges": 69, "project": "langsmith", "rank": 315, "seconds": 2.3, "textual conflict": 3, "url": "https://github.com/langchain-ai/langsmith-python", "version": "0.18.3"}
+{"drop": "no pure wheel", "project": "safetensors", "rank": 318, "seconds": 0.2, "url": "https://github.com/huggingface/safetensors", "version": "0.8.0"}
+{"clean, same tree": 58, "head": "0693f43eb7766a29e070d4737c908450c2bdb9b6", "merges": 61, "project": "rich-rst", "rank": 320, "seconds": 1.6, "textual conflict": 3, "url": "https://github.com/wasi-master/rich-rst", "version": "2.2.0"}
+{"drop": "no pure wheel", "project": "fastuuid", "rank": 321, "seconds": 0.1, "url": "https://github.com/thedrow/fastuuid", "version": "0.14.0"}
+{"clean, no program file differs": 3, "clean, same tree": 1211, "head": "39cbc1ddfde67f09eef04e56c65e9363a4da697a", "merges": 1278, "project": "isort", "rank": 319, "seconds": 2.2, "textual conflict": 64, "url": "https://github.com/pycqa/isort", "version": "9.0.2"}
+{"clean, code differs": 2, "clean, same tree": 640, "head": "e713c9e7f0d24f72819a3d9f067112579a0af491", "merges": 651, "project": "jupyter-client", "rank": 323, "seconds": 2.2, "textual conflict": 9, "url": "https://github.com/jupyter/jupyter_client", "version": "8.10.0"}
+{"drop": "no pure wheel", "project": "uuid-utils", "rank": 324, "seconds": 0.3, "url": "https://github.com/aminalaee/uuid-utils", "version": "1.3.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "loguru", "rank": 325, "seconds": 0.4, "url": "https://github.com/delgan/loguru", "version": "0.8.0"}
+{"clean, no program file differs": 1, "clean, same tree": 143, "head": "555d2d6ac02fcd999a766910cdf38d09f75fa18d", "merges": 152, "project": "slack-sdk", "rank": 322, "seconds": 3.8, "textual conflict": 8, "url": "https://github.com/slackapi/python-slack-sdk", "version": "3.53.0"}
+{"drop": "no GitHub repository", "project": "py-key-value-aio", "rank": 327, "seconds": 0.1, "url": null, "version": "0.5.0"}
+{"clean, same tree": 217, "head": "6d6bd9fc1ec65f06a30303d27da4ecfc551e3a78", "merges": 222, "project": "pytest-mock", "rank": 328, "seconds": 1.8, "textual conflict": 5, "url": "https://github.com/pytest-dev/pytest-mock", "version": "3.17.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-asgi", "rank": 329, "seconds": 0.3, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no GitHub repository", "project": "databricks-sdk", "rank": 330, "seconds": 0.5, "url": null, "version": "0.180.0"}
+{"clean, code differs": 1, "clean, same tree": 580, "head": "3af05df9846b2727047b40b90df4c7e4e0b01095", "merges": 720, "project": "marshmallow", "rank": 326, "seconds": 3.2, "textual conflict": 139, "url": "https://github.com/marshmallow-code/marshmallow", "version": "4.4.0"}
+{"drop": "no GitHub repository", "project": "xlrd", "rank": 331, "seconds": 0.1, "url": null, "version": "2.0.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "uncalled-for", "rank": 333, "seconds": 0.4, "url": "https://github.com/chrisguidry/uncalled-for", "version": "0.7.0"}
+{"drop": "fewer than 50 merges", "merges": 16, "project": "nest-asyncio", "rank": 332, "seconds": 0.5, "url": "https://github.com/erdewit/nest_asyncio", "version": "1.6.0"}
+{"drop": "no pure wheel", "project": "pycryptodome", "rank": 335, "seconds": 0.2, "url": "https://github.com/legrandin/pycryptodome", "version": "4.8.1"}
+{"drop": "no pure wheel", "project": "argon2-cffi-bindings", "rank": 336, "seconds": 0.1, "url": "https://github.com/hynek/argon2-cffi-bindings", "version": "26.2.0"}
+{"drop": "fewer than 50 merges", "merges": 28, "project": "google-cloud-aiplatform", "rank": 334, "seconds": 0.9, "url": "https://github.com/googleapis/python-aiplatform", "version": "2.13.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-fastapi", "rank": 338, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, code differs": 12, "clean, no program file differs": 18, "clean, only comments, layout or version differ": 1, "clean, same tree": 1965, "head": "2fee899bcff46fd38aee542392c4ef8de7edbb40", "merges": 2463, "project": "cython", "rank": 309, "seconds": 19.7, "textual conflict": 467, "url": "https://github.com/cython/cython", "version": "3.3.2"}
+{"drop": "no pure wheel", "project": "lz4", "rank": 340, "seconds": 0.2, "url": "https://github.com/python-lz4/python-lz4", "version": "4.4.5"}
+{"clean, same tree": 188, "head": "1c42c9b4ae5a75e3a45694c921215415735af8c2", "merges": 244, "project": "awswrangler", "rank": 341, "seconds": 4.5, "textual conflict": 56, "url": "https://github.com/aws/aws-sdk-pandas", "version": "3.19.0"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "tomli-w", "rank": 342, "seconds": 0.4, "url": "https://github.com/hukkin/tomli-w", "version": "1.2.0"}
+{"clean, code differs": 1, "clean, same tree": 759, "head": "8d21fa37b8e0e3b05e2dae8e7728e7afe836dae7", "merges": 796, "project": "fastmcp", "rank": 339, "seconds": 7.4, "textual conflict": 36, "url": "https://github.com/prefecthq/fastmcp", "version": "4.2.11"}
+{"drop": "no pure wheel", "project": "multiprocess", "rank": 344, "seconds": 0.2, "url": "https://github.com/uqfoundation/multiprocess", "version": "0.70.19"}
+{"clean, same tree": 87, "head": "0bd92531dde2a51931503ddfacf26d8c529c0b63", "merges": 93, "project": "pdfminer-six", "rank": 343, "seconds": 2.2, "textual conflict": 6, "url": "https://github.com/pdfminer/pdfminer.six", "version": "20260107"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 5497, "project": "awscli", "rank": 337, "seconds": 9.8, "url": "https://github.com/aws/aws-cli", "version": "1.46.3"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "argon2-cffi", "rank": 346, "seconds": 0.5, "url": "https://github.com/hynek/argon2-cffi", "version": "25.1.0"}
+{"clean, same tree": 166, "head": "7b9584ff127fac3138668b01a321ebace725663c", "merges": 177, "project": "pymysql", "rank": 345, "seconds": 1.8, "textual conflict": 11, "url": "https://github.com/pymysql/pymysql", "version": "1.2.4"}
+{"drop": "no pure wheel", "project": "caio", "rank": 348, "seconds": 0.2, "url": "https://github.com/mosquito/caio", "version": "1.0.1"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "rfc3339-validator", "rank": 350, "seconds": 0.3, "url": "https://github.com/naimetti/rfc3339-validator", "version": "0.1.4"}
+{"drop": "repository already seen", "project": "fastmcp-slim", "rank": 351, "seconds": 0.1, "url": "https://github.com/prefecthq/fastmcp", "version": "4.2.11"}
+{"clean, same tree": 738, "head": "87b1cba77c88d2093a2903a5bef53179cdae4ed3", "merges": 769, "project": "setuptools-scm", "rank": 347, "seconds": 1.9, "textual conflict": 31, "url": "https://github.com/pypa/setuptools-scm", "version": "10.3.4"}
+{"clean, same tree": 54, "head": "06a4ed55ad790c0aa8ce269c7d53e689c8b542a4", "merges": 55, "project": "poetry-core", "rank": 349, "seconds": 1.7, "textual conflict": 1, "url": "https://github.com/python-poetry/poetry-core", "version": "2.5.0"}
+{"drop": "license", "project": "text-unidecode", "rank": 353, "seconds": 0.1, "url": "https://github.com/kmike/text-unidecode", "version": "1.3"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "graphql-core", "rank": 355, "seconds": 0.7, "url": "https://github.com/graphql-python/graphql-core", "version": "3.3.2"}
+{"clean, same tree": 53, "head": "cd144e83b4765cf6e805ef46b05524c4ad75523a", "merges": 54, "project": "openapi-pydantic", "rank": 354, "seconds": 1.1, "textual conflict": 1, "url": "https://github.com/mike-oakley/openapi-pydantic", "version": "0.6.0"}
+{"drop": "fewer than 50 merges", "merges": 48, "project": "aiofile", "rank": 357, "seconds": 0.6, "url": "https://github.com/mosquito/aiofile", "version": "3.14.0"}
+{"clean, same tree": 46, "head": "e3e762f95b178d13a06c711f0241d9558f23f09e", "merges": 55, "project": "python-slugify", "rank": 356, "seconds": 1.2, "textual conflict": 9, "url": "https://github.com/un33k/python-slugify", "version": "10.0.1"}
+{"drop": "repository already seen", "project": "types-requests", "rank": 359, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "2.33.0.20261030"}
+{"drop": "no GitHub repository", "project": "typedload", "rank": 360, "seconds": 0.1, "url": null, "version": "2.41"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "pytokens", "rank": 358, "seconds": 0.5, "url": "https://github.com/tusharsadhwani/pytokens", "version": "0.4.1"}
+{"drop": "fewer than 50 merges", "merges": 39, "project": "aiosqlite", "rank": 361, "seconds": 0.6, "url": "https://github.com/omnilib/aiosqlite", "version": "0.22.1"}
+{"clean, same tree": 1001, "head": "ac934dd623b82de0f422d2e7974acf27f84de32e", "merges": 1007, "project": "kubernetes", "rank": 352, "seconds": 3.9, "textual conflict": 6, "url": "https://github.com/kubernetes-client/python", "version": "37.0.3"}
+{"drop": "no GitHub repository", "project": "pymupdf4llm", "rank": 363, "seconds": 0.1, "url": null, "version": "2.3"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "deprecation", "rank": 364, "seconds": 0.4, "url": "https://github.com/briancurtin/deprecation", "version": "2.1.0"}
+{"clean, same tree": 128, "head": "982606660ee2f908084d38e7db6b82398bc4f501", "merges": 129, "project": "semver", "rank": 362, "seconds": 1.0, "textual conflict": 1, "url": "https://github.com/python-semver/python-semver", "version": "3.2.2"}
+{"drop": "fewer than 50 merges", "merges": 16, "project": "ipython-pygments-lexers", "rank": 365, "seconds": 0.4, "url": "https://github.com/ipython/ipython-pygments-lexers", "version": "1.2.0"}
+{"drop": "no pure wheel", "project": "shapely", "rank": 366, "seconds": 0.2, "url": "https://github.com/shapely/shapely", "version": "2.2.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-requests", "rank": 368, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "repository already seen", "project": "vcs-versioning", "rank": 370, "seconds": 0.1, "url": "https://github.com/pypa/setuptools-scm", "version": "2.6.0"}
+{"drop": "no pure wheel", "project": "cbor2", "rank": 369, "seconds": 0.2, "url": "https://github.com/agronholm/cbor2", "version": "6.3.0"}
+{"drop": "license", "project": "hypothesis", "rank": 372, "seconds": 0.4, "url": "https://github.com/hypothesisworks/hypothesis", "version": "6.179.0"}
+{"drop": "no GitHub repository", "project": "pymupdf-layout", "rank": 373, "seconds": 0.1, "url": null, "version": "2.3"}
+{"clean, same tree": 86, "head": "798e7f2b1108e32547ff9f4ee1582e796aee881f", "merges": 86, "project": "termcolor", "rank": 367, "seconds": 1.2, "url": "https://github.com/termcolor/termcolor", "version": "3.4.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "mdit-py-plugins", "rank": 374, "seconds": 0.5, "url": "https://github.com/executablebooks/mdit-py-plugins", "version": "0.8.0"}
+{"drop": "no pure wheel", "project": "pymongo", "rank": 375, "seconds": 0.3, "url": "https://github.com/mongodb/mongo-python-driver", "version": "4.20.3"}
+{"clean, same tree": 211, "head": "f0355a7af00500482c5292c6c83290c6a178068d", "merges": 213, "project": "bleach", "rank": 377, "seconds": 1.1, "textual conflict": 2, "url": "https://github.com/mozilla/bleach", "version": "6.4.0"}
+{"clean, same tree": 109, "head": "af4c1b149d736e876197c345a6b0378d17b3d189", "merges": 110, "project": "pdfplumber", "rank": 376, "seconds": 1.7, "textual conflict": 1, "url": "https://github.com/jsvine/pdfplumber", "version": "0.11.11"}
+{"clean, code differs": 6, "clean, only comments, layout or version differ": 2, "clean, same tree": 560, "head": "a96131c9f9cec3be92b137505c0a7fc70bc06fb7", "merges": 600, "project": "faker", "rank": 371, "seconds": 2.8, "textual conflict": 32, "url": "https://github.com/joke2k/faker", "version": "40.83.0"}
+{"drop": "no GitHub repository", "project": "numba", "rank": 380, "seconds": 0.2, "url": null, "version": "0.68.1"}
+{"drop": "no pure wheel", "project": "llvmlite", "rank": 381, "seconds": 0.1, "url": "https://github.com/numba/llvmlite", "version": "0.50.0"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "typing-inspect", "rank": 379, "seconds": 0.4, "url": "https://github.com/ilevkivskyi/typing_inspect", "version": "0.9.0"}
+{"drop": "fewer than 50 merges", "merges": 12, "project": "polars", "rank": 383, "seconds": 0.9, "url": "https://github.com/pola-rs/polars", "version": "2.2.0"}
+{"clean, same tree": 178, "head": "6a71e680c535ba6520e935c497099fbca011d03c", "merges": 227, "project": "invoke", "rank": 378, "seconds": 1.8, "textual conflict": 49, "url": "https://github.com/pyinvoke/invoke", "version": "3.0.3"}
+{"drop": "no pure wheel", "project": "opencv-python-headless", "rank": 384, "seconds": 0.2, "url": "https://github.com/opencv/opencv-python", "version": "5.1.0.95"}
+{"drop": "repository already seen", "project": "types-protobuf", "rank": 386, "seconds": 0.2, "url": "https://github.com/python/typeshed", "version": "7.37.0.20261227"}
+{"drop": "no GitHub repository", "project": "requests-file", "rank": 387, "seconds": 0.1, "url": null, "version": "3.0.1"}
+{"drop": "fewer than 50 merges", "merges": 40, "project": "wsproto", "rank": 385, "seconds": 0.6, "url": "https://github.com/python-hyper/wsproto", "version": "1.3.2"}
+{"clean, same tree": 94, "head": "f7ec702edfc1ad5579a76f881238841af266d93c", "merges": 101, "project": "mistune", "rank": 382, "seconds": 1.8, "textual conflict": 7, "url": "https://github.com/lepture/mistune", "version": "3.4.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "comm", "rank": 389, "seconds": 0.4, "url": "https://github.com/ipython/comm", "version": "0.2.3"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "mccabe", "rank": 391, "seconds": 0.5, "url": "https://github.com/pycqa/mccabe", "version": "0.7.0"}
+{"clean, same tree": 154, "head": "4aa6ed215dd31386a3dc131410bab779d9b80983", "merges": 160, "project": "responses", "rank": 388, "seconds": 1.6, "textual conflict": 6, "url": "https://github.com/getsentry/responses", "version": "0.26.3"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-httpx", "rank": 393, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no GitHub repository", "project": "antlr4-python3-runtime", "rank": 394, "seconds": 0.1, "url": null, "version": "4.13.2"}
+{"drop": "no GitHub repository", "project": "ruamel-yaml-clib", "rank": 395, "seconds": 0.2, "url": null, "version": "0.2.15"}
+{"clean, same tree": 58, "head": "a74ea425c6380bfc5e46d5d30d25b5cc764ab9c5", "merges": 61, "project": "langchain-protocol", "rank": 392, "seconds": 1.5, "textual conflict": 3, "url": "https://github.com/langchain-ai/agent-protocol", "version": "0.0.22"}
+{"clean, code differs": 2, "clean, same tree": 291, "head": "2224255c4acc594d734cef0bbc83360452a67983", "merges": 317, "project": "arrow", "rank": 390, "seconds": 2.4, "textual conflict": 24, "url": "https://github.com/arrow-py/arrow", "version": "1.4.0"}
+{"drop": "no pure wheel", "project": "mmh3", "rank": 397, "seconds": 0.2, "url": "https://github.com/hajimes/mmh3", "version": "5.3.2"}
+{"clean, same tree": 275, "head": "451af60dec590a6010e2babdbf391ea8f815122f", "merges": 287, "project": "toolz", "rank": 396, "seconds": 1.1, "textual conflict": 12, "url": "https://github.com/pytoolz/toolz", "version": "1.2.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "typeguard", "rank": 399, "seconds": 0.6, "url": "https://github.com/agronholm/typeguard", "version": "4.7.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "linkify-it-py", "rank": 400, "seconds": 0.5, "url": "https://github.com/tsutsu3/linkify-it-py", "version": "2.2.3"}
+{"drop": "license", "project": "psycopg-pool", "rank": 402, "seconds": 0.1, "url": "https://github.com/psycopg/psycopg", "version": "3.3.4"}
+{"drop": "repository already seen", "project": "polars-runtime-32", "rank": 401, "seconds": 0.1, "url": "https://github.com/pola-rs/polars", "version": "2.2.0"}
+{"drop": "no GitHub repository", "project": "scramp", "rank": 404, "seconds": 0.1, "url": null, "version": "1.5.0"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "durationpy", "rank": 403, "seconds": 0.3, "url": "https://github.com/icholy/durationpy", "version": "0.12"}
+{"clean, same tree": 847, "head": "5bd028c18b79e5b00dec312af3d91ebe5aa67078", "merges": 854, "project": "ipykernel", "rank": 398, "seconds": 1.7, "textual conflict": 7, "url": "https://github.com/ipython/ipykernel", "version": "7.4.0"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-otlp", "rank": 407, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "1.46.2"}
+{"clean, same tree": 52, "head": "b3d7e037537b7428675eb7ab38ad33ed76d324a0", "merges": 54, "project": "argcomplete", "rank": 405, "seconds": 1.1, "textual conflict": 2, "url": "https://github.com/kislyuk/argcomplete", "version": "3.9.3"}
+{"drop": "fewer than 50 merges", "merges": 42, "project": "markdownify", "rank": 409, "seconds": 0.4, "url": "https://github.com/matthewwithanm/python-markdownify", "version": "1.2.4"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "datasets", "rank": 408, "seconds": 0.6, "url": "https://github.com/huggingface/datasets", "version": "5.2.0"}
+{"drop": "no GitHub repository", "project": "py4j", "rank": 411, "seconds": 0.1, "url": null, "version": "0.10.9.9"}
+{"clean, no program file differs": 4, "clean, same tree": 164, "head": "b829e91cc27dada1fbfa23cae91ed052a19af7eb", "merges": 219, "project": "importlib-resources", "rank": 406, "seconds": 1.5, "textual conflict": 51, "url": "https://github.com/python/importlib_resources", "version": "7.1.0"}
+{"drop": "fewer than 50 merges", "merges": 20, "project": "botocore-stubs", "rank": 410, "seconds": 0.5, "url": "https://github.com/youtype/botocore-stubs", "version": "1.43.126"}
+{"drop": "fewer than 50 merges", "merges": 17, "project": "bracex", "rank": 413, "seconds": 0.4, "url": "https://github.com/facelessuser/bracex", "version": "3.4"}
+{"drop": "fewer than 50 merges", "merges": 20, "project": "cssselect2", "rank": 414, "seconds": 0.4, "url": "https://github.com/kozea/cssselect2", "version": "0.10.1"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "pydantic-extra-types", "rank": 415, "seconds": 0.4, "url": "https://github.com/pydantic/pydantic-extra-types", "version": "2.11.1"}
+{"drop": "no GitHub repository", "project": "nbconvert", "rank": 417, "seconds": 0.1, "url": null, "version": "7.18.0"}
+{"drop": "license", "project": "psycopg2", "rank": 418, "seconds": 0.1, "url": "https://github.com/psycopg/psycopg2", "version": "2.9.13"}
+{"clean, same tree": 79, "head": "0811ff44c63c9853c4d6ba7265d7042ca7f8742a", "merges": 81, "project": "nbclient", "rank": 412, "seconds": 1.2, "textual conflict": 2, "url": "https://github.com/jupyter/nbclient", "version": "0.11.0"}
+{"clean, same tree": 248, "head": "2b523d41756c7cc1ddc84a1486fba1ddaa1a0778", "merges": 274, "project": "deepdiff", "rank": 420, "seconds": 1.8, "textual conflict": 26, "url": "https://github.com/qlustered/deepdiff", "version": "9.3.0"}
+{"clean, same tree": 223, "head": "6c5a3ac121f15cc5abb7513381893afec2eb515f", "merges": 241, "project": "smart-open", "rank": 421, "seconds": 1.7, "textual conflict": 18, "url": "https://github.com/piskvorky/smart_open", "version": "10.1.0"}
+{"clean, no program file differs": 2, "clean, same tree": 52, "head": "13bcbbedaec9a81dd23b490389a545e1617cade5", "merges": 58, "project": "wcmatch", "rank": 422, "seconds": 1.8, "textual conflict": 4, "url": "https://github.com/facelessuser/wcmatch", "version": "13.0.2"}
+{"clean, code differs": 1, "clean, same tree": 151, "head": "799b30e7b3cc03b6a0bffa109f55803fc0fc27e2", "merges": 160, "project": "jsonpath-ng", "rank": 423, "seconds": 1.4, "textual conflict": 8, "url": "https://github.com/jsonpath-ng/jsonpath-ng", "version": "1.18.0"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "types-s3transfer", "rank": 424, "seconds": 0.4, "url": "https://github.com/youtype/types-s3transfer", "version": "0.19.3"}
+{"drop": "fewer than 50 merges", "merges": 46, "project": "pandocfilters", "rank": 425, "seconds": 0.6, "url": "https://github.com/jgm/pandocfilters", "version": "1.5.1"}
+{"drop": "no GitHub repository", "project": "pycodestyle", "rank": 426, "seconds": 0.1, "url": null, "version": "2.15.0"}
+{"drop": "fewer than 50 merges", "merges": 16, "project": "jupyterlab-pygments", "rank": 427, "seconds": 0.4, "url": "https://github.com/jupyterlab/jupyterlab_pygments", "version": "0.3.0"}
+{"drop": "repository already seen", "project": "google-cloud-secret-manager", "rank": 428, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.34.0"}
+{"drop": "no pure wheel", "project": "ormsgpack", "rank": 429, "seconds": 0.2, "url": "https://github.com/ormsgpack/ormsgpack", "version": "1.13.1"}
+{"drop": "repository already seen", "project": "langgraph-sdk", "rank": 430, "seconds": 0.1, "url": "https://github.com/langchain-ai/langgraph", "version": "0.4.17"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pyright", "rank": 431, "seconds": 0.5, "url": "https://github.com/robertcraigie/pyright-python", "version": "1.1.414"}
+{"drop": "no pure wheel", "project": "torch", "rank": 432, "seconds": 0.2, "url": "https://github.com/pytorch/pytorch", "version": "2.16.0"}
+{"clean, same tree": 78, "head": "74e7b19cba01de22b8cc44612143243aff4d0813", "merges": 94, "project": "pendulum", "rank": 433, "seconds": 1.9, "textual conflict": 16, "url": "https://github.com/sdispater/pendulum", "version": "3.3.0"}
+{"drop": "no pure wheel", "project": "backports-zstd", "rank": 434, "seconds": 0.3, "url": "https://github.com/rogdham/backports.zstd", "version": "1.9.0"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 1206, "project": "langgraph", "rank": 419, "seconds": 12.9, "url": "https://github.com/langchain-ai/langgraph", "version": "1.3.6"}
+{"drop": "repository already seen", "project": "langgraph-checkpoint", "rank": 436, "seconds": 0.2, "url": "https://github.com/langchain-ai/langgraph", "version": "4.4.2"}
+{"drop": "no pure wheel", "project": "av", "rank": 437, "seconds": 0.2, "url": "https://github.com/pyav-org/pyav", "version": "19.1.0"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "click-plugins", "rank": 438, "seconds": 0.5, "url": "https://github.com/click-contrib/click-plugins", "version": "1.1.1.2"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "redshift-connector", "rank": 439, "seconds": 0.8, "url": "https://github.com/aws/amazon-redshift-python-driver", "version": "2.2.1"}
+{"drop": "repository already seen", "project": "langgraph-prebuilt", "rank": 440, "seconds": 0.2, "url": "https://github.com/langchain-ai/langgraph", "version": "1.2.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "aiohttp-retry", "rank": 441, "seconds": 0.5, "url": "https://github.com/inyutin/aiohttp_retry", "version": "2.9.1"}
+{"clean, same tree": 213, "head": "93f1a752d7d50ea26e850473edd560479a3fdfb9", "merges": 268, "project": "kombu", "rank": 442, "seconds": 2.1, "textual conflict": 55, "url": "https://github.com/celery/kombu", "version": "5.7.0"}
+{"clean, same tree": 58, "head": "d8b9c446604811a3e3e3b2eec6d0223f51cd867a", "merges": 58, "project": "installer", "rank": 443, "seconds": 1.5, "url": "https://github.com/pypa/installer", "version": "1.1.0"}
+{"drop": "no GitHub repository", "project": "pg8000", "rank": 444, "seconds": 0.1, "url": null, "version": "1.31.8"}
+{"drop": "no pure wheel", "project": "pycryptodomex", "rank": 445, "seconds": 0.2, "url": "https://github.com/legrandin/pycryptodome", "version": "3.24.2"}
+{"drop": "fewer than 50 merges", "merges": 45, "project": "amqp", "rank": 446, "seconds": 0.5, "url": "https://github.com/celery/py-amqp", "version": "5.4.2"}
+{"clean, same tree": 38, "head": "895817a456af1a56c28675dfe4e22b87b991a72a", "merges": 52, "project": "billiard", "rank": 447, "seconds": 1.3, "textual conflict": 14, "url": "https://github.com/celery/billiard", "version": "4.3.2"}
+{"clean, no program file differs": 2, "clean, only comments, layout or version differ": 1, "clean, same tree": 1963, "head": "f69e7d783f28bea326823a6a8d03ac7c2f4e6a18", "merges": 2364, "project": "textual", "rank": 435, "seconds": 9.0, "textual conflict": 398, "url": "https://github.com/textualize/textual", "version": "8.2.8"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "requests-aws4auth", "rank": 449, "seconds": 0.4, "url": "https://github.com/tedder/requests-aws4auth", "version": "1.4.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "msrest", "rank": 450, "seconds": 0.5, "url": "https://github.com/azure/msrest-for-python", "version": "0.7.1"}
+{"clean, same tree": 187, "head": "d4a27042c74016670588320a9e6a188679dc566d", "merges": 188, "project": "datadog", "rank": 448, "seconds": 1.6, "textual conflict": 1, "url": "https://github.com/datadog/datadogpy", "version": "0.56.0"}
+{"drop": "license", "project": "dulwich", "rank": 452, "seconds": 0.2, "url": "https://github.com/dulwich/dulwich", "version": "1.2.22"}
+{"clean, same tree": 49, "head": "8a443837e68dc027004294fb17fe1857cf783410", "merges": 53, "project": "boolean-py", "rank": 451, "seconds": 1.0, "textual conflict": 4, "url": "https://github.com/bastikr/boolean.py", "version": "5.0"}
+{"clean, same tree": 119, "head": "2efada20a05837dd573fa6852fbc0974939f2b14", "merges": 136, "project": "license-expression", "rank": 453, "seconds": 2.1, "textual conflict": 17, "url": "https://github.com/aboutcode-org/license-expression", "version": "30.4.4"}
+{"drop": "fewer than 50 merges", "merges": 12, "project": "click-repl", "rank": 455, "seconds": 0.4, "url": "https://github.com/click-contrib/click-repl", "version": "0.4.1"}
+{"clean, code differs": 1, "clean, same tree": 1839, "head": "f367c4ac975d7bb841019d2d77bedaac63a173d4", "merges": 2031, "project": "plotly", "rank": 416, "seconds": 26.1, "textual conflict": 191, "url": "https://github.com/plotly/plotly.py", "version": "7.3.0"}
+{"drop": "no pure wheel", "project": "ty", "rank": 457, "seconds": 0.3, "url": "https://github.com/astral-sh/ty", "version": "1.5.0"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "vine", "rank": 458, "seconds": 0.5, "url": "https://github.com/celery/vine", "version": "5.1.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "click-didyoumean", "rank": 459, "seconds": 0.5, "url": "https://github.com/click-contrib/click-didyoumean", "version": "0.3.1"}
+{"clean, same tree": 96, "head": "ad4f355791dc251227a48a35419f5f144e44a22f", "merges": 96, "project": "flask-cors", "rank": 460, "seconds": 1.3, "url": "https://github.com/corydolphin/flask-cors", "version": "6.0.5"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "semantic-version", "rank": 461, "seconds": 0.4, "url": "https://github.com/rbarrois/python-semanticversion", "version": "2.10.0"}
+{"clean, no program file differs": 2, "clean, only comments, layout or version differ": 1, "clean, same tree": 810, "head": "a81ddb86eb84ee395cc776ee18caa4b226ffcfc5", "merges": 972, "project": "celery", "rank": 454, "seconds": 6.3, "textual conflict": 159, "url": "https://github.com/celery/celery", "version": "5.7.0"}
+{"clean, same tree": 324, "head": "5455ef847853c62582bcb03092e85b042ab45ad8", "merges": 331, "project": "humanize", "rank": 463, "seconds": 1.9, "textual conflict": 7, "url": "https://github.com/python-humanize/humanize", "version": "4.17.0"}
+{"clean, same tree": 196, "head": "9add56d0d103b9fe9115155fe842469da60d9a0d", "merges": 198, "project": "absl-py", "rank": 464, "seconds": 1.1, "textual conflict": 2, "url": "https://github.com/abseil/abseil-py", "version": "2.5.1"}
+{"clean, only comments, layout or version differ": 2, "clean, same tree": 1436, "head": "181b4cd0f32e2262ffd956c55e2f676312ad9c9d", "merges": 1490, "project": "moto", "rank": 456, "seconds": 7.5, "textual conflict": 52, "url": "https://github.com/getmoto/moto", "version": "5.2.7"}
+{"drop": "license", "project": "zope-interface", "rank": 466, "seconds": 0.3, "url": "https://github.com/zopefoundation/zope.interface", "version": "8.7"}
+{"clean, no program file differs": 2, "clean, only comments, layout or version differ": 2, "clean, same tree": 46, "head": "5324946c5d8602697f5df6d98ad162920b3e5d61", "merges": 61, "project": "pyflakes", "rank": 467, "seconds": 1.3, "textual conflict": 11, "url": "https://github.com/pycqa/pyflakes", "version": "4.1.0"}
+{"drop": "repository already seen", "project": "types-toml", "rank": 468, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "0.10.8.20261226"}
+{"clean, same tree": 315, "head": "5cf9510ea9185b7de432a446f798707e8fa7d475", "merges": 317, "project": "stripe", "rank": 465, "seconds": 4.3, "textual conflict": 2, "url": "https://github.com/stripe/stripe-python", "version": "17.2.0"}
+{"clean, same tree": 114, "head": "ea9a30222f6747e3c9d93bdd50612c4aeb8e11d4", "merges": 116, "project": "simplejson", "rank": 469, "seconds": 2.1, "textual conflict": 2, "url": "https://github.com/simplejson/simplejson", "version": "4.3.0"}
+{"drop": "fewer than 50 merges", "merges": 26, "project": "py-serializable", "rank": 471, "seconds": 0.5, "url": "https://github.com/madpah/serializable", "version": "2.2.0"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "dataclasses-json", "rank": 472, "seconds": 0.5, "url": "https://github.com/lidatong/dataclasses-json", "version": "0.6.7"}
+{"clean, same tree": 52, "head": "c7c7b46346eebcd86ec61d4ee7c6a84c3fe5fcc4", "merges": 55, "project": "packageurl-python", "rank": 473, "seconds": 3.3, "textual conflict": 3, "url": "https://github.com/package-url/packageurl-python", "version": "0.17.6"}
+{"clean, same tree": 22, "head": "fa63b99fc22b97b091c604788f0c9a055b6b38cd", "merges": 59, "project": "phonenumbers", "rank": 470, "seconds": 6.1, "textual conflict": 37, "url": "https://github.com/daviddrysdale/python-phonenumbers", "version": "9.0.46"}
+{"clean, same tree": 62, "head": "722853297a80233bb35fe0fb0c4c1ca0dde53cd3", "merges": 65, "project": "cyclonedx-python-lib", "rank": 474, "seconds": 1.8, "textual conflict": 3, "url": "https://github.com/cyclonedx/cyclonedx-python-lib", "version": "11.14.0"}
+{"drop": "license", "project": "pkginfo", "rank": 476, "seconds": 0.1, "url": "https://github.com/tseaver/pkginfo", "version": "2.0"}
+{"clean, no program file differs": 2, "clean, same tree": 573, "head": "bb4be85f88aa6535bcebf2cf2f7ea5661d8b45b5", "merges": 591, "project": "django", "rank": 462, "seconds": 14.9, "textual conflict": 16, "url": "https://github.com/django/django", "version": "6.1.4"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "webcolors", "rank": 478, "seconds": 0.4, "url": "https://github.com/ubernostrum/webcolors", "version": "26.12.0"}
+{"clean, same tree": 180, "head": "a2aae1c13d5656de947f4ee9b8c7a8200e532861", "merges": 189, "project": "prettytable", "rank": 475, "seconds": 1.6, "textual conflict": 9, "url": "https://github.com/prettytable/prettytable", "version": "3.19.0"}
+{"drop": "no GitHub repository", "project": "humanfriendly", "rank": 480, "seconds": 0.1, "url": null, "version": "10.1"}
+{"clean, same tree": 151, "head": "f74f6f016ea6e11fb1ca01a4b6a835dd8d1a99c7", "merges": 158, "project": "imageio", "rank": 477, "seconds": 1.6, "textual conflict": 7, "url": "https://github.com/imageio/imageio", "version": "2.39.0"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "grpclib", "rank": 479, "seconds": 0.4, "url": "https://github.com/vmagamedov/grpclib", "version": "0.4.9"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "posthog", "rank": 482, "seconds": 0.5, "url": "https://github.com/posthog/posthog-python", "version": "8.20.1"}
+{"drop": "no pure wheel", "project": "ijson", "rank": 484, "seconds": 0.2, "url": "https://github.com/icrar/ijson", "version": "3.6.0"}
+{"drop": "fewer than 50 merges", "merges": 9, "project": "json5", "rank": 485, "seconds": 0.6, "url": "https://github.com/dpranke/pyjson5", "version": "0.17.3"}
+{"drop": "no pure wheel", "project": "tree-sitter", "rank": 486, "seconds": 0.2, "url": "https://github.com/tree-sitter/py-tree-sitter", "version": "0.27.0"}
+{"clean, same tree": 66, "head": "d6226a0121fa2e887ce6a19bbf1341c03d69d280", "merges": 72, "project": "boto3-stubs", "rank": 481, "seconds": 2.0, "textual conflict": 6, "url": "https://github.com/youtype/mypy_boto3_builder", "version": "1.45.8"}
+{"drop": "no pure wheel", "project": "pyspark", "rank": 488, "seconds": 0.1, "url": "https://github.com/apache/spark", "version": "4.3.0"}
+{"clean, same tree": 245, "head": "2d56f83adab5a0957cfc5abbe62db1e2d1912b61", "merges": 270, "project": "future", "rank": 489, "seconds": 2.5, "textual conflict": 25, "url": "https://github.com/pythoncharmers/python-future", "version": "1.0.0"}
+{"clean, same tree": 67, "head": "755d2ad7c4765360bc6946606ec6b81f8ac5fdff", "merges": 67, "project": "json-repair", "rank": 483, "seconds": 5.7, "url": "https://github.com/mangiucugna/json_repair", "version": "0.64.11"}
+{"clean, same tree": 84, "head": "3eae5cedad2dc65076a501a9374abafb1d700602", "merges": 89, "project": "filetype", "rank": 490, "seconds": 1.6, "textual conflict": 5, "url": "https://github.com/h2non/filetype.py", "version": "1.2.0"}
+{"drop": "repository already seen", "project": "google-cloud-resource-manager", "rank": 492, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.19.0"}
+{"drop": "repository already seen", "project": "types-certifi", "rank": 493, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "2021.10.8.3"}
+{"drop": "fewer than 50 merges", "merges": 25, "project": "colorlog", "rank": 491, "seconds": 0.5, "url": "https://github.com/borntyping/python-colorlog", "version": "6.12.0"}
+{"drop": "license", "project": "pytest-rerunfailures", "rank": 494, "seconds": 0.1, "url": "https://github.com/pytest-dev/pytest-rerunfailures", "version": "16.7"}
+{"drop": "fewer than 50 merges", "merges": 36, "project": "modal", "rank": 495, "seconds": 0.9, "url": "https://github.com/modal-labs/modal-client", "version": "1.7.1"}
+{"clean, same tree": 65, "head": "c35fb4277770ce437035cc6f1133a01f0c2a7d8a", "merges": 76, "project": "olefile", "rank": 496, "seconds": 1.2, "textual conflict": 11, "url": "https://github.com/decalage2/olefile", "version": "0.47"}
+{"drop": "repository already seen", "project": "langchain-openai", "rank": 498, "seconds": 0.1, "url": "https://github.com/langchain-ai/langchain", "version": "1.8.11"}
+{"drop": "fewer than 50 merges", "merges": 45, "project": "orderly-set", "rank": 499, "seconds": 0.4, "url": "https://github.com/seperman/orderly-set", "version": "5.5.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "fastapi-cli", "rank": 500, "seconds": 0.5, "url": "https://github.com/fastapi/fastapi-cli", "version": "0.0.35"}
+{"clean, no program file differs": 1, "clean, same tree": 149, "head": "463a02b85472bc20985ebab69b8b4592d44c6f11", "merges": 166, "project": "portalocker", "rank": 497, "seconds": 1.7, "textual conflict": 16, "url": "https://github.com/wolph/portalocker", "version": "4.5.0"}
+{"drop": "no GitHub repository", "project": "py", "rank": 502, "seconds": 0.2, "url": null, "version": "1.11.0"}
+{"clean, same tree": 1751, "head": "d5e7ca736722caade240d3f34044c80524e8294d", "merges": 1915, "project": "nltk", "rank": 487, "seconds": 8.1, "textual conflict": 164, "url": "https://github.com/nltk/nltk", "version": "3.10.4"}
+{"drop": "no pure wheel", "project": "ddtrace", "rank": 501, "seconds": 0.9, "url": "https://github.com/datadog/dd-trace-py", "version": "4.18.0"}
+{"drop": "no pure wheel", "project": "temporalio", "rank": 503, "seconds": 0.4, "url": "https://github.com/temporalio/sdk-python", "version": "1.38.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-threading", "rank": 506, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no GitHub repository", "project": "synchronicity", "rank": 504, "seconds": 0.1, "url": null, "version": "0.12.7"}
+{"drop": "no pure wheel", "project": "confluent-kafka", "rank": 505, "seconds": 0.2, "url": "https://github.com/confluentinc/confluent-kafka-python", "version": "2.16.2"}
+{"drop": "no pure wheel", "project": "triton", "rank": 508, "seconds": 0.1, "url": "https://github.com/triton-lang/triton", "version": "3.9.0"}
+{"drop": "license", "project": "fqdn", "rank": 510, "seconds": 0.1, "url": "https://github.com/ypcrts/fqdn", "version": "1.6.0"}
+{"drop": "no GitHub repository", "project": "rich-toolkit", "rank": 509, "seconds": 0.1, "url": null, "version": "0.20.6"}
+{"drop": "license", "project": "pyphen", "rank": 512, "seconds": 0.1, "url": "https://github.com/kozea/pyphen", "version": "0.19.0"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "isoduration", "rank": 507, "seconds": 0.4, "url": "https://github.com/bolsote/isoduration", "version": "20.11.0"}
+{"drop": "no GitHub repository", "project": "uri-template", "rank": 514, "seconds": 0.1, "url": null, "version": "1.3.0"}
+{"drop": "no pure wheel", "project": "nh3", "rank": 515, "seconds": 0.2, "url": "https://github.com/messense/nh3", "version": "0.3.8"}
+{"drop": "no GitHub repository", "project": "thrift", "rank": 516, "seconds": 0.1, "url": null, "version": "0.25.0"}
+{"drop": "fewer than 50 merges", "merges": 48, "project": "pysocks", "rank": 517, "seconds": 0.4, "url": "https://github.com/anorov/pysocks", "version": "1.7.1"}
+{"drop": "no GitHub repository", "project": "nexus-rpc", "rank": 518, "seconds": 0.1, "url": null, "version": "1.6.0"}
+{"clean, same tree": 141, "head": "20806e2051c66d57c6533d4d64c56f93cc9d3a14", "merges": 155, "project": "fakeredis", "rank": 511, "seconds": 2.3, "textual conflict": 14, "url": "https://github.com/cunla/fakeredis-py", "version": "2.42.0"}
+{"drop": "no pure wheel", "project": "zopfli", "rank": 520, "seconds": 0.1, "url": "https://github.com/fonttools/py-zopfli", "version": "0.4.3"}
+{"clean, code differs": 2, "clean, same tree": 785, "head": "4d18bc186553ca6ce619049dfdd63d4100f504a3", "merges": 831, "project": "pip-requirements-parser", "rank": 513, "seconds": 2.4, "textual conflict": 44, "url": "https://github.com/nexb/pip-requirements-parser", "version": "32.0.1"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "pyotp", "rank": 522, "seconds": 0.6, "url": "https://github.com/pyauth/pyotp", "version": "2.12.5"}
+{"clean, same tree": 251, "head": "c4e5955eed3b056b079f5ab78d98af01a79bcfcf", "merges": 288, "project": "dateparser", "rank": 519, "seconds": 2.9, "textual conflict": 37, "url": "https://github.com/scrapinghub/dateparser", "version": "1.5.1"}
+{"drop": "repository already seen", "project": "azure-keyvault-secrets", "rank": 524, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "4.12.0"}
+{"drop": "license", "project": "pygithub", "rank": 525, "seconds": 0.1, "url": "https://github.com/pygithub/pygithub", "version": "2.11.0"}
+{"drop": "repository already seen", "project": "google-cloud-pubsub", "rank": 526, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.44.1"}
+{"clean, same tree": 70, "head": "a81ca4cc961f3283021389395746f70d461f19bd", "merges": 71, "project": "bytecode", "rank": 523, "seconds": 1.5, "textual conflict": 1, "url": "https://github.com/matthieudartiailh/bytecode", "version": "0.19.3"}
+{"drop": "no pure wheel", "project": "statsmodels", "rank": 528, "seconds": 0.2, "url": "https://github.com/statsmodels/statsmodels", "version": "0.15.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pgvector", "rank": 529, "seconds": 0.6, "url": "https://github.com/pgvector/pgvector-python", "version": "0.5.1"}
+{"clean, code differs": 2, "clean, same tree": 786, "head": "1953d37d73353907671c5421cd3181195981e34b", "merges": 860, "project": "weasyprint", "rank": 521, "seconds": 2.9, "textual conflict": 72, "url": "https://github.com/kozea/weasyprint", "version": "70.0"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "crashtest", "rank": 530, "seconds": 0.4, "url": "https://github.com/sdispater/crashtest", "version": "0.4.1"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "pydyf", "rank": 531, "seconds": 0.5, "url": "https://github.com/courtbouillon/pydyf", "version": "0.13.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "apscheduler", "rank": 532, "seconds": 0.6, "url": "https://github.com/agronholm/apscheduler", "version": "3.11.4"}
+{"drop": "no GitHub repository", "project": "nvidia-nccl-cu13", "rank": 534, "seconds": 0.1, "url": null, "version": "2.32.7"}
+{"clean, no program file differs": 1, "clean, same tree": 108, "head": "142d70d104cbec65db28619e5468496158f3584b", "merges": 131, "project": "poetry", "rank": 527, "seconds": 2.8, "textual conflict": 22, "url": "https://github.com/python-poetry/poetry", "version": "2.5.3"}
+{"drop": "no pure wheel", "project": "grimp", "rank": 536, "seconds": 0.2, "url": "https://github.com/python-grimp/grimp", "version": "3.21"}
+{"clean, same tree": 82, "head": "0492c4fbef45c0f66c88c5feb00cb1270af238fa", "merges": 92, "project": "limits", "rank": 533, "seconds": 1.7, "textual conflict": 10, "url": "https://github.com/alisaifee/limits", "version": "5.8.0"}
+{"drop": "fewer than 50 merges", "merges": 38, "project": "cleo", "rank": 537, "seconds": 0.4, "url": "https://github.com/python-poetry/cleo", "version": "2.1.0"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "lazy-loader", "rank": 538, "seconds": 0.4, "url": "https://github.com/scientific-python/lazy-loader", "version": "0.6"}
+{"clean, no program file differs": 1, "clean, only comments, layout or version differ": 1, "clean, same tree": 104, "head": "6a284141b8f901c4a53f56792b0ae6a6e7caaf11", "merges": 128, "project": "qrcode", "rank": 535, "seconds": 1.7, "textual conflict": 22, "url": "https://github.com/lincolnloop/python-qrcode", "version": "8.3.1"}
+{"drop": "fewer than 50 merges", "merges": 41, "project": "async-lru", "rank": 539, "seconds": 0.5, "url": "https://github.com/aio-libs/async-lru", "version": "2.5.0"}
+{"drop": "fewer than 50 merges", "merges": 17, "project": "nest-asyncio2", "rank": 541, "seconds": 0.4, "url": "https://github.com/chaoses-ib/nest-asyncio2", "version": "1.7.4"}
+{"drop": "fewer than 50 merges", "merges": 29, "project": "omegaconf", "rank": 540, "seconds": 0.7, "url": "https://github.com/hydra-ecosystem/omegaconf", "version": "2.4.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "pip-audit", "rank": 543, "seconds": 0.6, "url": "https://github.com/pypa/pip-audit", "version": "2.10.1"}
+{"drop": "fewer than 50 merges", "merges": 10, "project": "inflection", "rank": 544, "seconds": 0.4, "url": "https://github.com/jpvanhal/inflection", "version": "0.6.1"}
+{"clean, same tree": 64, "head": "19cfcf33076de4501c08d90831119a56181699fe", "merges": 64, "project": "pip-api", "rank": 542, "seconds": 1.0, "url": "https://github.com/di/pip-api", "version": "0.0.35"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "rfc3986-validator", "rank": 545, "seconds": 0.3, "url": "https://github.com/naimetti/rfc3986-validator", "version": "0.1.1"}
+{"clean, same tree": 158, "head": "71e3fc7240cf31584fb0e10bd58e2830f2fc5afc", "merges": 160, "project": "ecdsa", "rank": 548, "seconds": 1.0, "textual conflict": 2, "url": "https://github.com/tlsfuzzer/python-ecdsa", "version": "0.19.2"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "envier", "rank": 549, "seconds": 0.3, "url": "https://github.com/datadog/envier", "version": "0.6.1"}
+{"clean, same tree": 104, "head": "4f2fa472ba567df7d94684ee3662b37b9991b09f", "merges": 110, "project": "testcontainers", "rank": 546, "seconds": 1.7, "textual conflict": 6, "url": "https://github.com/testcontainers/testcontainers-python", "version": "4.16.0"}
+{"drop": "repository already seen", "project": "langchain-text-splitters", "rank": 550, "seconds": 0.1, "url": "https://github.com/langchain-ai/langchain", "version": "1.2.0"}
+{"drop": "fewer than 50 merges", "merges": 46, "project": "tldextract", "rank": 551, "seconds": 0.5, "url": "https://github.com/john-kurkowski/tldextract", "version": "5.4.0"}
+{"drop": "no pure wheel", "project": "msgspec", "rank": 553, "seconds": 0.2, "url": "https://github.com/msgspec/msgspec", "version": "0.23.0"}
+{"drop": "repository already seen", "project": "types-python-dateutil", "rank": 554, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "2.9.0.20261223"}
+{"clean, same tree": 94, "head": "e12b0f87c48b76d7b2e92e3aac155d4681ccb570", "merges": 96, "project": "patsy", "rank": 555, "seconds": 1.2, "textual conflict": 2, "url": "https://github.com/pydata/patsy", "version": "1.0.3"}
+{"drop": "license", "project": "peewee", "rank": 556, "seconds": 0.2, "url": "https://github.com/coleifer/peewee", "version": "4.5.5"}
+{"clean, code differs": 3, "clean, same tree": 732, "head": "b88c7dea7291f61c2ef82bfe68b2fc616434b219", "merges": 752, "project": "flake8", "rank": 552, "seconds": 2.3, "textual conflict": 17, "url": "https://github.com/pycqa/flake8", "version": "7.5.0"}
+{"drop": "license", "project": "astroid", "rank": 558, "seconds": 0.1, "url": "https://github.com/pylint-dev/astroid", "version": "4.4.2"}
+{"drop": "no pure wheel", "project": "claude-agent-sdk", "rank": 557, "seconds": 0.3, "url": "https://github.com/anthropics/claude-agent-sdk-python", "version": "0.2.205"}
+{"drop": "no GitHub repository", "project": "coloredlogs", "rank": 560, "seconds": 0.1, "url": null, "version": "15.0.1"}
+{"drop": "fewer than 50 merges", "merges": 34, "project": "import-linter", "rank": 561, "seconds": 0.4, "url": "https://github.com/import-linter/import-linter", "version": "2.18"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-logging", "rank": 562, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, same tree": 184, "head": "92d61b3f5c31942a1039713574487bdcfcdbbfff", "merges": 189, "project": "freezegun", "rank": 559, "seconds": 1.1, "textual conflict": 5, "url": "https://github.com/spulec/freezegun", "version": "1.5.5"}
+{"clean, same tree": 63, "head": "2a933f5b7baaf1592aa2b3779c798575db82511f", "merges": 73, "project": "tinyhtml5", "rank": 563, "seconds": 1.7, "textual conflict": 10, "url": "https://github.com/courtbouillon/tinyhtml5", "version": "2.1.0"}
+{"clean, code differs": 1, "clean, no program file differs": 1, "clean, same tree": 908, "head": "0808580a6143b533a8358df701f9663ece6f4153", "merges": 924, "project": "altair", "rank": 547, "seconds": 7.1, "textual conflict": 14, "url": "https://github.com/vega/altair", "version": "6.4.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-sqlalchemy", "rank": 566, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "license", "project": "pylint", "rank": 567, "seconds": 0.1, "url": "https://github.com/pylint-dev/pylint", "version": "4.2.1"}
+{"clean, same tree": 54, "head": "19abca7cc357247632cf033e0f38314339a63fb3", "merges": 59, "project": "pytest-split", "rank": 565, "seconds": 1.1, "textual conflict": 5, "url": "https://github.com/jerry-git/pytest-split", "version": "0.11.0"}
+{"drop": "repository already seen", "project": "mypy-boto3-s3", "rank": 569, "seconds": 0.2, "url": "https://github.com/youtype/mypy_boto3_builder", "version": "1.45.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "graphviz", "rank": 568, "seconds": 0.5, "url": "https://github.com/xflr6/graphviz", "version": "0.21"}
+{"drop": "no pure wheel", "project": "hiredis", "rank": 570, "seconds": 0.2, "url": "https://github.com/redis/hiredis-py", "version": "3.5.0"}
+{"drop": "no GitHub repository", "project": "stevedore", "rank": 572, "seconds": 0.1, "url": null, "version": "5.10.0"}
+{"clean, no program file differs": 1, "clean, same tree": 1918, "head": "793f2671244b31ceec3c9159dba9545c275e493c", "merges": 1988, "project": "trio", "rank": 564, "seconds": 3.3, "textual conflict": 69, "url": "https://github.com/python-trio/trio", "version": "0.35.0"}
+{"drop": "fewer than 50 merges", "merges": 18, "project": "strands-agents", "rank": 571, "seconds": 0.6, "url": "https://github.com/strands-agents/harness-sdk", "version": "1.71.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "genai-prices", "rank": 573, "seconds": 0.5, "url": "https://github.com/pydantic/genai-prices", "version": "0.4.1"}
+{"drop": "license", "project": "pymssql", "rank": 574, "seconds": 0.3, "url": "https://github.com/pymssql/pymssql", "version": "2.5.0"}
+{"drop": "no pure wheel", "project": "ml-dtypes", "rank": 576, "seconds": 0.2, "url": "https://github.com/jax-ml/ml_dtypes", "version": "0.7.0"}
+{"drop": "no GitHub repository", "project": "logfire-api", "rank": 575, "seconds": 0.3, "url": null, "version": "6.3.0"}
+{"drop": "license", "project": "pycountry", "rank": 577, "seconds": 0.1, "url": "https://github.com/pycountry/pycountry", "version": "26.2.16"}
+{"drop": "no GitHub repository", "project": "widgetsnbextension", "rank": 578, "seconds": 0.1, "url": null, "version": "4.0.16"}
+{"drop": "license", "project": "entrypoints", "rank": 581, "seconds": 0.1, "url": "https://github.com/takluyver/entrypoints", "version": "0.4.2"}
+{"drop": "no pure wheel", "project": "lazy-object-proxy", "rank": 582, "seconds": 0.2, "url": "https://github.com/ionelmc/python-lazy-object-proxy", "version": "1.13.1"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "databricks-sql-connector", "rank": 579, "seconds": 0.5, "url": "https://github.com/databricks/databricks-sql-python", "version": "4.11.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-dbapi", "rank": 584, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "repository already seen", "project": "pydantic-graph", "rank": 585, "seconds": 0.2, "url": "https://github.com/pydantic/pydantic-ai", "version": "2.84.0"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "pydantic-ai-slim", "rank": 580, "seconds": 0.8, "url": "https://github.com/pydantic/pydantic-ai", "version": "2.84.0"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "fastapi-cloud-cli", "rank": 583, "seconds": 0.6, "url": "https://github.com/fastapilabs/fastapi-cloud-cli", "version": "0.29.3"}
+{"drop": "no pure wheel", "project": "setproctitle", "rank": 586, "seconds": 0.2, "url": "https://github.com/dvarrazzo/py-setproctitle", "version": "1.3.8"}
+{"drop": "repository already seen", "project": "azure-common", "rank": 588, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "1.1.28"}
+{"drop": "no GitHub repository", "project": "ipywidgets", "rank": 590, "seconds": 0.1, "url": null, "version": "8.1.9"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "send2trash", "rank": 589, "seconds": 0.6, "url": "https://github.com/arsenetar/send2trash", "version": "2.2.0"}
+{"drop": "fewer than 50 merges", "merges": 26, "project": "cattrs", "rank": 591, "seconds": 0.5, "url": "https://github.com/python-attrs/cattrs", "version": "26.2.1"}
+{"drop": "no GitHub repository", "project": "rignore", "rank": 592, "seconds": 0.2, "url": null, "version": "0.8.1"}
+{"drop": "repository already seen", "project": "google-cloud-firestore", "rank": 594, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.34.3"}
+{"drop": "fewer than 50 merges", "merges": 48, "project": "pytest-runner", "rank": 595, "seconds": 0.5, "url": "https://github.com/pytest-dev/pytest-runner", "version": "6.0.1"}
+{"drop": "no pure wheel", "project": "h5py", "rank": 596, "seconds": 0.1, "url": "https://github.com/h5py/h5py", "version": "3.16.0"}
+{"clean, no program file differs": 3, "clean, same tree": 46, "head": "731e43f9a2e4dd8f82db419cdb740611ea56126d", "merges": 50, "project": "elasticsearch", "rank": 597, "seconds": 2.4, "textual conflict": 1, "url": "https://github.com/elastic/elasticsearch-py", "version": "9.6.2"}
+{"drop": "no pure wheel", "project": "libcst", "rank": 598, "seconds": 0.2, "url": "https://github.com/instagram/libcst", "version": "1.10.0"}
+{"drop": "no GitHub repository", "project": "amazon-ion", "rank": 599, "seconds": 0.1, "url": null, "version": "0.16.1"}
+{"clean, code differs": 1, "clean, no program file differs": 3, "clean, only comments, layout or version differ": 1, "clean, same tree": 3029, "head": "db93ba3c9272b81655b5a70b42e29035a68d5fc6", "merges": 3064, "project": "jupyter-server", "rank": 593, "seconds": 3.9, "textual conflict": 30, "url": "https://github.com/jupyter-server/jupyter_server", "version": "2.21.3"}
+{"clean, no program file differs": 2, "clean, same tree": 1951, "head": "8ada3542abe85fdc52e2bfeeecc07f8db351cb9c", "merges": 2006, "project": "jupyterlab-widgets", "rank": 587, "seconds": 5.0, "textual conflict": 53, "url": "https://github.com/jupyter-widgets/ipywidgets", "version": "3.0.17"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "pbs-installer", "rank": 601, "seconds": 0.4, "url": "https://github.com/frostming/pbs-installer", "version": "2026.12.15"}
+{"drop": "no pure wheel", "project": "cuda-bindings", "rank": 602, "seconds": 0.1, "url": "https://github.com/nvidia/cuda-python", "version": "13.5.1"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "rfc3987-syntax", "rank": 604, "seconds": 0.4, "url": "https://github.com/willynilly/rfc3987-syntax", "version": "1.1.0"}
+{"clean, same tree": 142, "head": "e8293394e6b712240f06aea5d074956481abf33e", "merges": 146, "project": "soundfile", "rank": 603, "seconds": 1.1, "textual conflict": 4, "url": "https://github.com/bastibe/python-soundfile", "version": "0.14.0"}
+{"clean, no program file differs": 3, "clean, same tree": 48, "head": "5952dc1ae35b0ce65c8e8169e82662d5d8504ce2", "merges": 51, "project": "opensearch-py", "rank": 600, "seconds": 1.9, "url": "https://github.com/opensearch-project/opensearch-py", "version": "3.2.0"}
+{"drop": "repository already seen", "project": "realtime", "rank": 606, "seconds": 0.1, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"drop": "repository already seen", "project": "storage3", "rank": 607, "seconds": 0.1, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"drop": "repository already seen", "project": "google-cloud-appengine-logging", "rank": 608, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.11.0"}
+{"drop": "repository already seen", "project": "supabase", "rank": 609, "seconds": 0.2, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"drop": "no pure wheel", "project": "pillow-heif", "rank": 611, "seconds": 0.2, "url": "https://github.com/bigcat88/pillow_heif", "version": "1.9.0"}
+{"drop": "no pure wheel", "project": "fastar", "rank": 612, "seconds": 0.3, "url": "https://github.com/doctorjohn/fastar", "version": "0.12.0"}
+{"drop": "fewer than 50 merges", "merges": 9, "project": "findpython", "rank": 610, "seconds": 0.6, "url": "https://github.com/frostming/findpython", "version": "0.9.0"}
+{"drop": "no pure wheel", "project": "curl-cffi", "rank": 614, "seconds": 0.2, "url": "https://github.com/lexiforest/curl_cffi", "version": "0.17.1"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "backports-tarfile", "rank": 613, "seconds": 0.4, "url": "https://github.com/jaraco/backports.tarfile", "version": "1.2.0"}
+{"drop": "no pure wheel", "project": "scikit-image", "rank": 616, "seconds": 0.2, "url": "https://github.com/scikit-image/scikit-image", "version": "0.26.0"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "types-awscrt", "rank": 615, "seconds": 0.6, "url": "https://github.com/youtype/types-awscrt", "version": "0.37.0"}
+{"clean, same tree": 209, "head": "9a40c2feab544c59a9b260846e08195f6160acdc", "merges": 232, "project": "postgrest", "rank": 605, "seconds": 2.5, "textual conflict": 23, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"clean, same tree": 39, "head": "3cc18577c85ae6aedc5e7d2d5671974aaba5dc61", "merges": 51, "project": "snowballstemmer", "rank": 618, "seconds": 1.6, "textual conflict": 12, "url": "https://github.com/snowballstem/snowball", "version": "3.2.1"}
+{"drop": "license", "project": "agent-client-protocol", "rank": 620, "seconds": 0.1, "url": "https://github.com/agentclientprotocol/python-sdk", "version": "1.1.0"}
+{"drop": "no pure wheel", "project": "opencv-python", "rank": 621, "seconds": 0.2, "url": "https://github.com/opencv/opencv-python", "version": "5.1.0.95"}
+{"clean, same tree": 56, "head": "52477ea40e834a800c234d8754a2b3c8aecb052d", "merges": 56, "project": "terminado", "rank": 622, "seconds": 1.5, "url": "https://github.com/jupyter/terminado", "version": "0.19.0"}
+{"clean, same tree": 745, "head": "b1e40047e49b0153ed2273a0614e5d418879ed50", "merges": 767, "project": "dask", "rank": 617, "seconds": 5.7, "textual conflict": 22, "url": "https://github.com/dask/dask", "version": "2026.11.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "tifffile", "rank": 624, "seconds": 0.5, "url": "https://github.com/cgohlke/tifffile", "version": "2026.12.12"}
+{"clean, same tree": 47, "head": "fccb47a640cc40bc3b5e876cbbdd5552d9b15d1b", "merges": 77, "project": "passlib", "rank": 623, "seconds": 3.1, "textual conflict": 30, "url": "https://github.com/notypecheck/passlib", "version": "1.9.6"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "graphql-relay", "rank": 626, "seconds": 0.4, "url": "https://github.com/graphql-python/graphql-relay-py", "version": "3.2.0"}
+{"drop": "repository already seen", "project": "google-cloud-audit-log", "rank": 627, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "0.6.3"}
+{"clean, code differs": 2, "clean, no program file differs": 3, "clean, same tree": 258, "head": "82903263080b3b7f22c2ad84319584d7a3b1a1f6", "merges": 278, "project": "graphene", "rank": 625, "seconds": 2.2, "textual conflict": 15, "url": "https://github.com/graphql-python/graphene", "version": "3.4.3"}
+{"drop": "repository already seen", "project": "google-cloud-logging", "rank": 629, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "3.17.3"}
+{"drop": "fewer than 50 merges", "merges": 36, "project": "click-option-group", "rank": 630, "seconds": 0.5, "url": "https://github.com/click-contrib/click-option-group", "version": "0.5.10"}
+{"drop": "no pure wheel", "project": "clickhouse-connect", "rank": 631, "seconds": 0.4, "url": "https://github.com/clickhouse/clickhouse-connect", "version": "1.14.0"}
+{"drop": "fewer than 50 merges", "merges": 18, "project": "py-partiql-parser", "rank": 632, "seconds": 0.4, "url": "https://github.com/getmoto/py-partiql-parser", "version": "0.6.3"}
+{"clean, same tree": 67, "head": "ff90d8d7f414376b40175710c10edb72934324b7", "merges": 71, "project": "langchain-google-vertexai", "rank": 628, "seconds": 3.3, "textual conflict": 4, "url": "https://github.com/langchain-ai/langchain-google", "version": "3.3.0"}
+{"drop": "license", "project": "fpdf2", "rank": 634, "seconds": 0.1, "url": "https://github.com/py-pdf/fpdf2", "version": "2.9.0"}
+{"drop": "no GitHub repository", "project": "cedarpy", "rank": 635, "seconds": 0.1, "url": null, "version": "4.12.3"}
+{"clean, same tree": 70, "head": "57d8c29705fdbbaeb5cd216f1ea3bb0386d7ba16", "merges": 71, "project": "respx", "rank": 633, "seconds": 1.0, "textual conflict": 1, "url": "https://github.com/lundberg/respx", "version": "0.23.1"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-wsgi", "rank": 637, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, same tree": 64, "head": "deb61b4924d808234d295fe316360f6478584acb", "merges": 65, "project": "jupyter-events", "rank": 636, "seconds": 1.7, "textual conflict": 1, "url": "https://github.com/jupyter/jupyter_events", "version": "0.12.1"}
+{"drop": "fewer than 50 merges", "merges": 35, "project": "jupyter-server-terminals", "rank": 639, "seconds": 0.5, "url": "https://github.com/jupyter-server/jupyter_server_terminals", "version": "0.5.4"}
+{"drop": "fewer than 50 merges", "merges": 34, "project": "outcome", "rank": 640, "seconds": 0.5, "url": "https://github.com/python-trio/outcome", "version": "1.3.0.post0"}
+{"clean, same tree": 77, "head": "37216db0083e28511c4d82931855f8af2b1b102b", "merges": 82, "project": "aioboto3", "rank": 641, "seconds": 1.6, "textual conflict": 5, "url": "https://github.com/terricain/aioboto3", "version": "15.5.0"}
+{"clean, same tree": 289, "head": "5c82ba91b6a5fdbdd7d05ecda46e413524644ffc", "merges": 327, "project": "cuda-pathfinder", "rank": 619, "seconds": 16.3, "textual conflict": 38, "url": "https://github.com/nvidia/cuda-python", "version": "1.10.2"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 420, "head": "7ca71eaa4658320b89f82f49620dac6891986cdd", "merges": 450, "project": "gspread", "rank": 642, "seconds": 1.9, "textual conflict": 29, "url": "https://github.com/burnash/gspread", "version": "6.2.1"}
+{"drop": "repository already seen", "project": "supabase-auth", "rank": 644, "seconds": 0.1, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "partd", "rank": 645, "seconds": 0.4, "url": "https://github.com/dask/partd", "version": "1.4.2"}
+{"drop": "no pure wheel", "project": "fastavro", "rank": 646, "seconds": 0.2, "url": "https://github.com/fastavro/fastavro", "version": "1.14.0"}
+{"clean, same tree": 75, "head": "194c862d1bfc3abaf3d16ea1dfb121d271c06b58", "merges": 78, "project": "zeep", "rank": 643, "seconds": 1.1, "textual conflict": 3, "url": "https://github.com/mvantellingen/python-zeep", "version": "5.0.0"}
+{"drop": "repository already seen", "project": "supabase-functions", "rank": 648, "seconds": 0.1, "url": "https://github.com/supabase/supabase-py", "version": "2.34.3"}
+{"drop": "no pure wheel", "project": "xgboost", "rank": 649, "seconds": 0.1, "url": "https://github.com/dmlc/xgboost", "version": "3.5.0"}
+{"drop": "no pure wheel", "project": "nodejs-wheel-binaries", "rank": 650, "seconds": 0.1, "url": "https://github.com/njzjz/nodejs-wheel", "version": "24.19.0"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "locket", "rank": 647, "seconds": 0.5, "url": "https://github.com/mwilliamson/locket.py", "version": "1.0.0"}
+{"drop": "no pure wheel", "project": "pyroaring", "rank": 652, "seconds": 0.2, "url": "https://github.com/ezibenroc/pyroaringbitmap", "version": "1.2.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "langfuse", "rank": 653, "seconds": 0.6, "url": "https://github.com/langfuse/langfuse-python", "version": "5.3.0"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 329, "head": "627db7c9f31b9c11cad65b1f162b8883ff99738d", "merges": 423, "project": "holidays", "rank": 651, "seconds": 3.6, "textual conflict": 93, "url": "https://github.com/vacanza/holidays", "version": "0.111"}
+{"clean, no program file differs": 1, "clean, same tree": 419, "head": "c1cb287835852406691aed60ea0c62710f2c6b18", "merges": 439, "project": "seaborn", "rank": 654, "seconds": 3.0, "textual conflict": 19, "url": "https://github.com/mwaskom/seaborn", "version": "0.13.2"}
+{"clean, same tree": 73, "head": "72365ef495fd288f1a5a95e1bca0ca8600569622", "merges": 76, "project": "jupyterlab-server", "rank": 656, "seconds": 1.6, "textual conflict": 3, "url": "https://github.com/jupyterlab/jupyterlab_server", "version": "2.29.0"}
+{"clean, no program file differs": 3, "clean, same tree": 146, "head": "2084a52769175d8159474779f7cfa71f08f2f911", "merges": 197, "project": "inflect", "rank": 655, "seconds": 1.9, "textual conflict": 48, "url": "https://github.com/jaraco/inflect", "version": "7.6.0"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "strenum", "rank": 657, "seconds": 0.5, "url": "https://github.com/irgeek/strenum", "version": "0.5.0"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 354, "head": "ed5626eb6027579df2567aefb35c5f78df13ee45", "merges": 356, "project": "bandit", "rank": 658, "seconds": 1.9, "textual conflict": 1, "url": "https://github.com/pycqa/bandit", "version": "1.9.4"}
+{"clean, same tree": 78, "head": "5a68c2d3e1d4ed01b9692b487349be66014db65f", "merges": 89, "project": "questionary", "rank": 659, "seconds": 1.6, "textual conflict": 11, "url": "https://github.com/tmbo/questionary", "version": "2.1.1"}
+{"drop": "no pure wheel", "project": "pyodbc", "rank": 660, "seconds": 0.2, "url": "https://github.com/mkleehammer/pyodbc", "version": "5.5.0"}
+{"drop": "no pure wheel", "project": "lupa", "rank": 661, "seconds": 0.2, "url": "https://github.com/scoder/lupa", "version": "2.9"}
+{"drop": "no GitHub repository", "project": "notebook-shim", "rank": 662, "seconds": 0.1, "url": null, "version": "0.2.4"}
+{"drop": "no GitHub repository", "project": "nvidia-cudnn-cu13", "rank": 664, "seconds": 0.1, "url": null, "version": "9.29.0.40"}
+{"clean, same tree": 106, "head": "018b310ddb8b50dcfd09a0c152117835a21dd656", "merges": 112, "project": "python-jose", "rank": 663, "seconds": 1.1, "textual conflict": 6, "url": "https://github.com/mpdavis/python-jose", "version": "3.5.0"}
+{"clean, same tree": 70, "head": "926d4ce81da020b19e985796fce389cb278f16a1", "merges": 72, "project": "unidiff", "rank": 666, "seconds": 1.6, "textual conflict": 2, "url": "https://github.com/matiasb/python-unidiff", "version": "1.0.1"}
+{"drop": "no pure wheel", "project": "imageio-ffmpeg", "rank": 667, "seconds": 0.1, "url": "https://github.com/imageio/imageio-ffmpeg", "version": "0.8.2"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-urllib3", "rank": 668, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no GitHub repository", "project": "nvidia-cublas", "rank": 669, "seconds": 0.1, "url": null, "version": "13.11.0.59"}
+{"drop": "no pure wheel", "project": "sentencepiece", "rank": 670, "seconds": 0.2, "url": "https://github.com/google/sentencepiece", "version": "0.2.3"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "overrides", "rank": 671, "seconds": 0.4, "url": "https://github.com/mkorpela/overrides", "version": "7.7.0"}
+{"drop": "fewer than 50 merges", "merges": 16, "project": "strictyaml", "rank": 672, "seconds": 0.6, "url": "https://github.com/crdoconnor/strictyaml", "version": "1.7.3"}
+{"drop": "license", "project": "bidict", "rank": 673, "seconds": 0.1, "url": "https://github.com/jab/bidict", "version": "0.24.1"}
+{"clean, code differs": 1, "clean, no program file differs": 3, "clean, only comments, layout or version differ": 1, "clean, same tree": 3311, "head": "03fb31e32ebb06dfe56bd9c1b5106a729379d4b0", "merges": 3345, "project": "notebook", "rank": 665, "seconds": 4.5, "textual conflict": 29, "url": "https://github.com/jupyter/notebook", "version": "7.7.0"}
+{"drop": "no pure wheel", "project": "cramjam", "rank": 675, "seconds": 0.2, "url": "https://github.com/milesgranger/pyrus-cramjam", "version": "2.15.1"}
+{"clean, no program file differs": 1, "clean, same tree": 129, "head": "df9fce0b5c5ea3cd9182fce8870ab9241d951173", "merges": 131, "project": "pytesseract", "rank": 674, "seconds": 1.1, "textual conflict": 1, "url": "https://github.com/madmaze/pytesseract", "version": "0.3.13"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "mlflow-skinny", "rank": 676, "seconds": 1.3, "url": "https://github.com/mlflow/mlflow", "version": "3.19.0"}
+{"clean, no program file differs": 6, "clean, same tree": 4528, "head": "88e8203f85997960fa3f6f0a20b7eb7e6921bf49", "merges": 4701, "project": "jupyterlab", "rank": 638, "seconds": 22.4, "textual conflict": 167, "url": "https://github.com/jupyterlab/jupyterlab", "version": "4.7.0"}
+{"clean, same tree": 134, "head": "d31d821d56c8f7756af9c30a864077f2e5855321", "merges": 141, "project": "boltons", "rank": 677, "seconds": 2.1, "textual conflict": 7, "url": "https://github.com/mahmoud/boltons", "version": "26.2.0"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "pybreaker", "rank": 679, "seconds": 0.5, "url": "https://github.com/danielfm/pybreaker", "version": "1.4.1"}
+{"clean, code differs": 3, "clean, no program file differs": 4, "clean, same tree": 1797, "head": "e95187f0ba209dc9fdd279276797a07be5c8ade2", "merges": 1936, "project": "djangorestframework", "rank": 678, "seconds": 3.8, "textual conflict": 132, "url": "https://github.com/encode/django-rest-framework", "version": "3.18.3"}
+{"drop": "no GitHub repository", "project": "lazy-importer", "rank": 682, "seconds": 0.1, "url": null, "version": "0.1.0"}
+{"clean, same tree": 487, "head": "e2e569321bc45702718030fabfe7dd38d0457f25", "merges": 529, "project": "jupyter-lsp", "rank": 680, "seconds": 2.7, "textual conflict": 42, "url": "https://github.com/jupyter-lsp/jupyterlab-lsp", "version": "2.3.1"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "langchain-community", "rank": 683, "seconds": 0.5, "url": "https://github.com/langchain-ai/langchain-community", "version": "0.4.2"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-django", "rank": 685, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, no program file differs": 1, "clean, same tree": 95, "head": "632d46a127afb4c2da8964835688086e57a8904f", "merges": 117, "project": "gcsfs", "rank": 681, "seconds": 3.1, "textual conflict": 21, "url": "https://github.com/fsspec/gcsfs", "version": "2026.12.0"}
+{"drop": "no pure wheel", "project": "ujson", "rank": 687, "seconds": 0.2, "url": "https://github.com/ultrajson/ultrajson", "version": "6.1.0"}
+{"drop": "no pure wheel", "project": "awscrt", "rank": 688, "seconds": 0.3, "url": "https://github.com/awslabs/aws-crt-python", "version": "0.38.3"}
+{"drop": "no GitHub repository", "project": "ply", "rank": 689, "seconds": 0.1, "url": null, "version": "3.11"}
+{"clean, same tree": 172, "head": "ca3c4632c4c6da270a8952c71887502321ed928b", "merges": 180, "project": "mashumaro", "rank": 684, "seconds": 1.6, "textual conflict": 8, "url": "https://github.com/fatal1ty/mashumaro", "version": "3.23"}
+{"drop": "no GitHub repository", "project": "simple-websocket", "rank": 691, "seconds": 0.1, "url": null, "version": "1.3.1"}
+{"drop": "no GitHub repository", "project": "nvidia-cufft", "rank": 692, "seconds": 0.1, "url": null, "version": "12.5.0.65"}
+{"drop": "no GitHub repository", "project": "unidecode", "rank": 693, "seconds": 0.1, "url": null, "version": "1.4.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "sqlmodel", "rank": 690, "seconds": 0.5, "url": "https://github.com/fastapi/sqlmodel", "version": "0.0.53"}
+{"drop": "no GitHub repository", "project": "nvidia-cusolver", "rank": 694, "seconds": 0.1, "url": null, "version": "12.4.2.4"}
+{"drop": "no pure wheel", "project": "ninja", "rank": 695, "seconds": 0.1, "url": "https://github.com/scikit-build/ninja-python-distributions", "version": "1.13.2"}
+{"drop": "no GitHub repository", "project": "nvidia-nvjitlink", "rank": 697, "seconds": 0.1, "url": null, "version": "13.5.79"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-psycopg2", "rank": 698, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, same tree": 63, "head": "fd4f032bc090d44fb11a84b352dad7cbee0a4745", "merges": 73, "project": "html5lib", "rank": 686, "seconds": 1.8, "textual conflict": 10, "url": "https://github.com/html5lib/html5lib-python", "version": "1.1"}
+{"drop": "no GitHub repository", "project": "nvidia-cusparse", "rank": 699, "seconds": 0.1, "url": null, "version": "12.9.8.2"}
+{"drop": "no GitHub repository", "project": "nvidia-cuda-nvrtc", "rank": 700, "seconds": 0.1, "url": null, "version": "13.5.79"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "dacite", "rank": 696, "seconds": 0.4, "url": "https://github.com/konradhalas/dacite", "version": "1.9.3"}
+{"drop": "no GitHub repository", "project": "selenium", "rank": 701, "seconds": 0.1, "url": null, "version": "4.55.0"}
+{"drop": "no GitHub repository", "project": "nvidia-nvshmem-cu13", "rank": 702, "seconds": 0.1, "url": null, "version": "3.9.1"}
+{"drop": "no GitHub repository", "project": "python-socketio", "rank": 703, "seconds": 0.1, "url": null, "version": "5.20.0"}
+{"drop": "no GitHub repository", "project": "python-engineio", "rank": 704, "seconds": 0.1, "url": null, "version": "4.16.1"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "cloudpathlib", "rank": 707, "seconds": 0.6, "url": "https://github.com/drivendataorg/cloudpathlib", "version": "0.26.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "retry", "rank": 708, "seconds": 0.3, "url": "https://github.com/invl/retry", "version": "0.9.2"}
+{"drop": "license", "project": "face", "rank": 709, "seconds": 0.1, "url": "https://github.com/mahmoud/face", "version": "26.0.1"}
+{"clean, same tree": 85, "head": "fd70d3051a6a1bcb5152ec2d8e2cdc8e852f95e6", "merges": 102, "project": "glom", "rank": 706, "seconds": 1.1, "textual conflict": 17, "url": "https://github.com/mahmoud/glom", "version": "25.12.0"}
+{"drop": "repository already seen", "project": "db-dtypes", "rank": 710, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "1.9.0"}
+{"drop": "no pure wheel", "project": "gevent", "rank": 712, "seconds": 0.2, "url": "https://github.com/gevent/gevent", "version": "26.9.0"}
+{"drop": "no pure wheel", "project": "ctranslate2", "rank": 713, "seconds": 0.2, "url": "https://github.com/opennmt/ctranslate2", "version": "4.9.5"}
+{"drop": "fewer than 50 merges", "merges": 16, "project": "diskcache", "rank": 711, "seconds": 0.5, "url": "https://github.com/grantjenks/python-diskcache", "version": "5.6.4"}
+{"drop": "license", "project": "yamllint", "rank": 715, "seconds": 0.1, "url": "https://github.com/adrienverge/yamllint", "version": "1.38.0"}
+{"clean, same tree": 138, "head": "37eafc056a8bce9e1db614add9cc33ed80cc99fa", "merges": 146, "project": "diff-cover", "rank": 705, "seconds": 2.3, "textual conflict": 8, "url": "https://github.com/bachmann1234/diff-cover", "version": "12.0.0"}
+{"clean, no program file differs": 3, "clean, same tree": 120, "head": "ad5867df0bbb8ba4743694fbf5489a6b58c00a07", "merges": 130, "project": "pytest-django", "rank": 714, "seconds": 1.3, "textual conflict": 7, "url": "https://github.com/pytest-dev/pytest-django", "version": "4.14.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cuda-runtime", "rank": 718, "seconds": 0.1, "url": null, "version": "13.5.76"}
+{"clean, same tree": 76, "head": "1f2268c55a25e1d422680a2f22a4c71f4faa7f3d", "merges": 82, "project": "einops", "rank": 716, "seconds": 1.7, "textual conflict": 6, "url": "https://github.com/arogozhnikov/einops", "version": "0.8.2"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-redis", "rank": 720, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no GitHub repository", "project": "cuda-toolkit", "rank": 721, "seconds": 0.1, "url": null, "version": "13.5.1"}
+{"clean, same tree": 53, "head": "8734277956c1df3b85385e6b308e954910533884", "merges": 56, "project": "appdirs", "rank": 722, "seconds": 1.0, "textual conflict": 3, "url": "https://github.com/activestate/appdirs", "version": "1.4.4"}
+{"drop": "no GitHub repository", "project": "nvidia-cuda-cupti", "rank": 723, "seconds": 0.1, "url": null, "version": "13.5.76"}
+{"clean, same tree": 213, "head": "4ec53c3207c995061ed9c6a923715a4a373bb823", "merges": 216, "project": "openapi-schema-validator", "rank": 719, "seconds": 1.9, "textual conflict": 3, "url": "https://github.com/python-openapi/openapi-schema-validator", "version": "0.9.0"}
+{"clean, code differs": 2, "clean, no program file differs": 1, "clean, same tree": 320, "head": "50d20532a748f18e53f7d24ccbe6647132c979a9", "merges": 331, "project": "oauth2client", "rank": 717, "seconds": 2.6, "textual conflict": 8, "url": "https://github.com/google/oauth2client", "version": "4.1.3"}
+{"drop": "fewer than 50 merges", "merges": 15, "project": "aenum", "rank": 724, "seconds": 0.4, "url": "https://github.com/ethanfurman/aenum", "version": "3.1.18"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "catalogue", "rank": 726, "seconds": 0.4, "url": "https://github.com/explosion/catalogue", "version": "2.0.10"}
+{"drop": "fewer than 50 merges", "merges": 17, "project": "pytimeparse", "rank": 725, "seconds": 0.5, "url": "https://github.com/wroberts/pytimeparse", "version": "1.1.10"}
+{"drop": "error: GitError: fatal: could not read Username for 'https://github.com': terminal prompts disabled", "project": "ddtrace-internal", "rank": 727, "seconds": 0.4, "url": "https://github.com/datadog/datadog-apm-python", "version": "0.6.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-aiohttp-client", "rank": 730, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "fewer than 50 merges", "merges": 20, "project": "shortuuid", "rank": 729, "seconds": 0.5, "url": "https://github.com/skorokithakis/shortuuid", "version": "1.0.13"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "uc-micro-py", "rank": 731, "seconds": 0.3, "url": "https://github.com/tsutsu3/uc.micro-py", "version": "2.0.0"}
+{"drop": "license", "project": "zope-event", "rank": 733, "seconds": 0.1, "url": "https://github.com/zopefoundation/zope.event", "version": "6.2"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "tblib", "rank": 732, "seconds": 0.5, "url": "https://github.com/ionelmc/python-tblib", "version": "3.2.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "socksio", "rank": 734, "seconds": 0.4, "url": "https://github.com/sethmlarson/socksio", "version": "1.0.0"}
+{"drop": "fewer than 50 merges", "merges": 9, "project": "events", "rank": 736, "seconds": 0.5, "url": "https://github.com/pyeve/events", "version": "0.5"}
+{"drop": "no pure wheel", "project": "google-re2", "rank": 737, "seconds": 0.2, "url": "https://github.com/google/re2", "version": "1.1.20261208"}
+{"clean, same tree": 323, "head": "eda7b04d31cf5942d4bdb82fc1e818973d0967ff", "merges": 324, "project": "openapi-spec-validator", "rank": 728, "seconds": 1.8, "textual conflict": 1, "url": "https://github.com/python-openapi/openapi-spec-validator", "version": "0.9.0"}
+{"drop": "repository already seen", "project": "langchain-anthropic", "rank": 738, "seconds": 0.1, "url": "https://github.com/langchain-ai/langchain", "version": "1.9.3"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-flask", "rank": 739, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "no pure wheel", "project": "pyproj", "rank": 740, "seconds": 0.2, "url": "https://github.com/pyproj4/pyproj", "version": "3.8.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-urllib", "rank": 742, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "repository already seen", "project": "griffe", "rank": 743, "seconds": 0.1, "url": "https://github.com/mkdocstrings/griffe", "version": "2.5.0"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "requirements-parser", "rank": 741, "seconds": 0.4, "url": "https://github.com/madpah/requirements-parser", "version": "0.13.1"}
+{"drop": "fewer than 50 merges", "merges": 35, "project": "dbt-common", "rank": 744, "seconds": 0.4, "url": "https://github.com/dbt-labs/dbt-common", "version": "1.39.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cusparselt-cu13", "rank": 746, "seconds": 0.1, "url": null, "version": "0.10.0"}
+{"drop": "repository already seen", "project": "types-pytz", "rank": 747, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "2026.6.0.20261223"}
+{"drop": "fewer than 50 merges", "merges": 37, "project": "pymdown-extensions", "rank": 745, "seconds": 0.7, "url": "https://github.com/facelessuser/pymdown-extensions", "version": "14.0.1"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "mergedeep", "rank": 749, "seconds": 0.3, "url": "https://github.com/clarketm/mergedeep", "version": "1.3.4"}
+{"drop": "fewer than 50 merges", "merges": 40, "project": "ordered-set", "rank": 748, "seconds": 0.5, "url": "https://github.com/rspeer/ordered-set", "version": "4.1.0"}
+{"drop": "fewer than 50 merges", "merges": 45, "project": "trio-websocket", "rank": 750, "seconds": 0.4, "url": "https://github.com/python-trio/trio-websocket", "version": "0.12.2"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "jsonconversion", "rank": 751, "seconds": 0.4, "url": "https://github.com/dlr-rm/python-jsonconversion", "version": "2.0.1"}
+{"drop": "fewer than 50 merges", "merges": 22, "project": "retrying", "rank": 752, "seconds": 0.4, "url": "https://github.com/groodt/retrying", "version": "1.4.2"}
+{"drop": "fewer than 50 merges", "merges": 6, "project": "accelerate", "rank": 753, "seconds": 0.6, "url": "https://github.com/huggingface/accelerate", "version": "1.16.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cufile", "rank": 755, "seconds": 0.1, "url": null, "version": "1.20.1.14"}
+{"drop": "no pure wheel", "project": "spacy", "rank": 756, "seconds": 0.2, "url": "https://github.com/explosion/spacy", "version": "3.8.21"}
+{"clean, no program file differs": 2, "clean, same tree": 457, "head": "f312a3377d17926ddfccdd15d351fe3a990c3d5a", "merges": 524, "project": "dbt-adapters", "rank": 735, "seconds": 4.3, "textual conflict": 65, "url": "https://github.com/dbt-labs/dbt-adapters", "version": "1.25.0"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 129, "head": "22786cc6e7283a0fa452c179797e447f798db9f0", "merges": 131, "project": "validators", "rank": 754, "seconds": 1.6, "textual conflict": 1, "url": "https://github.com/python-validators/validators", "version": "0.36.0"}
+{"drop": "fewer than 50 merges", "merges": 49, "project": "srsly", "rank": 759, "seconds": 0.4, "url": "https://github.com/explosion/srsly", "version": "3.0.1"}
+{"drop": "no GitHub repository", "project": "nvidia-nccl-cu12", "rank": 760, "seconds": 0.1, "url": null, "version": "2.32.7"}
+{"drop": "license", "project": "mysql-connector-python", "rank": 761, "seconds": 0.2, "url": "https://github.com/mysql/mysql-connector-python", "version": "26.10.0"}
+{"clean, same tree": 64, "head": "d2ccb65f863978f24137d501c4fabf318b005897", "merges": 66, "project": "python-magic", "rank": 757, "seconds": 1.9, "textual conflict": 2, "url": "https://github.com/ahupp/python-magic", "version": "0.4.27"}
+{"drop": "no pure wheel", "project": "murmurhash", "rank": 763, "seconds": 0.1, "url": "https://github.com/explosion/murmurhash", "version": "1.0.16"}
+{"drop": "no GitHub repository", "project": "nvidia-nvtx", "rank": 764, "seconds": 0.2, "url": null, "version": "13.5.76"}
+{"drop": "repository already seen", "project": "azure-mgmt-core", "rank": 765, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "1.6.0"}
+{"drop": "no pure wheel", "project": "thinc", "rank": 766, "seconds": 0.3, "url": "https://github.com/explosion/thinc", "version": "10.0.0"}
+{"drop": "no GitHub repository", "project": "docopt", "rank": 767, "seconds": 0.1, "url": null, "version": "0.6.2"}
+{"clean, code differs": 2, "clean, no program file differs": 3, "clean, same tree": 285, "head": "dccd93e238a0b00f491680517918230108683ba3", "merges": 298, "project": "parsedatetime", "rank": 758, "seconds": 2.1, "textual conflict": 8, "url": "https://github.com/bear/parsedatetime", "version": "2.8"}
+{"drop": "no pure wheel", "project": "blis", "rank": 768, "seconds": 0.2, "url": "https://github.com/explosion/cython-blis", "version": "1.3.4"}
+{"clean, same tree": 71, "head": "d3442b2e1425a9db535732a0a06248470c7f9fd5", "merges": 74, "project": "slowapi", "rank": 762, "seconds": 1.2, "textual conflict": 3, "url": "https://github.com/laurents/slowapi", "version": "0.1.10"}
+{"drop": "fewer than 50 merges", "merges": 32, "project": "factory-boy", "rank": 770, "seconds": 0.6, "url": "https://github.com/factoryboy/factory_boy", "version": "3.3.3"}
+{"drop": "no pure wheel", "project": "cymem", "rank": 772, "seconds": 0.1, "url": "https://github.com/explosion/cymem", "version": "2.0.16"}
+{"drop": "no pure wheel", "project": "preshed", "rank": 773, "seconds": 0.1, "url": "https://github.com/explosion/preshed", "version": "3.0.16"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "delta-spark", "rank": 774, "seconds": 0.7, "url": "https://github.com/delta-io/delta", "version": "4.5.0"}
+{"clean, same tree": 454, "head": "d7f66fcfe86935b715c2e44e5d7f5168d02b661a", "merges": 472, "project": "magika", "rank": 769, "seconds": 6.8, "textual conflict": 18, "url": "https://github.com/google/magika", "version": "1.0.3"}
+{"drop": "repository already seen", "project": "azure-monitor-opentelemetry-exporter", "rank": 776, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "1.0.0b61"}
+{"drop": "license", "project": "lightgbm", "rank": 777, "seconds": 0.1, "url": "https://github.com/lightgbm-org/lightgbm", "version": "4.7.0"}
+{"drop": "no pure wheel", "project": "pyiceberg", "rank": 778, "seconds": 0.2, "url": "https://github.com/apache/iceberg-python", "version": "0.12.0"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "wasabi", "rank": 779, "seconds": 0.6, "url": "https://github.com/explosion/wasabi", "version": "1.1.3"}
+{"drop": "repository already seen", "project": "mlflow", "rank": 780, "seconds": 0.1, "url": "https://github.com/mlflow/mlflow", "version": "3.19.0"}
+{"drop": "license", "project": "semgrep", "rank": 781, "seconds": 0.2, "url": "https://github.com/semgrep/semgrep", "version": "1.190.0"}
+{"clean, no program file differs": 1, "clean, same tree": 177, "head": "24035f7acb834898438df54097f45da2d64dff42", "merges": 200, "project": "twilio", "rank": 771, "seconds": 9.2, "textual conflict": 22, "url": "https://github.com/twilio/twilio-python", "version": "9.14.1"}
+{"clean, same tree": 276, "head": "76788e70a76b11ce2990821f190e52f887ab9ed6", "merges": 319, "project": "sendgrid", "rank": 782, "seconds": 2.0, "textual conflict": 43, "url": "https://github.com/sendgrid/sendgrid-python", "version": "6.12.5"}
+{"drop": "license", "project": "pytest-metadata", "rank": 784, "seconds": 0.1, "url": "https://github.com/pytest-dev/pytest-metadata", "version": "3.1.1"}
+{"clean, same tree": 189, "head": "e4e4ddd362037309c53ab5230541759707779687", "merges": 195, "project": "papermill", "rank": 783, "seconds": 1.3, "textual conflict": 6, "url": "https://github.com/nteract/papermill", "version": "2.7.0"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "confection", "rank": 785, "seconds": 0.4, "url": "https://github.com/explosion/confection", "version": "1.3.4"}
+{"clean, same tree": 71, "head": "8ab17233ceccd2684abbd4d4bf404687a782ef2d", "merges": 82, "project": "python-http-client", "rank": 786, "seconds": 1.5, "textual conflict": 11, "url": "https://github.com/sendgrid/python-http-client", "version": "3.3.7"}
+{"clean, code differs": 3, "clean, no program file differs": 2, "clean, same tree": 123, "head": "2717a5c6de4cfe7ff7fba344bc0ad2bc462c451f", "merges": 157, "project": "agate", "rank": 787, "seconds": 1.8, "textual conflict": 29, "url": "https://github.com/wireservice/agate", "version": "1.14.2"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "weasel", "rank": 788, "seconds": 0.4, "url": "https://github.com/explosion/weasel", "version": "1.1.0"}
+{"drop": "no GitHub repository", "project": "spacy-legacy", "rank": 790, "seconds": 0.1, "url": null, "version": "3.0.12"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "spacy-loggers", "rank": 791, "seconds": 0.4, "url": "https://github.com/explosion/spacy-loggers", "version": "1.0.5"}
+{"drop": "fewer than 50 merges", "merges": 34, "project": "datadog-api-client", "rank": 789, "seconds": 0.6, "url": "https://github.com/datadog/datadog-api-client-python", "version": "2.64.0"}
+{"drop": "no GitHub repository", "project": "grpcio-health-checking", "rank": 793, "seconds": 0.1, "url": null, "version": "1.86.1"}
+{"clean, same tree": 100, "head": "361575998b4986ace9833c19bda6c63f401029dc", "merges": 116, "project": "cssselect", "rank": 792, "seconds": 1.2, "textual conflict": 16, "url": "https://github.com/scrapy/cssselect", "version": "1.6.0"}
+{"clean, same tree": 80, "head": "3ad018d01cdd2227f8e0942c18b199df547503b5", "merges": 89, "project": "markitdown", "rank": 794, "seconds": 1.5, "textual conflict": 9, "url": "https://github.com/microsoft/markitdown", "version": "0.1.10"}
+{"drop": "no GitHub repository", "project": "leather", "rank": 796, "seconds": 0.1, "url": null, "version": "0.4.1"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "snowflake-sqlalchemy", "rank": 797, "seconds": 0.5, "url": "https://github.com/snowflakedb/snowflake-sqlalchemy", "version": "2.1.0"}
+{"drop": "license", "project": "swifter", "rank": 798, "seconds": 0.1, "url": "https://github.com/jmcarpenter2/swifter", "version": "1.4.0"}
+{"drop": "fewer than 50 merges", "merges": 33, "project": "django-cors-headers", "rank": 799, "seconds": 0.6, "url": "https://github.com/adamchainz/django-cors-headers", "version": "4.9.0"}
+{"clean, no program file differs": 5, "clean, same tree": 1193, "head": "5588dd23e85e85089cf32fcb28c09d002e5af1ed", "merges": 1381, "project": "dbt-core", "rank": 775, "seconds": 14.5, "textual conflict": 183, "url": "https://github.com/dbt-labs/dbt-core", "version": "1.12.8"}
+{"drop": "no pure wheel", "project": "dbt-extractor", "rank": 801, "seconds": 0.2, "url": "https://github.com/dbt-labs/dbt-parser-generator", "version": "0.6.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "lxml-html-clean", "rank": 800, "seconds": 0.6, "url": "https://github.com/fedora-python/lxml_html_clean", "version": "0.4.9"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "elastic-transport", "rank": 802, "seconds": 0.5, "url": "https://github.com/elastic/elastic-transport-python", "version": "9.6.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "faster-whisper", "rank": 804, "seconds": 0.5, "url": "https://github.com/systran/faster-whisper", "version": "1.2.1"}
+{"drop": "repository already seen", "project": "types-setuptools", "rank": 805, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "84.2.0.20261204"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "dask-expr", "rank": 806, "seconds": 0.6, "url": "https://github.com/dask-contrib/dask-expr", "version": "2.0.0"}
+{"clean, same tree": 270, "head": "09902dea41c2c6313cd7844be4d984c1514bd822", "merges": 292, "project": "hvac", "rank": 803, "seconds": 1.8, "textual conflict": 22, "url": "https://github.com/hvac/hvac", "version": "2.4.0"}
+{"clean, same tree": 129, "head": "e546d35f2cc2e41d89ead7e37cfa3e59b7c3226b", "merges": 131, "project": "adal", "rank": 807, "seconds": 1.8, "textual conflict": 2, "url": "https://github.com/azuread/azure-activedirectory-library-for-python", "version": "1.2.7"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "pandas-stubs", "rank": 809, "seconds": 0.5, "url": "https://github.com/pandas-dev/pandas-stubs", "version": "3.1.2.261202"}
+{"clean, code differs": 14, "clean, no program file differs": 3, "clean, only comments, layout or version differ": 1, "clean, same tree": 1415, "head": "526601c4a3910b18638c9def33cb677dfa901317", "merges": 1560, "project": "yt-dlp", "rank": 795, "seconds": 8.8, "textual conflict": 127, "url": "https://github.com/yt-dlp/yt-dlp", "version": "2026.12.12"}
+{"drop": "fewer than 50 merges", "merges": 10, "project": "gql", "rank": 811, "seconds": 0.8, "url": "https://github.com/graphql-python/gql", "version": "4.4.0"}
+{"drop": "fewer than 50 merges", "merges": 3, "project": "pytest-env", "rank": 812, "seconds": 0.5, "url": "https://github.com/pytest-dev/pytest-env", "version": "1.11.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "ansicolors", "rank": 813, "seconds": 0.4, "url": "https://github.com/jonathaneunice/colors", "version": "1.1.8"}
+{"clean, no program file differs": 2, "clean, same tree": 300, "head": "127d1dea0ffe09097fcb08c57f71541c637e4e76", "merges": 339, "project": "sentence-transformers", "rank": 810, "seconds": 4.3, "textual conflict": 37, "url": "https://github.com/huggingface/sentence-transformers", "version": "6.3.0"}
+{"drop": "fewer than 50 merges", "merges": 48, "project": "cached-property", "rank": 814, "seconds": 0.5, "url": "https://github.com/pydanny/cached-property", "version": "2.0.1"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "fire", "rank": 815, "seconds": 0.5, "url": "https://github.com/google/python-fire", "version": "0.7.1"}
+{"drop": "no pure wheel", "project": "maxminddb", "rank": 816, "seconds": 0.2, "url": "https://github.com/maxmind/maxmind-db-reader-python", "version": "3.3.0"}
+{"drop": "repository already seen", "project": "google-cloud-monitoring", "rank": 818, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.32.0"}
+{"drop": "no pure wheel", "project": "time-machine", "rank": 819, "seconds": 0.2, "url": "https://github.com/adamchainz/time-machine", "version": "3.6.0"}
+{"drop": "fewer than 50 merges", "merges": 34, "project": "ua-parser", "rank": 820, "seconds": 0.5, "url": "https://github.com/ua-parser/uap-python", "version": "1.0.2"}
+{"clean, same tree": 102, "head": "310a1239b62f500284ce3bd91b7dabf70467f23e", "merges": 104, "project": "schema", "rank": 817, "seconds": 1.1, "textual conflict": 2, "url": "https://github.com/keleshev/schema", "version": "0.7.8"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "jupyter-builder", "rank": 821, "seconds": 0.5, "url": "https://github.com/jupyterlab/jupyter-builder", "version": "1.4.0"}
+{"drop": "no GitHub repository", "project": "rfc3986", "rank": 823, "seconds": 0.1, "url": null, "version": "2.0.0"}
+{"clean, same tree": 87, "head": "d877e0ac670d45a2244cb9c7f48ab07b6a643a3b", "merges": 95, "project": "configargparse", "rank": 822, "seconds": 1.0, "textual conflict": 8, "url": "https://github.com/bw2/configargparse", "version": "1.10.2"}
+{"drop": "repository already seen", "project": "google-cloud-bigquery-storage", "rank": 825, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "2.44.0"}
+{"drop": "fewer than 50 merges", "merges": 40, "project": "universal-pathlib", "rank": 826, "seconds": 0.5, "url": "https://github.com/fsspec/universal_pathlib", "version": "0.3.11"}
+{"drop": "no pure wheel", "project": "pybase64", "rank": 827, "seconds": 0.3, "url": "https://github.com/mayeut/pybase64", "version": "1.5.4"}
+{"drop": "no pure wheel", "project": "py-spy", "rank": 828, "seconds": 0.1, "url": "https://github.com/benfred/py-spy", "version": "0.4.4"}
+{"drop": "license", "project": "cchardet", "rank": 829, "seconds": 0.2, "url": "https://github.com/pyyoshi/cchardet", "version": "2.5.0"}
+{"drop": "repository already seen", "project": "azure-storage-queue", "rank": 830, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "12.18.2"}
+{"clean, same tree": 131, "head": "d5d59d591f8590ada989f0bdf31603b3fe84e103", "merges": 141, "project": "emoji", "rank": 824, "seconds": 2.1, "textual conflict": 10, "url": "https://github.com/carpedm20/emoji", "version": "2.16.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "eval-type-backport", "rank": 831, "seconds": 0.4, "url": "https://github.com/alexmojaki/eval_type_backport", "version": "0.4.0"}
+{"drop": "repository already seen", "project": "types-jsonschema", "rank": 832, "seconds": 0.1, "url": "https://github.com/python/typeshed", "version": "4.26.0.20261224"}
+{"drop": "no pure wheel", "project": "maturin", "rank": 833, "seconds": 0.2, "url": "https://github.com/pyo3/maturin", "version": "1.17.1"}
+{"clean, same tree": 48, "head": "c9fad0c2b2962ef66b272ea82877f7030a839946", "merges": 56, "project": "imagesize", "rank": 835, "seconds": 1.1, "textual conflict": 8, "url": "https://github.com/shibukawa/imagesize_py", "version": "2.0.2"}
+{"drop": "license", "project": "levenshtein", "rank": 836, "seconds": 0.4, "url": "https://github.com/rapidfuzz/levenshtein", "version": "0.28.0"}
+{"drop": "no pure wheel", "project": "blake3", "rank": 837, "seconds": 0.2, "url": "https://github.com/oconnor663/blake3-py", "version": "1.0.12"}
+{"clean, same tree": 55, "head": "ad5a02efd58ea7a2a70bb888f65ab610d136db28", "merges": 55, "project": "daff", "rank": 838, "seconds": 1.5, "url": "https://github.com/paulfitz/daff", "version": "1.4.2"}
+{"drop": "fewer than 50 merges", "merges": 39, "project": "pydeck", "rank": 839, "seconds": 1.2, "url": "https://github.com/visgl/deck.gl", "version": "0.9.4"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "dbt-protos", "rank": 840, "seconds": 0.5, "url": "https://github.com/dbt-labs/proto-python-public", "version": "1.0.658"}
+{"drop": "clone over 300 MB or 10 minutes", "merges": 471, "project": "streamlit", "rank": 808, "seconds": 15.9, "url": "https://github.com/streamlit/streamlit", "version": "1.69.0"}
+{"drop": "no pure wheel", "project": "oracledb", "rank": 842, "seconds": 0.2, "url": "https://github.com/oracle/python-oracledb", "version": "26.2.0"}
+{"drop": "no GitHub repository", "project": "oss2", "rank": 843, "seconds": 0.1, "url": null, "version": "2.19.1"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "pdf2image", "rank": 841, "seconds": 0.5, "url": "https://github.com/belval/pdf2image", "version": "1.17.1"}
+{"drop": "repository already seen", "project": "azure-keyvault-keys", "rank": 845, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "4.12.0"}
+{"drop": "fewer than 50 merges", "merges": 39, "project": "mock", "rank": 846, "seconds": 0.5, "url": "https://github.com/testing-cabal/mock", "version": "5.2.0"}
+{"clean, same tree": 113, "head": "0c0b7aec8cd25b1d2d8ba07b10acdefd0f38f2c7", "merges": 120, "project": "pyrsistent", "rank": 844, "seconds": 1.2, "textual conflict": 7, "url": "https://github.com/tobgu/pyrsistent", "version": "0.20.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pyarrow-hotfix", "rank": 847, "seconds": 0.5, "url": "https://github.com/pitrou/pyarrow-hotfix", "version": "0.7"}
+{"drop": "no GitHub repository", "project": "snowplow-tracker", "rank": 849, "seconds": 0.1, "url": null, "version": "1.1.1"}
+{"clean, same tree": 77, "head": "6b81ffdd59cdb47fd39fbd14d33b2a87a5f9ff43", "merges": 87, "project": "simple-salesforce", "rank": 850, "seconds": 1.3, "textual conflict": 10, "url": "https://github.com/simple-salesforce/simple-salesforce", "version": "1.12.11"}
+{"clean, same tree": 240, "head": "2b115d6bef79811d6636fb6bd17f24ed35f8a4aa", "merges": 256, "project": "fastcore", "rank": 848, "seconds": 2.4, "textual conflict": 16, "url": "https://github.com/answerdotai/fastcore", "version": "2.3.44"}
+{"drop": "no pure wheel", "project": "uv-build", "rank": 852, "seconds": 0.2, "url": "https://github.com/astral-sh/uv", "version": "0.14.0"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "msoffcrypto-tool", "rank": 853, "seconds": 0.4, "url": "https://github.com/nolze/msoffcrypto-tool", "version": "6.1.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pooch", "rank": 854, "seconds": 0.5, "url": "https://github.com/fatiando/pooch", "version": "1.9.0"}
+{"clean, no program file differs": 5, "clean, same tree": 73, "head": "e75c96733d62bcdcf8d7dd0efee5adc7d0040f70", "merges": 154, "project": "basedpyright", "rank": 834, "seconds": 11.5, "textual conflict": 76, "url": "https://github.com/detachhead/basedpyright", "version": "1.40.3"}
+{"clean, same tree": 74, "head": "cf849207b73d72f9843e7885e3e986bc2b8fc57f", "merges": 77, "project": "resolvelib", "rank": 855, "seconds": 1.7, "textual conflict": 3, "url": "https://github.com/sarugaku/resolvelib", "version": "1.2.1"}
+{"drop": "repository already seen", "project": "langchain-google-genai", "rank": 857, "seconds": 0.3, "url": "https://github.com/langchain-ai/langchain-google", "version": "4.6.1"}
+{"drop": "no pure wheel", "project": "pywin32", "rank": 858, "seconds": 0.1, "url": "https://github.com/mhammond/pywin32", "version": "312"}
+{"drop": "repository already seen", "project": "opentelemetry-exporter-prometheus", "rank": 859, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python", "version": "0.67b2"}
+{"drop": "repository already seen", "project": "ua-parser-builtins", "rank": 860, "seconds": 0.1, "url": "https://github.com/ua-parser/uap-python", "version": "202610"}
+{"drop": "no pure wheel", "project": "wandb", "rank": 861, "seconds": 0.2, "url": "https://github.com/wandb/wandb", "version": "0.32.0"}
+{"clean, no program file differs": 1, "clean, same tree": 110, "head": "9c8584efba4d7831eff264f18b88fd894dc15f38", "merges": 118, "project": "openai-agents", "rank": 856, "seconds": 4.2, "textual conflict": 7, "url": "https://github.com/openai/openai-agents-python", "version": "0.30.0"}
+{"drop": "repository already seen", "project": "opentelemetry-distro", "rank": 863, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pydot", "rank": 864, "seconds": 0.6, "url": "https://github.com/pydot/pydot", "version": "4.0.1"}
+{"drop": "license", "project": "tld", "rank": 865, "seconds": 0.2, "url": "https://github.com/barseghyanartur/tld", "version": "0.13.2"}
+{"drop": "no GitHub repository", "project": "opt-einsum", "rank": 866, "seconds": 0.1, "url": null, "version": "3.4.0"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "texttable", "rank": 867, "seconds": 0.5, "url": "https://github.com/foutaise/texttable", "version": "1.7.6"}
+{"clean, same tree": 61, "head": "d1565b2e68a47b6c192e7e15bc158c4728a0617f", "merges": 62, "project": "whitenoise", "rank": 868, "seconds": 1.7, "textual conflict": 1, "url": "https://github.com/evansd/whitenoise", "version": "6.12.0"}
+{"drop": "repository already seen", "project": "azure-storage-file-datalake", "rank": 869, "seconds": 0.1, "url": "https://github.com/azure/azure-sdk-for-python", "version": "12.26.1"}
+{"clean, no program file differs": 2, "clean, same tree": 167, "head": "b9584aa17e480920d557ab60ef76eb59664420d0", "merges": 171, "project": "pybind11", "rank": 870, "seconds": 2.4, "textual conflict": 2, "url": "https://github.com/pybind/pybind11", "version": "3.1.0"}
+{"drop": "repository already seen", "project": "mlflow-tracing", "rank": 871, "seconds": 0.1, "url": "https://github.com/mlflow/mlflow", "version": "3.19.0"}
+{"clean, same tree": 49, "head": "9742d02a8cad17276dbeba7b300b6d27ae1b6fb1", "merges": 50, "project": "requests-mock", "rank": 872, "seconds": 1.0, "textual conflict": 1, "url": "https://github.com/jamielennox/requests-mock", "version": "1.12.1"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "mammoth", "rank": 873, "seconds": 0.5, "url": "https://github.com/mwilliamson/python-mammoth", "version": "1.13.1"}
+{"clean, code differs": 12, "clean, no program file differs": 10, "clean, only comments, layout or version differ": 1, "clean, same tree": 4718, "head": "456bf308c6fdf530a7f3e03098462470381bca93", "merges": 5835, "project": "sphinx", "rank": 851, "seconds": 20.0, "textual conflict": 1094, "url": "https://github.com/sphinx-doc/sphinx", "version": "9.2.0"}
+{"drop": "fewer than 50 merges", "merges": 12, "project": "vulture", "rank": 875, "seconds": 0.5, "url": "https://github.com/jendrikseipp/vulture", "version": "2.16"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "slack-bolt", "rank": 876, "seconds": 0.6, "url": "https://github.com/slackapi/bolt-python", "version": "1.31.2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "hatch-vcs", "rank": 877, "seconds": 0.4, "url": "https://github.com/ofek/hatch-vcs", "version": "0.5.0"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "id", "rank": 878, "seconds": 0.5, "url": "https://github.com/di/id", "version": "1.6.1"}
+{"drop": "fewer than 50 merges", "merges": 35, "project": "genson", "rank": 879, "seconds": 0.5, "url": "https://github.com/wolverdude/genson", "version": "1.4.0"}
+{"drop": "no pure wheel", "project": "torchvision", "rank": 880, "seconds": 0.2, "url": "https://github.com/pytorch/vision", "version": "0.29.2"}
+{"clean, only comments, layout or version differ": 1, "clean, same tree": 506, "head": "2e96cb03e33acdcfa592eb4503839841db3f8c8e", "merges": 510, "project": "cfn-lint", "rank": 862, "seconds": 18.5, "textual conflict": 3, "url": "https://github.com/aws-cloudformation/cfn-lint", "version": "1.64.0"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "aws-requests-auth", "rank": 881, "seconds": 0.6, "url": "https://github.com/davidmuller/aws-requests-auth", "version": "0.4.3"}
+{"drop": "license", "project": "ansible-core", "rank": 883, "seconds": 0.2, "url": "https://github.com/ansible/ansible", "version": "2.22.1"}
+{"drop": "fewer than 50 merges", "merges": 47, "project": "ghapi", "rank": 882, "seconds": 0.7, "url": "https://github.com/fastai/ghapi", "version": "2.1.15"}
+{"drop": "fewer than 50 merges", "merges": 33, "project": "alabaster", "rank": 885, "seconds": 0.5, "url": "https://github.com/sphinx-doc/alabaster", "version": "1.0.0"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "firebase-admin", "rank": 886, "seconds": 0.5, "url": "https://github.com/firebase/firebase-admin-python", "version": "7.8.0"}
+{"clean, same tree": 78, "head": "42add4de3948b709a5f23f1d82631cf267b3c92a", "merges": 85, "project": "ftfy", "rank": 887, "seconds": 1.6, "textual conflict": 7, "url": "https://github.com/rspeer/python-ftfy", "version": "6.3.1"}
+{"drop": "no pure wheel", "project": "pycares", "rank": 888, "seconds": 0.2, "url": "https://github.com/saghul/pycares", "version": "5.2.1"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "google-pasta", "rank": 889, "seconds": 0.4, "url": "https://github.com/google/pasta", "version": "0.2.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "cobble", "rank": 890, "seconds": 0.4, "url": "https://github.com/mwilliamson/python-cobble", "version": "0.1.4"}
+{"clean, no program file differs": 3, "clean, same tree": 1368, "head": "8af0e83b93a538f6a7e6438efdaa892ad2fb4f00", "merges": 1653, "project": "great-expectations", "rank": 874, "seconds": 12.5, "textual conflict": 282, "url": "https://github.com/fivetran/great_expectations", "version": "1.25.0"}
+{"clean, code differs": 5, "clean, same tree": 706, "head": "7d93dfd8a1e27c9dce501b6b9367b965d937e8df", "merges": 783, "project": "rdflib", "rank": 884, "seconds": 4.0, "textual conflict": 72, "url": "https://github.com/rdflib/rdflib", "version": "7.6.0"}
+{"drop": "license", "project": "jwcrypto", "rank": 892, "seconds": 0.1, "url": "https://github.com/latchset/jwcrypto", "version": "1.6.4"}
+{"drop": "license", "project": "cairosvg", "rank": 894, "seconds": 0.1, "url": "https://github.com/kozea/cairosvg", "version": "2.9.1"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "service-identity", "rank": 891, "seconds": 0.5, "url": "https://github.com/pyca/service-identity", "version": "26.1.0"}
+{"drop": "fewer than 50 merges", "merges": 49, "project": "cairocffi", "rank": 896, "seconds": 0.5, "url": "https://github.com/kozea/cairocffi", "version": "1.7.1"}
+{"clean, same tree": 138, "head": "c8bba84b9ba6768e878317fc46c54bd13fa1ac07", "merges": 140, "project": "flask-login", "rank": 893, "seconds": 1.3, "textual conflict": 2, "url": "https://github.com/maxcountryman/flask-login", "version": "0.6.3"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "pathvalidate", "rank": 897, "seconds": 0.5, "url": "https://github.com/thombashi/pathvalidate", "version": "3.3.1"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "sphinxcontrib-jsmath", "rank": 898, "seconds": 0.4, "url": "https://github.com/sphinx-doc/sphinxcontrib-jsmath", "version": "2.0.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "oscrypto", "rank": 899, "seconds": 0.5, "url": "https://github.com/wbond/oscrypto", "version": "1.3.0"}
+{"clean, same tree": 234, "head": "81b1c79576c7f82893de518b89ea2ae5b57cc03b", "merges": 252, "project": "kafka-python", "rank": 895, "seconds": 1.8, "textual conflict": 18, "url": "https://github.com/dpkp/kafka-python", "version": "3.0.13"}
+{"drop": "fewer than 50 merges", "merges": 24, "project": "langcodes", "rank": 902, "seconds": 0.4, "url": "https://github.com/georgkrause/langcodes", "version": "3.5.2"}
+{"clean, same tree": 56, "head": "f3f0fec58335b9699b9b294267c15f516045b1fe", "merges": 59, "project": "py-cpuinfo", "rank": 900, "seconds": 1.0, "textual conflict": 3, "url": "https://github.com/workhorsy/py-cpuinfo", "version": "9.0.0"}
+{"drop": "fewer than 50 merges", "merges": 21, "project": "datamodel-code-generator", "rank": 901, "seconds": 0.8, "url": "https://github.com/datamodel-code-generator/datamodel-code-generator", "version": "0.117.0"}
+{"drop": "fewer than 50 merges", "merges": 12, "project": "sphinxcontrib-serializinghtml", "rank": 903, "seconds": 0.5, "url": "https://github.com/sphinx-doc/sphinxcontrib-serializinghtml", "version": "2.0.0"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-botocore", "rank": 906, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "logfire", "rank": 907, "seconds": 0.6, "url": "https://github.com/pydantic/logfire", "version": "6.3.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "courlan", "rank": 908, "seconds": 0.6, "url": "https://github.com/adbar/courlan", "version": "1.5.0"}
+{"drop": "no pure wheel", "project": "cmake", "rank": 909, "seconds": 0.2, "url": "https://github.com/scikit-build/cmake-python-distributions", "version": "4.5.2"}
+{"clean, same tree": 365, "head": "3c53abc3e5b454662deb45aff02726b9b42da48d", "merges": 365, "project": "immutabledict", "rank": 904, "seconds": 1.8, "url": "https://github.com/corenting/immutabledict", "version": "4.3.1"}
+{"clean, code differs": 1, "clean, same tree": 405, "head": "2862536793b3c67d9d83c33e0dd6d50a791928f8", "merges": 413, "project": "mkdocs", "rank": 905, "seconds": 2.0, "textual conflict": 7, "url": "https://github.com/mkdocs/mkdocs", "version": "1.6.1"}
+{"drop": "fewer than 50 merges", "merges": 10, "project": "sphinxcontrib-devhelp", "rank": 911, "seconds": 0.4, "url": "https://github.com/sphinx-doc/sphinxcontrib-devhelp", "version": "2.0.0"}
+{"drop": "fewer than 50 merges", "merges": 15, "project": "sphinxcontrib-qthelp", "rank": 910, "seconds": 0.6, "url": "https://github.com/sphinx-doc/sphinxcontrib-qthelp", "version": "2.0.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "ghp-import", "rank": 913, "seconds": 0.3, "url": "https://github.com/c-w/ghp-import", "version": "2.1.0"}
+{"drop": "no GitHub repository", "project": "pbr", "rank": 915, "seconds": 0.1, "url": null, "version": "7.1.3"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "aiodns", "rank": 914, "seconds": 0.5, "url": "https://github.com/aio-libs/aiodns", "version": "4.0.4"}
+{"drop": "fewer than 50 merges", "merges": 11, "project": "sphinxcontrib-applehelp", "rank": 917, "seconds": 0.4, "url": "https://github.com/sphinx-doc/sphinxcontrib-applehelp", "version": "2.0.0"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "sphinxcontrib-htmlhelp", "rank": 916, "seconds": 0.5, "url": "https://github.com/sphinx-doc/sphinxcontrib-htmlhelp", "version": "2.1.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cudnn-cu12", "rank": 918, "seconds": 0.1, "url": null, "version": "9.29.0.40"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "pyyaml-env-tag", "rank": 919, "seconds": 0.4, "url": "https://github.com/waylan/pyyaml-env-tag", "version": "1.1"}
+{"drop": "repository already seen", "project": "azure-servicebus", "rank": 921, "seconds": 0.2, "url": "https://github.com/azure/azure-sdk-for-python", "version": "7.15.0"}
+{"drop": "fewer than 50 merges", "merges": 26, "project": "hydra-core", "rank": 920, "seconds": 0.6, "url": "https://github.com/hydra-ecosystem/hydra", "version": "1.3.8"}
+{"drop": "no pure wheel", "project": "onnx", "rank": 922, "seconds": 0.2, "url": "https://github.com/onnx/onnx", "version": "1.24.0"}
+{"drop": "fewer than 50 merges", "merges": 25, "project": "htmldate", "rank": 923, "seconds": 0.5, "url": "https://github.com/adbar/htmldate", "version": "1.11.0"}
+{"drop": "fewer than 50 merges", "merges": 23, "project": "tox", "rank": 924, "seconds": 0.6, "url": "https://github.com/tox-dev/tox", "version": "4.71.1"}
+{"drop": "license", "project": "skops", "rank": 926, "seconds": 0.1, "url": "https://github.com/skops-dev/skops", "version": "0.16.0"}
+{"drop": "no pure wheel", "project": "tree-sitter-javascript", "rank": 927, "seconds": 0.1, "url": "https://github.com/tree-sitter/tree-sitter-javascript", "version": "0.25.0"}
+{"clean, same tree": 134, "head": "6899b590724c954e9f700bd6ee2042e526a16649", "merges": 140, "project": "cron-descriptor", "rank": 925, "seconds": 1.8, "textual conflict": 6, "url": "https://github.com/salamek/cron-descriptor", "version": "2.3.26"}
+{"clean, same tree": 295, "head": "98db9ce28f770ba0d1beece09de3381d5004cb64", "merges": 307, "project": "flit-core", "rank": 928, "seconds": 1.7, "textual conflict": 12, "url": "https://github.com/pypa/flit", "version": "4.2.0"}
+{"drop": "license", "project": "huey", "rank": 930, "seconds": 0.1, "url": "https://github.com/coleifer/huey", "version": "3.5.5"}
+{"drop": "repository already seen", "project": "opentelemetry-propagator-aws-xray", "rank": 931, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "1.0.2"}
+{"clean, no program file differs": 1, "clean, only comments, layout or version differ": 1, "clean, same tree": 117, "head": "e9a3a2a307580a1f2be8c57bba50fba45789ada0", "merges": 123, "project": "natsort", "rank": 929, "seconds": 1.2, "textual conflict": 4, "url": "https://github.com/sethmmorton/natsort", "version": "8.4.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cublas-cu12", "rank": 933, "seconds": 0.1, "url": null, "version": "12.9.3.13"}
+{"clean, same tree": 235, "head": "1b1504b52cd3f6cabee391a2fc6e3330d72d7ec7", "merges": 259, "project": "tensorboard", "rank": 912, "seconds": 5.7, "textual conflict": 24, "url": "https://github.com/tensorflow/tensorboard", "version": "2.22.0"}
+{"clean, same tree": 80, "head": "f2cddeb909f09fae7b9c5680339fee648a87b2ef", "merges": 83, "project": "parse", "rank": 932, "seconds": 1.1, "textual conflict": 3, "url": "https://github.com/r1chardj0n3s/parse", "version": "1.22.4"}
+{"drop": "fewer than 50 merges", "merges": 48, "project": "trafilatura", "rank": 934, "seconds": 0.5, "url": "https://github.com/adbar/trafilatura", "version": "2.4.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "mkdocs-get-deps", "rank": 935, "seconds": 0.3, "url": "https://github.com/mkdocs/get-deps", "version": "0.2.2"}
+{"drop": "no GitHub repository", "project": "bs4", "rank": 937, "seconds": 0.1, "url": null, "version": "0.0.2"}
+{"clean, no program file differs": 2, "clean, same tree": 283, "head": "daddf7b65535a4f7c670793ff4a2df2f17e2e4ae", "merges": 297, "project": "django-filter", "rank": 939, "seconds": 1.2, "textual conflict": 12, "url": "https://github.com/carltongibson/django-filter", "version": "26.2"}
+{"clean, same tree": 144, "head": "27e8e36e8310aa3bad0e34f3dddc82b8d0551c3f", "merges": 145, "project": "aws-xray-sdk", "rank": 938, "seconds": 1.3, "textual conflict": 1, "url": "https://github.com/aws/aws-xray-sdk-python", "version": "2.16.0"}
+{"clean, same tree": 102, "head": "a5c48d445fbc1943d4fabf8d9090a50fda3172fd", "merges": 103, "project": "pyserial", "rank": 936, "seconds": 1.8, "textual conflict": 1, "url": "https://github.com/pyserial/pyserial", "version": "3.5"}
+{"drop": "repository already seen", "project": "langchain-classic", "rank": 942, "seconds": 0.1, "url": "https://github.com/langchain-ai/langchain", "version": "1.1.0"}
+{"clean, no program file differs": 1, "clean, same tree": 80, "head": "160728c879259e984bbac25a429ec47b9b5e4e1f", "merges": 81, "project": "formulaic", "rank": 940, "seconds": 1.1, "url": "https://github.com/matthewwardrop/formulaic", "version": "1.2.2"}
+{"drop": "fewer than 50 merges", "merges": 14, "project": "pathlib-abc", "rank": 944, "seconds": 0.5, "url": "https://github.com/barneygale/pathlib-abc", "version": "0.5.2"}
+{"drop": "repository already seen", "project": "opentelemetry-instrumentation-grpc", "rank": 945, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.67b2"}
+{"clean, same tree": 310, "head": "9d66e5d10a2841fb7af3a5e166a7b1c7995ebca3", "merges": 334, "project": "progressbar2", "rank": 941, "seconds": 1.8, "textual conflict": 24, "url": "https://github.com/wolph/python-progressbar", "version": "4.7.1"}
+{"clean, same tree": 161, "head": "3e8add6d8f1c0461e9c62036feb827ab0ab73bb0", "merges": 167, "project": "python-utils", "rank": 943, "seconds": 1.6, "textual conflict": 6, "url": "https://github.com/wolph/python-utils", "version": "5.0.0"}
+{"drop": "license", "project": "asyncssh", "rank": 947, "seconds": 0.1, "url": "https://github.com/ronf/asyncssh", "version": "2.25.0"}
+{"drop": "no pure wheel", "project": "deptry", "rank": 949, "seconds": 0.1, "url": "https://github.com/osprey-oss/deptry", "version": "0.25.1"}
+{"drop": "fewer than 50 merges", "merges": 4, "project": "interface-meta", "rank": 948, "seconds": 0.4, "url": "https://github.com/matthewwardrop/interface_meta", "version": "2.0.1"}
+{"drop": "fewer than 50 merges", "merges": 10, "project": "qdrant-client", "rank": 950, "seconds": 0.4, "url": "https://github.com/qdrant/qdrant-client", "version": "1.21.0"}
+{"drop": "repository already seen", "project": "typer-slim", "rank": 951, "seconds": 0.1, "url": "https://github.com/fastapi/typer", "version": "0.24.0"}
+{"drop": "no pure wheel", "project": "pyclipper", "rank": 952, "seconds": 0.1, "url": "https://github.com/fonttools/pyclipper", "version": "1.4.0"}
+{"clean, same tree": 182, "head": "978f2e645578aad856fe5e03e2e2c017c8c0f7ca", "merges": 213, "project": "hyperlink", "rank": 954, "seconds": 1.3, "textual conflict": 31, "url": "https://github.com/python-hyper/hyperlink", "version": "21.0.0"}
+{"clean, code differs": 1, "clean, no program file differs": 3, "clean, same tree": 241, "head": "0525ec1a190b50263739c98c79d00912c7a5ab93", "merges": 258, "project": "jira", "rank": 946, "seconds": 2.1, "textual conflict": 13, "url": "https://github.com/pycontribs/jira", "version": "3.10.5"}
+{"clean, code differs": 2, "clean, no program file differs": 1, "clean, same tree": 241, "head": "2694510501f838c4b43d4958d53bf6b1ff0a74c0", "merges": 275, "project": "jsonpickle", "rank": 953, "seconds": 2.0, "textual conflict": 31, "url": "https://github.com/jsonpickle/jsonpickle", "version": "4.1.4"}
+{"drop": "no pure wheel", "project": "ray", "rank": 957, "seconds": 0.2, "url": "https://github.com/ray-project/ray", "version": "2.61.0"}
+{"drop": "fewer than 50 merges", "merges": 30, "project": "django-stubs-ext", "rank": 958, "seconds": 0.5, "url": "https://github.com/typeddjango/django-stubs", "version": "6.1.4"}
+{"clean, same tree": 108, "head": "4658ea5d76baad8f302d7c4d03ea0b235852886e", "merges": 111, "project": "youtube-transcript-api", "rank": 956, "seconds": 1.5, "textual conflict": 3, "url": "https://github.com/jdepoix/youtube-transcript-api", "version": "1.2.6"}
+{"clean, same tree": 70, "head": "e3f23f25c9b05d471de85f642a04cfdb7a981bf9", "merges": 75, "project": "python-hcl2", "rank": 955, "seconds": 1.6, "textual conflict": 5, "url": "https://github.com/amplify-education/python-hcl2", "version": "8.3.0"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "rfc8785", "rank": 959, "seconds": 0.3, "url": "https://github.com/trailofbits/rfc8785.py", "version": "0.1.4"}
+{"drop": "license", "project": "pytest-html", "rank": 962, "seconds": 0.1, "url": "https://github.com/pytest-dev/pytest-html", "version": "4.2.0"}
+{"drop": "no pure wheel", "project": "bitarray", "rank": 963, "seconds": 0.3, "url": "https://github.com/ilanschnell/bitarray", "version": "3.13.0"}
+{"drop": "fewer than 50 merges", "merges": 12, "project": "sagemaker", "rank": 961, "seconds": 0.8, "url": "https://github.com/aws/sagemaker-python-sdk", "version": "3.34.0"}
+{"clean, no program file differs": 1, "clean, same tree": 276, "head": "1a5c44a15b2d06744f49285f1f58992f938a05fa", "merges": 285, "project": "drf-spectacular", "rank": 960, "seconds": 1.8, "textual conflict": 8, "url": "https://github.com/tfranzel/drf-spectacular", "version": "0.30.0"}
+{"drop": "fewer than 50 merges", "merges": 0, "project": "cronsim", "rank": 966, "seconds": 0.5, "url": "https://github.com/cuu508/cronsim", "version": "2.9"}
+{"clean, same tree": 651, "head": "76a51077463d0d493fd11c6dfb5790d26c01f5c3", "merges": 697, "project": "yfinance", "rank": 965, "seconds": 1.9, "textual conflict": 46, "url": "https://github.com/ranaroussi/yfinance", "version": "1.9.0"}
+{"drop": "no GitHub repository", "project": "detect-installer", "rank": 968, "seconds": 0.1, "url": null, "version": "0.2.1"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "trino", "rank": 969, "seconds": 0.5, "url": "https://github.com/trinodb/trino-python-client", "version": "0.341.0"}
+{"drop": "no GitHub repository", "project": "nvidia-ml-py", "rank": 970, "seconds": 0.1, "url": null, "version": "13.620.70"}
+{"drop": "no GitHub repository", "project": "pydub", "rank": 971, "seconds": 0.1, "url": null, "version": "0.25.1"}
+{"clean, code differs": 1, "clean, no program file differs": 3, "clean, same tree": 253, "head": "a22c5521cbb109871f1a2318948581901bd47e26", "merges": 274, "project": "feedparser", "rank": 967, "seconds": 2.1, "textual conflict": 17, "url": "https://github.com/kurtmckee/feedparser", "version": "6.0.14"}
+{"drop": "fewer than 50 merges", "merges": 1, "project": "pyspnego", "rank": 973, "seconds": 0.6, "url": "https://github.com/jborean93/pyspnego", "version": "0.13.0"}
+{"drop": "fewer than 50 merges", "merges": 27, "project": "prometheus-fastapi-instrumentator", "rank": 974, "seconds": 0.5, "url": "https://github.com/trallnag/prometheus-fastapi-instrumentator", "version": "8.1.1"}
+{"clean, code differs": 2, "clean, no program file differs": 1, "clean, same tree": 224, "head": "fbffdaca45a7835f128b79d392602a3c088df794", "merges": 231, "project": "sqlalchemy-utils", "rank": 972, "seconds": 2.3, "textual conflict": 4, "url": "https://github.com/kvesteri/sqlalchemy-utils", "version": "0.43.0"}
+{"drop": "license", "project": "databricks-labs-blueprint", "rank": 976, "seconds": 0.1, "url": "https://github.com/databrickslabs/blueprint", "version": "0.13.0"}
+{"drop": "license", "project": "ldap3", "rank": 977, "seconds": 0.1, "url": "https://github.com/cannatag/ldap3", "version": "2.9.1"}
+{"clean, same tree": 123, "head": "94bc845ca04d1cf417a27fecad2a6352a4d71d2a", "merges": 129, "project": "pypdf2", "rank": 975, "seconds": 2.3, "textual conflict": 6, "url": "https://github.com/py-pdf/pypdf2", "version": "3.0.1"}
+{"drop": "no GitHub repository", "project": "nvidia-cuda-nvrtc-cu12", "rank": 979, "seconds": 0.3, "url": null, "version": "12.9.86"}
+{"drop": "fewer than 50 merges", "merges": 5, "project": "groq", "rank": 980, "seconds": 0.4, "url": "https://github.com/groq/groq-python", "version": "1.7.0"}
+{"drop": "fewer than 50 merges", "merges": 7, "project": "justext", "rank": 981, "seconds": 0.5, "url": "https://github.com/miso-belica/justext", "version": "5.1.1"}
+{"drop": "repository already seen", "project": "pandas-gbq", "rank": 982, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "0.35.8"}
+{"drop": "license", "project": "python-levenshtein", "rank": 983, "seconds": 0.1, "url": "https://github.com/rapidfuzz/python-levenshtein", "version": "0.28.0"}
+{"clean, same tree": 514, "head": "e75166e5206fb83ee3480c1b8825bebf8b90044c", "merges": 597, "project": "mkdocs-material", "rank": 964, "seconds": 9.1, "textual conflict": 83, "url": "https://github.com/squidfunk/mkdocs-material", "version": "9.8.3"}
+{"drop": "fewer than 50 merges", "merges": 13, "project": "mkdocs-material-extensions", "rank": 984, "seconds": 0.4, "url": "https://github.com/facelessuser/mkdocs-material-extensions", "version": "1.3.1"}
+{"drop": "license", "project": "frozendict", "rank": 986, "seconds": 0.2, "url": "https://github.com/marco-sulla/python-frozendict", "version": "2.5.1"}
+{"drop": "fewer than 50 merges", "merges": 20, "project": "dockerfile-parse", "rank": 985, "seconds": 0.4, "url": "https://github.com/containerbuildsystem/dockerfile-parse", "version": "2.0.1"}
+{"drop": "repository already seen", "project": "opentelemetry-resourcedetector-gcp", "rank": 987, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "1.14.0"}
+{"drop": "no pure wheel", "project": "tree-sitter-typescript", "rank": 988, "seconds": 0.1, "url": "https://github.com/tree-sitter/tree-sitter-typescript", "version": "0.23.2"}
+{"drop": "no pure wheel", "project": "backrefs", "rank": 989, "seconds": 0.1, "url": "https://github.com/facelessuser/backrefs", "version": "8.3.3"}
+{"clean, no program file differs": 1, "clean, same tree": 905, "head": "fa7f026a16424d2039f6d19edbfa02cdef80d7a3", "merges": 942, "project": "pyathena", "rank": 978, "seconds": 4.4, "textual conflict": 36, "url": "https://github.com/pyathena-dev/pyathena", "version": "5.0.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cufft-cu12", "rank": 992, "seconds": 0.1, "url": null, "version": "11.4.1.4"}
+{"drop": "fewer than 50 merges", "merges": 19, "project": "readchar", "rank": 990, "seconds": 0.6, "url": "https://github.com/magmax/python-readchar", "version": "4.2.2"}
+{"drop": "fewer than 50 merges", "merges": 8, "project": "paginate", "rank": 991, "seconds": 0.5, "url": "https://github.com/signum/paginate", "version": "0.5.7"}
+{"drop": "repository already seen", "project": "opentelemetry-resource-detector-azure", "rank": 993, "seconds": 0.1, "url": "https://github.com/open-telemetry/opentelemetry-python-contrib", "version": "0.4.0"}
+{"drop": "no pure wheel", "project": "aiokafka", "rank": 996, "seconds": 0.1, "url": "https://github.com/aio-libs/aiokafka", "version": "0.15.0"}
+{"drop": "repository already seen", "project": "google-cloud-kms", "rank": 997, "seconds": 0.1, "url": "https://github.com/googleapis/google-cloud-python", "version": "3.19.0"}
+{"drop": "no GitHub repository", "project": "nvidia-cusparse-cu12", "rank": 998, "seconds": 0.1, "url": null, "version": "12.5.10.65"}
+{"drop": "fewer than 50 merges", "merges": 2, "project": "tyro", "rank": 995, "seconds": 0.5, "url": "https://github.com/brentyi/tyro", "version": "1.0.17"}
+{"drop": "no GitHub repository", "project": "nvidia-cusolver-cu12", "rank": 1000, "seconds": 0.1, "url": null, "version": "11.7.5.82"}
+{"clean, same tree": 97, "head": "4d7d2af6da4fd58348cdc748838981bafeb822a0", "merges": 97, "project": "pyrfc3339", "rank": 994, "seconds": 1.5, "url": "https://github.com/kurtraschke/pyrfc3339", "version": "2.1.2"}
+{"clean, same tree": 1053, "head": "87548dfe8c31cc4d084ebb75873c43290f2bddf4", "merges": 1090, "project": "trimesh", "rank": 999, "seconds": 3.1, "textual conflict": 37, "url": "https://github.com/mikedh/trimesh", "version": "5.2.6"}

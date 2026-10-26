@@ -1,0 +1,6 @@
+{
+  "name": "Express",
+  "base": 9.0,
+  "per_kg": 1.5,
+  "max_weight": 20
+}

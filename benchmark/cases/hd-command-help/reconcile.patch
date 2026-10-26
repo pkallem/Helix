@@ -1,0 +1,12 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index a828a1b..05a0338 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -7,6 +7,7 @@ HELP = {
+     "help": "list the commands",
+     "show": "show a ticket",
+     "close": "close a ticket",
++    "assign": "give a ticket to somebody",
+ }
+ 
+ 

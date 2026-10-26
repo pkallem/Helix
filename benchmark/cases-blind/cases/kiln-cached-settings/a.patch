@@ -1,0 +1,17 @@
+diff --git a/kiln/config.py b/kiln/config.py
+index 28be528..a498552 100644
+--- a/kiln/config.py
++++ b/kiln/config.py
+@@ -1,10 +1,12 @@
+ """Settings of a project."""
+ 
+ import configparser
++from functools import lru_cache
+ 
+ DEFAULTS = {"name": "project", "jobs": "2", "out": "dist"}
+ 
+ 
++@lru_cache(maxsize=None)
+ def load(path):
+     """The settings in the ``[kiln]`` section of an ini file, on top of the defaults."""
+     parser = configparser.ConfigParser()

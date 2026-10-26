@@ -1,0 +1,26 @@
+diff --git a/toolz/itertoolz.py b/toolz/itertoolz.py
+index 05c36cc..543e9a6 100644
+--- a/toolz/itertoolz.py
++++ b/toolz/itertoolz.py
+@@ -68,7 +68,7 @@ def accumulate(binop, seq, initial=no_default):
+         yield result
+ 
+ 
+-def groupby(key, seq):
++def groupby(key, seq, value=None):
+     """ Group a collection by a key function
+ 
+     >>> names = ['Alice', 'Bob', 'Charlie', 'Dan', 'Edith', 'Frank']
+@@ -95,9 +95,11 @@ def groupby(key, seq):
+     """
+     if not callable(key):
+         key = getter(key)
++    if value is not None and not callable(value):
++        value = getter(value)
+     d = collections.defaultdict(lambda: [].append)
+     for item in seq:
+-        d[key(item)](item)
++        d[key(item)](item if value is None else value(item))
+     rv = {}
+     for k, v in d.items():
+         rv[k] = v.__self__

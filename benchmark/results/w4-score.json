@@ -1,0 +1,1119 @@
+{
+ "splits": [
+  {
+   "split": "blind",
+   "missing": [],
+   "all": {
+    "conflicts": 15,
+    "labelled": 13,
+    "joint": 0,
+    "changes": 240,
+    "real": 48,
+    "pairs": 1410,
+    "repositories": 8,
+    "arms": {
+     "witness, guards removed": {
+      "found": 14,
+      "recall": 0.9333333333333333,
+      "recall_interval": [
+       0.8125,
+       1.0
+      ],
+      "recall_exact": [
+       0.6805154334216967,
+       0.9983135697586474
+      ],
+      "recall_labelled": 0.9230769230769231,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "witness, as accepted": {
+      "found": 15,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.7819806390894659,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "pairs with a test, not run": {
+      "found": 15,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.7819806390894659,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "asked for pairs": {
+      "found": 15,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.7819806390894659,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "detector": {
+      "found": 7,
+      "recall": 0.4666666666666667,
+      "recall_interval": [
+       0.125,
+       0.7857142857142857
+      ],
+      "recall_exact": [
+       0.21266672951930787,
+       0.7341386527226035
+      ],
+      "recall_labelled": 0.38461538461538464,
+      "false": 26,
+      "false_interval": [
+       8,
+       44
+      ],
+      "false_per_100_changes": 10.833333333333334,
+      "joint": 0
+     },
+     "detector, announced": {
+      "found": 4,
+      "recall": 0.26666666666666666,
+      "recall_interval": [
+       0.0,
+       0.6
+      ],
+      "recall_exact": [
+       0.07787154629104359,
+       0.551003241036971
+      ],
+      "recall_labelled": 0.15384615384615385,
+      "false": 3,
+      "false_interval": [
+       0,
+       6
+      ],
+      "false_per_100_changes": 1.25,
+      "joint": 0
+     },
+     "queue, existing tests": {
+      "found": 2,
+      "recall": 0.13333333333333333,
+      "recall_interval": [
+       0.0,
+       0.2631578947368421
+      ],
+      "recall_exact": [
+       0.01657591344008362,
+       0.4046026966033721
+      ],
+      "recall_labelled": 0.07692307692307693,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "queue, tests of both sides too": {
+      "found": 15,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.7819806390894659,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     }
+    }
+   },
+   "complete": true,
+   "mark": {
+    "recall at least 0.60": true,
+    "at most 1 false alarm in all streams": true,
+    "result": "met",
+    "exact interval of the recall": [
+     0.6805154334216967,
+     0.9983135697586474
+    ],
+    "may claim at least 60% on unseen code": true
+   },
+   "without": {
+    "left_out": [
+     "clinicq",
+     "tidewatch"
+    ],
+    "conflicts": 9,
+    "labelled": 9,
+    "joint": 0,
+    "changes": 176,
+    "real": 32,
+    "pairs": 1060,
+    "repositories": 6,
+    "arms": {
+     "witness, guards removed": {
+      "found": 8,
+      "recall": 0.8888888888888888,
+      "recall_interval": [
+       0.7333333333333333,
+       1.0
+      ],
+      "recall_exact": [
+       0.517503485082663,
+       0.9971908632534008
+      ],
+      "recall_labelled": 0.8888888888888888,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "witness, as accepted": {
+      "found": 9,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.6637328831200571,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "pairs with a test, not run": {
+      "found": 9,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.6637328831200571,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "asked for pairs": {
+      "found": 9,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.6637328831200571,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "detector": {
+      "found": 4,
+      "recall": 0.4444444444444444,
+      "recall_interval": [
+       0.125,
+       0.7142857142857143
+      ],
+      "recall_exact": [
+       0.13699566226516646,
+       0.787991493221132
+      ],
+      "recall_labelled": 0.4444444444444444,
+      "false": 20,
+      "false_interval": [
+       6,
+       37
+      ],
+      "false_per_100_changes": 11.363636363636363,
+      "joint": 0
+     },
+     "detector, announced": {
+      "found": 1,
+      "recall": 0.1111111111111111,
+      "recall_interval": [
+       0.0,
+       0.26666666666666666
+      ],
+      "recall_exact": [
+       0.0028091367465992146,
+       0.48249651491733714
+      ],
+      "recall_labelled": 0.1111111111111111,
+      "false": 2,
+      "false_interval": [
+       0,
+       4
+      ],
+      "false_per_100_changes": 1.1363636363636365,
+      "joint": 0
+     },
+     "queue, existing tests": {
+      "found": 1,
+      "recall": 0.1111111111111111,
+      "recall_interval": [
+       0.0,
+       0.26666666666666666
+      ],
+      "recall_exact": [
+       0.0028091367465992146,
+       0.48249651491733714
+      ],
+      "recall_labelled": 0.1111111111111111,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "queue, tests of both sides too": {
+      "found": 9,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.6637328831200571,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     }
+    },
+    "mark": {
+     "recall at least 0.60": true,
+     "at most 1 false alarm in all streams": true,
+     "result": "met",
+     "exact interval of the recall": [
+      0.517503485082663,
+      0.9971908632534008
+     ],
+     "may claim at least 60% on unseen code": false
+    }
+   },
+   "money": {
+    "witness": {
+     "requests": 15,
+     "unanswered": 0,
+     "usd": 0.029495385,
+     "usd_uncached": 0.030173000000000002,
+     "seconds": 127.93
+    },
+    "asked": {
+     "requests": 15,
+     "unanswered": 0,
+     "usd": 0.02417407,
+     "usd_uncached": 0.0246405,
+     "seconds": 86.45
+    }
+   },
+   "false_alarms": [],
+   "missed": [
+    {
+     "repo": "relay",
+     "pair": [
+      "relay-retry-duplicates/a",
+      "relay-retry-duplicates/b"
+     ],
+     "had a test": true,
+     "found by asking": true
+    }
+   ],
+   "guards": [
+    {
+     "repo": "relay",
+     "stream": 1,
+     "pair": [
+      2,
+      3
+     ],
+     "removed": [
+      "hasattr(bus_module, 'ATTEMPTS')"
+     ],
+     "left": []
+    },
+    {
+     "repo": "inflection",
+     "stream": 0,
+     "pair": [
+      0,
+      1
+     ],
+     "removed": [
+      "not hasattr(inflection, 'add_irregular')"
+     ],
+     "left": []
+    }
+   ]
+  },
+  {
+   "split": "heldout",
+   "missing": [],
+   "all": {
+    "conflicts": 21,
+    "labelled": 19,
+    "joint": 2,
+    "changes": 240,
+    "real": 64,
+    "pairs": 1512,
+    "repositories": 7,
+    "arms": {
+     "witness, guards removed": {
+      "found": 18,
+      "recall": 0.8571428571428571,
+      "recall_interval": [
+       0.7,
+       1.0
+      ],
+      "recall_exact": [
+       0.6365760129830189,
+       0.9695110323784843
+      ],
+      "recall_labelled": 0.8947368421052632,
+      "false": 2,
+      "false_interval": [
+       0,
+       4
+      ],
+      "false_per_100_changes": 0.8333333333333334,
+      "joint": 1
+     },
+     "witness, as accepted": {
+      "found": 20,
+      "recall": 0.9523809523809523,
+      "recall_interval": [
+       0.9333333333333333,
+       1.0
+      ],
+      "recall_exact": [
+       0.761840090063179,
+       0.9987951165516364
+      ],
+      "recall_labelled": 1.0,
+      "false": 3,
+      "false_interval": [
+       1,
+       5
+      ],
+      "false_per_100_changes": 1.25,
+      "joint": 1
+     },
+     "pairs with a test, not run": {
+      "found": 20,
+      "recall": 0.9523809523809523,
+      "recall_interval": [
+       0.9333333333333333,
+       1.0
+      ],
+      "recall_exact": [
+       0.761840090063179,
+       0.9987951165516364
+      ],
+      "recall_labelled": 1.0,
+      "false": 5,
+      "false_interval": [
+       1,
+       11
+      ],
+      "false_per_100_changes": 2.0833333333333335,
+      "joint": 2
+     },
+     "asked for pairs": {
+      "found": 20,
+      "recall": 0.9523809523809523,
+      "recall_interval": [
+       0.9333333333333333,
+       1.0
+      ],
+      "recall_exact": [
+       0.761840090063179,
+       0.9987951165516364
+      ],
+      "recall_labelled": 1.0,
+      "false": 3,
+      "false_interval": [
+       0,
+       7
+      ],
+      "false_per_100_changes": 1.25,
+      "joint": 2
+     },
+     "detector": {
+      "found": 10,
+      "recall": 0.47619047619047616,
+      "recall_interval": [
+       0.3333333333333333,
+       0.9166666666666666
+      ],
+      "recall_exact": [
+       0.2571306264064068,
+       0.702193161216357
+      ],
+      "recall_labelled": 0.5263157894736842,
+      "false": 39,
+      "false_interval": [
+       14,
+       79
+      ],
+      "false_per_100_changes": 16.25,
+      "joint": 0
+     },
+     "detector, announced": {
+      "found": 2,
+      "recall": 0.09523809523809523,
+      "recall_interval": [
+       0.0,
+       0.6
+      ],
+      "recall_exact": [
+       0.0117493178844458,
+       0.3037744069139242
+      ],
+      "recall_labelled": 0.10526315789473684,
+      "false": 4,
+      "false_interval": [
+       0,
+       10
+      ],
+      "false_per_100_changes": 1.6666666666666667,
+      "joint": 0
+     },
+     "queue, existing tests": {
+      "found": 0,
+      "recall": 0.0,
+      "recall_interval": [
+       0.0,
+       0.0
+      ],
+      "recall_exact": [
+       0.0,
+       0.16109761521907967
+      ],
+      "recall_labelled": 0.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "queue, tests of both sides too": {
+      "found": 21,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.8389023847809205,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     }
+    }
+   },
+   "complete": true,
+   "mark": {
+    "result": "no mark: held-out is reported beside blind"
+   },
+   "without": {
+    "left_out": [
+     "python-dotenv",
+     "schedule",
+     "shopkit",
+     "tinydb"
+    ],
+    "conflicts": 17,
+    "labelled": 15,
+    "joint": 0,
+    "changes": 144,
+    "real": 42,
+    "pairs": 873,
+    "repositories": 3,
+    "arms": {
+     "witness, guards removed": {
+      "found": 15,
+      "recall": 0.8823529411764706,
+      "recall_interval": [
+       0.8571428571428571,
+       1.0
+      ],
+      "recall_exact": [
+       0.6355908378987496,
+       0.9854206831596974
+      ],
+      "recall_labelled": 0.9333333333333333,
+      "false": 2,
+      "false_interval": [
+       0,
+       3
+      ],
+      "false_per_100_changes": 1.3888888888888888,
+      "joint": 0
+     },
+     "witness, as accepted": {
+      "found": 16,
+      "recall": 0.9411764705882353,
+      "recall_interval": [
+       0.9285714285714286,
+       1.0
+      ],
+      "recall_exact": [
+       0.7131106033327794,
+       0.9985118256087333
+      ],
+      "recall_labelled": 1.0,
+      "false": 2,
+      "false_interval": [
+       0,
+       3
+      ],
+      "false_per_100_changes": 1.3888888888888888,
+      "joint": 0
+     },
+     "pairs with a test, not run": {
+      "found": 16,
+      "recall": 0.9411764705882353,
+      "recall_interval": [
+       0.9285714285714286,
+       1.0
+      ],
+      "recall_exact": [
+       0.7131106033327794,
+       0.9985118256087333
+      ],
+      "recall_labelled": 1.0,
+      "false": 4,
+      "false_interval": [
+       0,
+       9
+      ],
+      "false_per_100_changes": 2.7777777777777777,
+      "joint": 0
+     },
+     "asked for pairs": {
+      "found": 16,
+      "recall": 0.9411764705882353,
+      "recall_interval": [
+       0.9285714285714286,
+       1.0
+      ],
+      "recall_exact": [
+       0.7131106033327794,
+       0.9985118256087333
+      ],
+      "recall_labelled": 1.0,
+      "false": 2,
+      "false_interval": [
+       0,
+       6
+      ],
+      "false_per_100_changes": 1.3888888888888888,
+      "joint": 0
+     },
+     "detector": {
+      "found": 7,
+      "recall": 0.4117647058823529,
+      "recall_interval": [
+       0.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.18443696178394664,
+       0.6707528460532426
+      ],
+      "recall_labelled": 0.4666666666666667,
+      "false": 27,
+      "false_interval": [
+       6,
+       66
+      ],
+      "false_per_100_changes": 18.75,
+      "joint": 0
+     },
+     "detector, announced": {
+      "found": 0,
+      "recall": 0.0,
+      "recall_interval": [
+       0.0,
+       0.0
+      ],
+      "recall_exact": [
+       0.0,
+       0.1950643229690932
+      ],
+      "recall_labelled": 0.0,
+      "false": 3,
+      "false_interval": [
+       0,
+       9
+      ],
+      "false_per_100_changes": 2.0833333333333335,
+      "joint": 0
+     },
+     "queue, existing tests": {
+      "found": 0,
+      "recall": 0.0,
+      "recall_interval": [
+       0.0,
+       0.0
+      ],
+      "recall_exact": [
+       0.0,
+       0.1950643229690932
+      ],
+      "recall_labelled": 0.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     },
+     "queue, tests of both sides too": {
+      "found": 17,
+      "recall": 1.0,
+      "recall_interval": [
+       1.0,
+       1.0
+      ],
+      "recall_exact": [
+       0.8049356770309068,
+       1.0
+      ],
+      "recall_labelled": 1.0,
+      "false": 0,
+      "false_interval": [
+       0,
+       0
+      ],
+      "false_per_100_changes": 0.0,
+      "joint": 0
+     }
+    },
+    "mark": {
+     "result": "no mark: held-out is reported beside blind"
+    }
+   },
+   "money": {
+    "witness": {
+     "requests": 18,
+     "unanswered": 0,
+     "usd": 0.05698582,
+     "usd_uncached": 0.059689000000000006,
+     "seconds": 214.94
+    },
+    "asked": {
+     "requests": 15,
+     "unanswered": 0,
+     "usd": 0.041949605,
+     "usd_uncached": 0.043056500000000004,
+     "seconds": 129.1
+    }
+   },
+   "false_alarms": [
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-newest-first/a",
+      "hd-spam-dynamic-board/b"
+     ],
+     "arm": "witness, guards removed"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-newest-first/a",
+      "hd-spam-dynamic-board/b"
+     ],
+     "arm": "witness, as accepted"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-close-needs-owner/b",
+      "hd-page-size-limit/a"
+     ],
+     "arm": "pairs with a test, not run"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-newest-first/a",
+      "hd-spam-dynamic-board/b"
+     ],
+     "arm": "pairs with a test, not run"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-page-size-limit/a",
+      "hd-spam-status/b"
+     ],
+     "arm": "pairs with a test, not run"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-deferred-events/b",
+      "hd-foreign-keys/b"
+     ],
+     "arm": "asked for pairs"
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-newest-first/a",
+      "hd-spam-dynamic-board/b"
+     ],
+     "arm": "asked for pairs"
+    },
+    {
+     "repo": "tinydb",
+     "pair": [
+      "tinydb-frozen-tables/a",
+      "tinydb-frozen-tables/b"
+     ],
+     "arm": "witness, as accepted"
+    },
+    {
+     "repo": "tinydb",
+     "pair": [
+      "tinydb-frozen-tables/a",
+      "tinydb-frozen-tables/b"
+     ],
+     "arm": "pairs with a test, not run"
+    },
+    {
+     "repo": "tinydb",
+     "pair": [
+      "tinydb-frozen-tables/a",
+      "tinydb-frozen-tables/b"
+     ],
+     "arm": "asked for pairs"
+    },
+    {
+     "repo": "toolz",
+     "pair": [
+      "toolz-get-in-dotted/a",
+      "toolz-get-in-dotted/b"
+     ],
+     "arm": "witness, guards removed"
+    },
+    {
+     "repo": "toolz",
+     "pair": [
+      "toolz-get-in-dotted/a",
+      "toolz-get-in-dotted/b"
+     ],
+     "arm": "witness, as accepted"
+    },
+    {
+     "repo": "toolz",
+     "pair": [
+      "toolz-get-in-dotted/a",
+      "toolz-get-in-dotted/b"
+     ],
+     "arm": "pairs with a test, not run"
+    }
+   ],
+   "missed": [
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-close-needs-owner/a",
+      "hd-spam-status/b"
+     ],
+     "had a test": false,
+     "found by asking": false
+    },
+    {
+     "repo": "helpdesk",
+     "pair": [
+      "hd-command-help/a",
+      "hd-command-help/b"
+     ],
+     "had a test": true,
+     "found by asking": true
+    },
+    {
+     "repo": "tinydb",
+     "pair": [
+      "tinydb-frozen-tables/b",
+      "tinydb-sorted-tables/a"
+     ],
+     "had a test": true,
+     "found by asking": true
+    }
+   ],
+   "guards": [
+    {
+     "repo": "python-dotenv",
+     "stream": 1,
+     "pair": [
+      3,
+      4
+     ],
+     "removed": [
+      "try: from dotenv.project import project_root"
+     ],
+     "left": []
+    },
+    {
+     "repo": "toolz",
+     "stream": 1,
+     "pair": [
+      0,
+      1
+     ],
+     "removed": [
+      "try: from toolz.sandbox.records import pluck_in"
+     ],
+     "left": [
+      "if get_in('a.b', {'a': {'b': 1}}) != 1"
+     ]
+    },
+    {
+     "repo": "tinydb",
+     "stream": 0,
+     "pair": [
+      1,
+      6
+     ],
+     "removed": [
+      "not hasattr(TinyDB, 'drop_tables_except')"
+     ],
+     "left": []
+    },
+    {
+     "repo": "tinydb",
+     "stream": 1,
+     "pair": [
+      0,
+      1
+     ],
+     "removed": [
+      "not hasattr(TinyDB, 'drop_tables_except')"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 0,
+     "pair": [
+      16,
+      17
+     ],
+     "removed": [
+      "try: from helpdesk.merge import merge_tickets"
+     ],
+     "left": [
+      "if 'internal' not in cols"
+     ]
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 0,
+     "pair": [
+      13,
+      26
+     ],
+     "removed": [
+      "try: from helpdesk.preview import preview_close"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 0,
+     "pair": [
+      24,
+      25
+     ],
+     "removed": [
+      "try: from helpdesk.phone import log_call"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 1,
+     "pair": [
+      27,
+      29
+     ],
+     "removed": [],
+     "left": [
+      "if 'spam' not in STATUSES"
+     ]
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 1,
+     "pair": [
+      27,
+      29
+     ],
+     "removed": [],
+     "left": [
+      "if 'spam' not in STATUSES"
+     ]
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 2,
+     "pair": [
+      8,
+      9
+     ],
+     "removed": [
+      "try: from helpdesk import survey"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 2,
+     "pair": [
+      20,
+      21
+     ],
+     "removed": [
+      "try: from helpdesk.export import export_csv"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 2,
+     "pair": [
+      0,
+      1
+     ],
+     "removed": [
+      "try: from helpdesk.workload import workload"
+     ],
+     "left": []
+    },
+    {
+     "repo": "helpdesk",
+     "stream": 3,
+     "pair": [
+      4,
+      5
+     ],
+     "removed": [
+      "'assign' in c.COMMANDS and 'help' in c.COMMANDS"
+     ],
+     "left": []
+    }
+   ]
+  }
+ ],
+ "against arm 2": {
+  "fewer false alarms than arm 2": false,
+  "recall at most 0.10 below arm 2": true,
+  "result": "no benefit shown (undecided)",
+  "conflicts": 36,
+  "found": [
+   32,
+   35
+  ],
+  "false alarms": [
+   3,
+   3
+  ],
+  "difference in recall, by repository": [
+   -0.17391304347826086,
+   0.0
+  ]
+ }
+}

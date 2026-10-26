@@ -1,0 +1,32 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index 181324e4..c3e68fd6 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -254,6 +254,27 @@ def get_lexer_for_mimetype(_mime, **options):
+     raise ClassNotFound(f'no lexer for mimetype {_mime!r} found')
+ 
+ 
++def find_lexer_class_for_mimetype(_mime):
++    """
++    Return the `Lexer` subclass that has `mime` in its mimetype list, without
++    instantiating it. MIME types are matched case-insensitively, and
++    parameters such as ``; charset=utf-8`` are ignored.
++
++    Will raise :exc:`pygments.util.ClassNotFound` if no lexer for that mimetype
++    is found.
++    """
++    mime = _mime.partition(';')[0].strip().lower()
++    for modname, name, _, _, mimetypes in LEXERS.values():
++        if mime in mimetypes:
++            if name not in _lexer_cache:
++                _load_lexers(modname)
++            return _lexer_cache[name]
++    for cls in find_plugin_lexers():
++        if mime in cls.mimetypes:
++            return cls
++    raise ClassNotFound(f'no lexer for mimetype {_mime!r} found')
++
++
+ def _iter_lexerclasses(plugins=True):
+     """Return an iterator over all lexer classes."""
+     for key in sorted(LEXERS):

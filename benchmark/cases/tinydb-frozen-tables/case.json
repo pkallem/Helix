@@ -1,0 +1,12 @@
+{
+  "id": "tinydb-frozen-tables",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Return an immutable set of table names",
+  "task_a": "Callers sometimes modify the set returned by `TinyDB.tables()` and expect something to happen. Return a frozenset so that this fails.",
+  "title_b": "Drop all tables except some",
+  "task_b": "Add `drop_tables_except(*names)` to TinyDB: drops every table whose name is not given and returns the set of names that were dropped. Names that do not exist are ignored. We use it to clear caches but keep user data.",
+  "why": "A frozenset supports the subtraction that B uses."
+}

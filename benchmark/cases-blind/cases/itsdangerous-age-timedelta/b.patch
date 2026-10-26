@@ -1,0 +1,18 @@
+diff --git a/src/itsdangerous/timed.py b/src/itsdangerous/timed.py
+index 52deeea..e874902 100644
+--- a/src/itsdangerous/timed.py
++++ b/src/itsdangerous/timed.py
+@@ -157,6 +157,13 @@ class TimestampSigner(Signer):
+ 
+         return value
+ 
++    def age(self, signed_value: str | bytes) -> int:
++        """Return how many seconds ago the value was signed. Raises the
++        same exceptions as :meth:`unsign`.
++        """
++        _, signed_at = self.unsign(signed_value, return_timestamp=True)
++        return self.get_timestamp() - int(signed_at.timestamp())
++
+     def validate(self, signed_value: str | bytes, max_age: int | None = None) -> bool:
+         """Only validates the given signed value. Returns ``True`` if
+         the signature exists and is valid."""

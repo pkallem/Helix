@@ -1,0 +1,29 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index 0f49fd3..d2b9e49 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -3,6 +3,11 @@
+ from . import tickets
+ 
+ COMMANDS = {}
++HELP = {
++    "help": "list the commands",
++    "show": "show a ticket",
++    "close": "close a ticket",
++}
+ 
+ 
+ def command(name: str):
+@@ -21,6 +26,12 @@ def run(conn, user: str, line: str) -> str:
+     return COMMANDS[name](conn, user, *args)
+ 
+ 
++@command("help")
++def help_(conn, user):
++    """List the commands."""
++    return "\n".join(f"{name}: {HELP[name]}" for name in sorted(COMMANDS))
++
++
+ @command("show")
+ def show(conn, user, ticket_id):
+     """Show a ticket."""

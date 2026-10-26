@@ -1,0 +1,18 @@
+diff --git a/racebook/results.py b/racebook/results.py
+index 6609d4a..2e5762d 100644
+--- a/racebook/results.py
++++ b/racebook/results.py
+@@ -13,9 +13,7 @@ class Result:
+ 
+ def load_results(path):
+     """The results in a file with the tab separated columns bib, runner, club and time."""
+-    text = open(path, encoding="utf-8").read()
+-    results = []
+-    for row in text.splitlines():
+-        bib, runner, club, time = row.split("\t")
+-        results.append(Result(int(bib), runner, club, parse_time(time)))
+-    return results
++    with open(path, encoding="utf-8") as rows:
++        for row in rows:
++            bib, runner, club, time = row.rstrip("\n").split("\t")
++            yield Result(int(bib), runner, club, parse_time(time))

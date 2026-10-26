@@ -1,0 +1,10 @@
+diff --git a/helpdesk/stale.py b/helpdesk/stale.py
+index c1f4b88..7f73d9f 100644
+--- a/helpdesk/stale.py
++++ b/helpdesk/stale.py
+@@ -7,4 +7,4 @@ DAY = 24 * 60 * 60
+ 
+ def stale_tickets(conn, days: float, now: float) -> list:
+     """Tickets still open after this many days."""
+-    return [t for t in list_tickets(conn, size=1000) if t.status != "closed" and now - t.created > days * DAY]
++    return [t for t in list_tickets(conn, size=1000) if t.status != "closed" and now - t.created / 1000 > days * DAY]

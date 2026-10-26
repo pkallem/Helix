@@ -1,0 +1,25 @@
+diff --git a/apiary/scale.py b/apiary/scale.py
+new file mode 100644
+index 0000000..fe2ea04
+--- /dev/null
++++ b/apiary/scale.py
+@@ -0,0 +1,7 @@
++def weigh(db, hive, day, kilos):
++    db.execute("INSERT OR REPLACE INTO weighings VALUES (?, ?, ?)", [hive, day, kilos])
++
++
++def gain(db, hive):
++    kilos = [k for k, in db.execute("SELECT kilos FROM weighings WHERE hive = ? ORDER BY day", [hive])]
++    return kilos[-1] - kilos[0] if kilos else 0
+diff --git a/apiary/sql/steps/0003-weighings.sql b/apiary/sql/steps/0003-weighings.sql
+new file mode 100644
+index 0000000..a03234d
+--- /dev/null
++++ b/apiary/sql/steps/0003-weighings.sql
+@@ -0,0 +1,6 @@
++CREATE TABLE weighings (
++    hive INTEGER NOT NULL REFERENCES hives,
++    day TEXT NOT NULL,
++    kilos REAL NOT NULL,
++    PRIMARY KEY (hive, day)
++);

@@ -1,0 +1,27 @@
+diff --git a/jobforge/worker.py b/jobforge/worker.py
+index 5415058..11390bb 100644
+--- a/jobforge/worker.py
++++ b/jobforge/worker.py
+@@ -14,15 +14,22 @@ class Worker:
+         self.clock = clock or (lambda: 0)
+         self.queue = deque()
+         self.failed = []
++        self.dropped = []
+ 
+     def put(self, task, **args):
+         self.queue.append({"task": task, "args": args})
+ 
++    def put_until(self, deadline, task, **args):
++        self.queue.append({"task": task, "args": args, "deadline": deadline})
++
+     def run_once(self):
+         """Run the next job. False if there was none."""
+         if not self.queue:
+             return False
+         job = self.queue.popleft()
++        if "deadline" in job and self.clock() > job["deadline"]:
++            self.dropped.append(job["task"])
++            return True
+ 
+         handler = resolve(job["task"])
+         args = job["args"]

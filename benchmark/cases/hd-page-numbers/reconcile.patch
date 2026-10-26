@@ -1,0 +1,13 @@
+diff --git a/helpdesk/export.py b/helpdesk/export.py
+index 01a1313..2cc8350 100644
+--- a/helpdesk/export.py
++++ b/helpdesk/export.py
+@@ -13,7 +13,7 @@ def export_csv(conn) -> str:
+     out = io.StringIO()
+     writer = csv.writer(out, lineterminator="\n")
+     writer.writerow(["id", "title", "status"])
+-    page = 0
++    page = 1
+     while tickets := list_tickets(conn, page, PAGE):
+         writer.writerows([t.id, t.title, t.status] for t in tickets)
+         page += 1

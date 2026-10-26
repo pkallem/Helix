@@ -1,0 +1,35 @@
+diff --git a/kiln/config.py b/kiln/config.py
+index 28be528..bf90d81 100644
+--- a/kiln/config.py
++++ b/kiln/config.py
+@@ -1,10 +1,24 @@
+ """Settings of a project."""
+ 
+ import configparser
++import re
+ 
+ DEFAULTS = {"name": "project", "jobs": "2", "out": "dist"}
+ 
+ 
++WORDS = {"yes": True, "true": True, "on": True, "no": False, "false": False, "off": False}
++
++
++def convert(text):
++    if text.lower() in WORDS:
++        return WORDS[text.lower()]
++    if re.fullmatch(r"-?\d+", text):
++        return int(text)
++    if re.fullmatch(r"-?\d+\.\d+", text):
++        return float(text)
++    return text
++
++
+ def load(path):
+     """The settings in the ``[kiln]`` section of an ini file, on top of the defaults."""
+     parser = configparser.ConfigParser()
+@@ -14,4 +28,4 @@ def load(path):
+     if parser.has_section("kiln"):
+         values.update(parser["kiln"])
+ 
+-    return values
++    return {key: convert(value) for key, value in values.items()}

@@ -1,0 +1,13 @@
+diff --git a/kiln/release.py b/kiln/release.py
+index bf4aafd..dc67cd8 100644
+--- a/kiln/release.py
++++ b/kiln/release.py
+@@ -4,6 +4,8 @@ from pathlib import Path
+ 
+ 
+ def archive_name(config):
++    if "version" in config:
++        return f"{config['name']}-{config['version']}.zip"
+     return f"{config['name']}.zip"
+ 
+ 

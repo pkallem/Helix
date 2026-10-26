@@ -1,0 +1,12 @@
+{
+  "id": "hd-payload-created",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Send the creation time",
+  "task_a": "Add `created` (as stored) and `urgent` to the result of `to_payload`; the client wants to sort by them.",
+  "title_b": "Workload report",
+  "task_b": "Team leads want to see who is overloaded. Add helpdesk/workload.py with `workload(payloads)`, which takes a list of ticket payloads (what `to_payload` returns, since the report runs on the client side of the API) and returns a dict with the number of tickets that are not closed for each assignee. Unassigned tickets count under None.",
+  "why": "A only adds keys; B reads the ones that were there."
+}

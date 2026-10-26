@@ -1,0 +1,32 @@
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..639887c 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -43,6 +43,8 @@ def list_tickets(conn, page: int = 0, size: int = 20) -> list:
+ def set_status(conn, ticket_id: int, status: str) -> None:
+     if status not in STATUSES:
+         raise ValueError(f"unknown status {status}")
++    if status == "closed" and get_ticket(conn, ticket_id).assignee is None:
++        raise ValueError("assign the ticket before closing it")
+     get_ticket(conn, ticket_id)
+     conn.execute("UPDATE tickets SET status = ? WHERE id = ?", (status, ticket_id))
+     if status == "closed":
+diff --git a/tests/test_interfaces.py b/tests/test_interfaces.py
+index 19875c3..ae67739 100644
+--- a/tests/test_interfaces.py
++++ b/tests/test_interfaces.py
+@@ -1,12 +1,13 @@
+ from helpdesk.commands import run
+ from helpdesk.intake import ticket_from_mail
+ from helpdesk.payload import to_payload
+-from helpdesk.tickets import create_ticket, get_ticket
++from helpdesk.tickets import assign, create_ticket, get_ticket
+ 
+ 
+ def test_commands(conn):
+     create_ticket(conn, "Printer", "ann@example.com")
+     assert run(conn, "bob", "show 1") == "#1 Printer [open]"
++    assign(conn, 1, "bob")
+     assert run(conn, "bob", "close 1") == "closed #1"
+     assert run(conn, "bob", "dance") == "unknown command dance"
+ 

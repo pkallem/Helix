@@ -1,0 +1,4 @@
+{
+  "a": "Keep the jti of the last assertion on AssertionClient",
+  "b": "Do not modify the claims passed to sign_jwt_bearer_assertion"
+}

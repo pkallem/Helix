@@ -1,0 +1,19 @@
+diff --git a/shopkit/shipping.py b/shopkit/shipping.py
+new file mode 100644
+index 0000000..f078c62
+--- /dev/null
++++ b/shopkit/shipping.py
+@@ -0,0 +1,13 @@
++"""Shipping prices."""
++
++from .pricing import order_total
++
++FREE_FROM = 50.00
++FLAT_RATE = 4.95
++
++
++def shipping_cost(conn, order_id: int) -> float:
++    """Dollars charged for shipping an order."""
++    if order_total(conn, order_id) >= FREE_FROM:
++        return 0.0
++    return FLAT_RATE

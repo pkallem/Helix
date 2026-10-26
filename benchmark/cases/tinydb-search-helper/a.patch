@@ -1,0 +1,57 @@
+diff --git a/tinydb/table.py b/tinydb/table.py
+index 83169b1..a14cd2e 100644
+--- a/tinydb/table.py
++++ b/tinydb/table.py
+@@ -271,7 +271,7 @@ class Table:
+         # Then, only if the document matches the query, convert it
+         # to the document class and document ID class.
+         docs = [
+-            self.document_class(doc, self.document_id_class(doc_id))
++            self._make_document(doc, doc_id)
+             for doc_id, doc in self._read_table().items()
+             if cond(doc)
+         ]
+@@ -385,7 +385,7 @@ class Table:
+ 
+             # Now return the filtered documents in form of list
+             return [
+-                self.document_class(doc, self.document_id_class(doc_id))
++                self._make_document(doc, doc_id)
+                 for doc_id, doc in table.items()
+                 if doc_id in doc_ids_set
+             ]
+@@ -398,10 +398,7 @@ class Table:
+             # parameter and is an optional `int`.
+             for doc_id_, doc in self._read_table().items():
+                 if cond(doc):
+-                    return self.document_class(
+-                        doc,
+-                        self.document_id_class(doc_id_)
+-                    )
++                    return self._make_document(doc, doc_id_)
+ 
+             return None
+ 
+@@ -769,6 +766,13 @@ class Table:
+ 
+         return len(self._read_table())
+ 
++    def _make_document(self, doc: Mapping, doc_id: Any) -> Document:
++        """
++        Wrap a raw document read from the storage.
++        """
++
++        return self.document_class(doc, self.document_id_class(doc_id))
++
+     def __iter__(self) -> Iterator[Document]:
+         """
+         Iterate over all documents stored in the table.
+@@ -779,7 +783,7 @@ class Table:
+         # Iterate all documents and their IDs
+         for doc_id, doc in self._read_table().items():
+             # Convert documents to the document class
+-            yield self.document_class(doc, self.document_id_class(doc_id))
++            yield self._make_document(doc, doc_id)
+ 
+     def _get_next_id(self):
+         """

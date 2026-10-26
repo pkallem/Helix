@@ -1,0 +1,12 @@
+{
+  "id": "pay-overtime-year-to-date",
+  "repo": "payrun",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Overtime",
+  "task_a": "Hours above 40 in a week are paid at one and a half times the hourly rate.",
+  "title_b": "Year to date",
+  "task_b": "Payslips have to show the year to date. Add `year_to_date(pays)` to payrun/payslip.py, which returns a dict with the total `gross`, the total `net` and the total of every deduction under its name. `render` gets an optional second argument `earlier` (the pays of the earlier weeks); if it is given, the slip ends with the lines `Gross to date` and `Net to date`, this week included.",
+  "why": "year_to_date() sums the gross, net and deductions of Pay objects, whatever they were computed from."
+}

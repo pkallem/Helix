@@ -1,0 +1,12 @@
+{
+  "id": "clinic-cached-patients",
+  "repo": "clinicq",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Remember patients that were looked up",
+  "task_a": "The screens ask for the same patient dozens of times and our database is on a slow network share. Let a Desk remember the patients it has looked up, without ever showing outdated data after a change made through the same Desk. Callers may modify the dict they get.",
+  "title_b": "Tidy phone numbers",
+  "task_b": "Phone numbers were typed in every possible way. Add clinicq/tidy.py with `tidy_phones(desk)`: it removes everything but digits and a leading + from the phone numbers of all patients and returns how many it changed. Use the methods of Desk for the changes so that permissions are respected.",
+  "why": "tidy_phones() changes numbers with Desk.update_phone(), which is where the cache entry is dropped."
+}

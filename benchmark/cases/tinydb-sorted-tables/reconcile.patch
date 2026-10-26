@@ -1,0 +1,13 @@
+diff --git a/tinydb/database.py b/tinydb/database.py
+index bdd31e8..035ff52 100644
+--- a/tinydb/database.py
++++ b/tinydb/database.py
+@@ -208,7 +208,7 @@ class TinyDB(TableBase):
+         :returns: the names of the dropped tables
+         """
+ 
+-        dropped = self.tables() - set(names)
++        dropped = set(self.tables()) - set(names)
+         for name in dropped:
+             self.drop_table(name)
+         return dropped

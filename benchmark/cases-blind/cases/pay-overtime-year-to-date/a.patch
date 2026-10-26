@@ -1,0 +1,21 @@
+diff --git a/payrun/engine.py b/payrun/engine.py
+index 9aed212..cda4dd2 100644
+--- a/payrun/engine.py
++++ b/payrun/engine.py
+@@ -6,11 +6,15 @@ from .deductions import RULES
+ from .model import Employee, Pay
+ from .money import money
+ 
++FULL_WEEK = Decimal(40)
++OVERTIME = Decimal("1.5")
++
+ 
+ def run(employee: Employee, hours) -> Pay:
+     """The pay of one employee for one week."""
+     hours = Decimal(hours)
+-    pay = Pay(employee, hours, gross=money(employee.rate * hours))
++    extra = max(hours - FULL_WEEK, Decimal(0))
++    pay = Pay(employee, hours, gross=money(employee.rate * (hours - extra + extra * OVERTIME)))
+ 
+     for name, rule in RULES.items():
+         amount = money(rule(pay))

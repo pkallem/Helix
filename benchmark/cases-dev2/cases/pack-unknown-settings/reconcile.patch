@@ -1,0 +1,24 @@
+diff --git a/packmule/settings.py b/packmule/settings.py
+index f3b128e..4c18660 100644
+--- a/packmule/settings.py
++++ b/packmule/settings.py
+@@ -8,6 +8,10 @@ DEFAULTS = {
+ }
+ 
+ 
++# known, but absent unless a shop sets them
++OPTIONAL = {"insurance_threshold"}
++
++
+ class SettingsError(ValueError):
+     pass
+ 
+@@ -17,7 +21,7 @@ def read_settings(path=None):
+     if path is not None:
+         with open(path) as f:
+             changes = json.load(f)
+-        unknown = sorted(set(changes) - set(DEFAULTS))
++        unknown = sorted(set(changes) - set(DEFAULTS) - OPTIONAL)
+         if unknown:
+             raise SettingsError(f"unknown settings: {', '.join(unknown)}")
+         settings.update(changes)

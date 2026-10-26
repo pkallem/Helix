@@ -1,0 +1,4 @@
+{
+  "a": "Add PluginManager.record_hookcalls to see which plugins a hook call asks",
+  "b": "Pass hook implementations to monitoring functions in call order"
+}

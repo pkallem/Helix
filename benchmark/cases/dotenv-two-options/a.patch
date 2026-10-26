@@ -1,0 +1,22 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 97f04e3..9badeb3 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -129,13 +129,15 @@ def get_key(
+     dotenv_path: StrPath,
+     key_to_get: str,
+     encoding: Optional[str] = "utf-8",
++    default: Optional[str] = None,
+ ) -> Optional[str]:
+     """
+     Get the value of a given key from the given .env.
+ 
+-    Returns `None` if the key isn't found or doesn't have a value.
++    Returns `default` if the key isn't found or doesn't have a value.
+     """
+-    return DotEnv(dotenv_path, verbose=True, encoding=encoding).get(key_to_get)
++    value = DotEnv(dotenv_path, verbose=True, encoding=encoding).get(key_to_get)
++    return default if value is None else value
+ 
+ 
+ def _discard_temp_file(path: pathlib.Path) -> None:

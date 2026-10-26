@@ -1,0 +1,37 @@
+diff --git a/src/pluggy/_manager.py b/src/pluggy/_manager.py
+index a984d1d..1a7a166 100644
+--- a/src/pluggy/_manager.py
++++ b/src/pluggy/_manager.py
+@@ -494,6 +494,32 @@ class PluginManager:
+ 
+         return self.add_hookcall_monitoring(before, after)
+ 
++    def record_hookcalls(
++        self,
++    ) -> tuple[list[tuple[str, list[str]]], Callable[[], None]]:
++        """Record which plugins are asked in each hook call.
++
++        Returns a list and an undo function. The list grows by one pair
++        ``(hook_name, plugin_names)`` for each hook call until the undo
++        function is called. The plugin that is called first comes first.
++        """
++        calls: list[tuple[str, list[str]]] = []
++
++        def before(
++            hook_name: str, methods: Sequence[HookImpl], kwargs: Mapping[str, object]
++        ) -> None:
++            calls.append((hook_name, [impl.plugin_name for impl in reversed(methods)]))
++
++        def after(
++            outcome: Result[object],
++            hook_name: str,
++            methods: Sequence[HookImpl],
++            kwargs: Mapping[str, object],
++        ) -> None:
++            pass
++
++        return calls, self.add_hookcall_monitoring(before, after)
++
+     def subset_hook_caller(
+         self, name: str, remove_plugins: Iterable[_Plugin]
+     ) -> HookCaller:

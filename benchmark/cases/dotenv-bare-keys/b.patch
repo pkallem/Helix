@@ -1,0 +1,19 @@
+diff --git a/src/dotenv/template.py b/src/dotenv/template.py
+new file mode 100644
+index 0000000..879f5be
+--- /dev/null
++++ b/src/dotenv/template.py
+@@ -0,0 +1,13 @@
++from typing import List
++
++from .main import StrPath, dotenv_values
++
++
++def missing_keys(dotenv_path: StrPath, template_path: StrPath) -> List[str]:
++    """
++    List the keys of a template such as `.env.example` that a .env file lacks.
++
++    A key counts as part of the template even if it is a bare name without a value.
++    """
++    present = dotenv_values(dotenv_path, interpolate=False)
++    return [key for key in dotenv_values(template_path, interpolate=False) if key not in present]

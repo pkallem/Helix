@@ -1,0 +1,32 @@
+diff --git a/shopkit/config.py b/shopkit/config.py
+index 9e4e9b2..45a2b0f 100644
+--- a/shopkit/config.py
++++ b/shopkit/config.py
+@@ -17,6 +17,7 @@ class Settings:
+ 
+     # reporting
+     report_limit: int = 10
++    low_stock_threshold: int = 5
+ 
+ 
+ def load(env=None) -> Settings:
+@@ -35,4 +36,7 @@ def load(env=None) -> Settings:
+     if "SHOP_REPORT_LIMIT" in env:
+         values["report_limit"] = int(env["SHOP_REPORT_LIMIT"])
+ 
++    if "SHOP_LOW_STOCK" in env:
++        values["low_stock_threshold"] = int(env["SHOP_LOW_STOCK"])
++
+     return Settings(**values)
+diff --git a/shopkit/reports.py b/shopkit/reports.py
+index d1f12bd..cc08720 100644
+--- a/shopkit/reports.py
++++ b/shopkit/reports.py
+@@ -12,3 +12,7 @@ def revenue(conn) -> float:
+ def low_stock(conn, threshold: int = 5) -> list:
+     rows = conn.execute("SELECT sku FROM products WHERE stock <= ? ORDER BY sku", (threshold,))
+     return [r["sku"] for r in rows]
++
++
++def low_stock_report(conn, settings) -> list:
++    return low_stock(conn, settings.low_stock_threshold)

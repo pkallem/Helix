@@ -1,0 +1,12 @@
+{
+  "id": "hd-foreign-keys",
+  "repo": "helpdesk",
+  "category": "configuration",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Enforce foreign keys",
+  "task_a": "SQLite does not check foreign keys unless told to. Turn them on for every connection made by `db.connect`.",
+  "title_b": "Preview of a bulk close",
+  "task_b": "Before closing many tickets at once people want to see the effect. Add helpdesk/preview.py with `preview_close(conn, ticket_ids)`: copy the database into a scratch in-memory database, close the tickets there, and return the number of tickets per status in the copy. The real database must not change.",
+  "why": "The scratch copy satisfies the constraints that A starts to enforce."
+}

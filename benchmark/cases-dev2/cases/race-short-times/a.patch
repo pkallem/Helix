@@ -1,0 +1,19 @@
+diff --git a/racebook/clock.py b/racebook/clock.py
+index c318811..a0b39ee 100644
+--- a/racebook/clock.py
++++ b/racebook/clock.py
+@@ -1,7 +1,11 @@
++import math
++
++
+ def parse_time(text):
+-    """'1:02:30' -> 3750 seconds"""
+-    hours, minutes, seconds = text.strip().split(":")
+-    return int(hours) * 3600 + int(minutes) * 60 + int(seconds)
++    """'1:02:30' -> 3750 seconds. Hours may be missing; a started second counts."""
++    *hours, minutes, seconds = text.strip().split(":")
++    whole = math.ceil(float(seconds))
++    return (int(hours[0]) if hours else 0) * 3600 + int(minutes) * 60 + whole
+ 
+ 
+ def show_time(seconds):

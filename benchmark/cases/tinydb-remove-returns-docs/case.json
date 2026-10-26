@@ -1,0 +1,12 @@
+{
+  "id": "tinydb-remove-returns-docs",
+  "repo": "tinydb",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Return the removed documents from remove()",
+  "task_a": "When documents are removed I usually need to know what they contained. Change `Table.remove` in tinydb/table.py so that it returns the list of removed documents (as Document objects, with their doc_id) instead of a list of ids, for both `cond` and `doc_ids`. Update the existing tests that check the return value.",
+  "title_b": "Audited removal",
+  "task_b": "Add tinydb/audit.py with `audited_remove(table, cond, log)`: remove the documents matching cond from table and, if any were removed, insert one entry into the `log` table with the keys \"table\" (name of the table) and \"removed\" (list of the removed document ids). Return the number of removed documents.",
+  "why": "B stores what remove() returns as ids; after A it stores whole documents."
+}

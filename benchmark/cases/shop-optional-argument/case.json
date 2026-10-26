@@ -1,0 +1,12 @@
+{
+  "id": "shop-optional-argument",
+  "repo": "shopkit",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Let find_customer skip closed accounts",
+  "task_a": "Add a keyword argument `include_closed=True` to `find_customer`. With include_closed=False a closed account is treated as not found. Logging in must use this: closed accounts cannot log in any more (AuthError). All other callers keep working as before.",
+  "title_b": "Change of email address",
+  "task_b": "Add `change_email(conn, old, new)` to a new module shopkit/profile.py. Use `find_customer` to look both up. Raise ValueError if there is no customer with the old address or the new address is already taken by anyone. Return the updated Customer.",
+  "why": "A changes the signature of a function B calls, but the new argument is optional and its default keeps the old behaviour."
+}

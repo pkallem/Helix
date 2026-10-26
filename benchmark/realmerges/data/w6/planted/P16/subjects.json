@@ -1,0 +1,4 @@
+{
+  "a": "Replace parameters that are already present in add_params_to_qs",
+  "b": "Allow a default resource indicator for the JWT client authentication methods"
+}

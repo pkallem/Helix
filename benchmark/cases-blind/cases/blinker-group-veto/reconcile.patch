@@ -1,0 +1,16 @@
+diff --git a/src/blinker/base.py b/src/blinker/base.py
+index cca5155..f9cbf73 100644
+--- a/src/blinker/base.py
++++ b/src/blinker/base.py
+@@ -320,7 +320,10 @@ class Signal:
+         """
+         try:
+             self.send(sender, **kwargs)
+-        except Veto:
++        except ExceptionGroup as group:
++            others = group.split(Veto)[1]
++            if others is not None:
++                raise others from None
+             return False
+ 
+         return True

@@ -1,0 +1,69 @@
+diff --git a/more_itertools/more.py b/more_itertools/more.py
+index c850a73..f880075 100755
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -97,6 +97,7 @@ __all__ = [
+     'filter_except',
+     'filter_map',
+     'first',
++    'first_together',
+     'gray_product',
+     'groupby_transform',
+     'ichunked',
+@@ -2021,6 +2022,30 @@ def sort_together(
+     return list(untransposed)
+ 
+ 
++def first_together(
++    iterables, key_list=(0,), key=None, reverse=False, default=_marker
++):
++    """Return a tuple with the first item of each of the input iterables after
++    sorting them with :func:`sort_together`.
++
++        >>> prices = [30, 10, 20]
++        >>> names = ['pear', 'apple', 'plum']
++        >>> first_together([prices, names])
++        (10, 'apple')
++        >>> first_together([prices, names], reverse=True)
++        (30, 'pear')
++
++    If there are no items to sort, *default* is returned. If it is not
++    provided, ``ValueError`` is raised.
++    """
++    columns = sort_together(iterables, key_list, key, reverse)
++    if not columns:
++        if default is _marker:
++            raise ValueError('first_together() was called on empty iterables')
++        return default
++    return tuple(column[0] for column in columns)
++
++
+ def unzip(iterable):
+     """The inverse of :func:`zip`, this function disaggregates the elements
+     of the zipped *iterable*.
+diff --git a/more_itertools/more.pyi b/more_itertools/more.pyi
+index 927cb21..d151321 100644
+--- a/more_itertools/more.pyi
++++ b/more_itertools/more.pyi
+@@ -70,6 +70,7 @@ __all__ = [
+     'filter_except',
+     'filter_map',
+     'first',
++    'first_together',
+     'gray_product',
+     'groupby_transform',
+     'ichunked',
+@@ -427,6 +428,13 @@ def sort_together(
+     reverse: bool = ...,
+     strict: bool = ...,
+ ) -> list[tuple[_T, ...]]: ...
++def first_together(
++    iterables: Iterable[Iterable[_T]],
++    key_list: Iterable[int] = ...,
++    key: Callable[..., Any] | None = ...,
++    reverse: bool = ...,
++    default: _U = ...,
++) -> tuple[_T, ...] | _U: ...
+ def unzip(iterable: Iterable[Sequence[_T]]) -> tuple[Iterator[_T], ...]: ...
+ def divide(n: int, iterable: Iterable[_T]) -> list[Iterator[_T]]: ...
+ def always_iterable(

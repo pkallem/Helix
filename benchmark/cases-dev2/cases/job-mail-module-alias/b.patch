@@ -1,0 +1,26 @@
+diff --git a/jobforge/cron.py b/jobforge/cron.py
+index 21b7e82..4a62c23 100644
+--- a/jobforge/cron.py
++++ b/jobforge/cron.py
+@@ -9,8 +9,8 @@ def entries(text=None):
+     for line in (CRONTAB.read_text() if text is None else text).splitlines():
+         line = line.partition("#")[0].strip()
+         if line:
+-            hour, task = line.split()
+-            out.append((int(hour), task))
++            hours, task = line.split()
++            out.extend((int(hour), task) for hour in hours.split(","))
+     return out
+ 
+ 
+diff --git a/jobforge/crontab.txt b/jobforge/crontab.txt
+index 933eeb5..39e5ca5 100644
+--- a/jobforge/crontab.txt
++++ b/jobforge/crontab.txt
+@@ -8,3 +8,6 @@
+ 
+ # monitoring
+ 12      jobforge.tasks:heartbeat
++
++# cleaning
++11,23   jobforge.tasks:purge_outbox

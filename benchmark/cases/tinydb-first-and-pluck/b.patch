@@ -1,0 +1,21 @@
+diff --git a/tinydb/table.py b/tinydb/table.py
+index 83169b1..d5b9bbc 100644
+--- a/tinydb/table.py
++++ b/tinydb/table.py
+@@ -755,6 +755,16 @@ class Table:
+ 
+         return len(self.search(cond))
+ 
++    def pluck(self, field: str, cond: Optional[QueryLike] = None) -> list[Any]:
++        """
++        Collect the values of one field.
++
++        :param field: the field to read; documents without it are skipped
++        :param cond: the condition to check against, or ``None`` for all documents
++        """
++        docs = self.all() if cond is None else self.search(cond)
++        return [doc[field] for doc in docs if field in doc]
++
+     def clear_cache(self) -> None:
+         """
+         Clear the query cache.

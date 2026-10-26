@@ -1,0 +1,4 @@
+{
+  "a": "Add register_format to give a custom table format a name",
+  "b": "Raise ValueError for an unknown table format instead of using \"simple\""
+}

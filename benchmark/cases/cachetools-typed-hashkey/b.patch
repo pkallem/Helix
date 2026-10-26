@@ -1,0 +1,15 @@
+diff --git a/src/cachetools/forget.py b/src/cachetools/forget.py
+new file mode 100644
+index 0000000..efab7a3
+--- /dev/null
++++ b/src/cachetools/forget.py
+@@ -0,0 +1,9 @@
++"""Dropping cached calls by their arguments."""
++
++
++def forget(cache, *args):
++    """Remove every cached call that started with `args`; return how many there were."""
++    stale = [key for key in cache if key[: len(args)] == args]
++    for key in stale:
++        del cache[key]
++    return len(stale)

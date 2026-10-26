@@ -1,0 +1,18 @@
+diff --git a/src/cachetools/ignoring.py b/src/cachetools/ignoring.py
+new file mode 100644
+index 0000000..bd3f7ea
+--- /dev/null
++++ b/src/cachetools/ignoring.py
+@@ -0,0 +1,12 @@
++"""Key functions that skip arguments."""
++
++from .keys import hashkey
++
++
++def ignoring(*names):
++    """Return a key function like hashkey() that leaves out the named keyword arguments."""
++
++    def key(*args, **kwargs):
++        return hashkey(*args, **{k: v for k, v in kwargs.items() if k not in names})
++
++    return key

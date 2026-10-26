@@ -1,0 +1,12 @@
+{
+  "id": "toolz-groupby-tuples",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Make the groups of groupby immutable",
+  "task_a": "`groupby` returns lists, so results cannot be hashed or safely shared. Return the groups as tuples instead. Keep the rest of the library working and update the docstring and the tests.",
+  "title_b": "top_by_group helper",
+  "task_b": "Add toolz/sandbox/ranking.py with `top_by_group(n, key, rank, seq)`: group the items of seq by `key` and return a dict with, for each group, a list of its n items with the highest `rank(item)`, best first. Use `groupby`.",
+  "why": "B sorts the groups in place, which only lists allow."
+}

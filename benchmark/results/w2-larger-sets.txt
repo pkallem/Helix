@@ -1,0 +1,5 @@
+('dev2-apiary', 16, 'tests/test_apiary_hive_state_b.py::test_per_yard', ['apiary-paint/a', 'apiary-hive-state/b', 'apiary-pedigree/b'], True)
+('dev2-apiary', 16, 'tests/test_apiary_paint_hidden.py::test_honey_of_painted_hives', ['apiary-paint/a', 'apiary-hive-state/b', 'apiary-pedigree/b'], True)
+('dev2-apiary', 16, 'tests/test_apiary_queen_numbers_b.py::test_split', ['apiary-paint/a', 'apiary-queen-numbers/b', 'apiary-pedigree/b'], True)
+('dev2-gridbots', 16, 'tests/test_bots_one_time_handlers_hidden.py::test_fence_behind_a_one_time_handler', ['bots-point-class/a', 'bots-batched-events/b', 'bots-one-time-handlers/a'], True)
+('dev2-jobforge', 8, 'tests/test_extra_00.py', ['job-mail-module/a', 'gen-00'], True)

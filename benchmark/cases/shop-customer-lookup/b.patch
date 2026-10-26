@@ -1,0 +1,18 @@
+diff --git a/shopkit/checkout.py b/shopkit/checkout.py
+new file mode 100644
+index 0000000..7a9524e
+--- /dev/null
++++ b/shopkit/checkout.py
+@@ -0,0 +1,12 @@
++"""Buying without an account."""
++
++from .customers import add_customer, find_customer
++from .orders import place_order
++
++
++def checkout_guest(conn, email: str, name: str, items: dict) -> int:
++    """Place an order for someone who may not have an account yet. Returns the order id."""
++    customer = find_customer(conn, email)
++    if customer is None:
++        customer = add_customer(conn, email, name)
++    return place_order(conn, customer, items)

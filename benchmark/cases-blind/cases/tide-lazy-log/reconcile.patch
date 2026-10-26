@@ -1,0 +1,12 @@
+diff --git a/tidewatch/summary.py b/tidewatch/summary.py
+index f7ae6c9..245597a 100644
+--- a/tidewatch/summary.py
++++ b/tidewatch/summary.py
+@@ -8,6 +8,7 @@ def mean(readings):
+ 
+ def residuals(readings):
+     """The difference of every level from the mean level, in metres."""
++    readings = list(readings)
+     middle = mean(readings)
+     return [round(r["level"] - middle, 3) for r in readings]
+ 

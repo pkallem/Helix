@@ -1,0 +1,31 @@
+diff --git a/src/wrapt/patches.py b/src/wrapt/patches.py
+index aa8727d..5a6cb24 100644
+--- a/src/wrapt/patches.py
++++ b/src/wrapt/patches.py
+@@ -56,10 +56,11 @@ def resolve_path(target, name):
+     which will be imported if necessary and then used as the target object.
+     Returns a tuple containing the parent object holding the attribute lookup
+     resolved to, the attribute name (path prefix removed if present), and the
+-    original attribute value. If the module cannot be imported, raises
++    original attribute value. If the module does not exist, raises
+     `TargetModuleNotFoundError`, and if the attribute path cannot be resolved,
+     raises `PathResolutionError`, in both cases with the original exception
+-    preserved as the `__cause__` attribute.
++    preserved as the `__cause__` attribute. An exception raised by the code of
++    the module while it is being imported is passed on unchanged.
+     """
+ 
+     if isinstance(target, str):
+@@ -72,6 +73,12 @@ def resolve_path(target, name):
+         try:
+             target = importlib.import_module(target)
+         except ModuleNotFoundError as exc:
++            # The name is that of the target or of one of its parent packages,
++            # unless the target exists and fails to import something itself.
++
++            if not exc.name or not f"{target}.".startswith(f"{exc.name}."):
++                raise
++
+             raise TargetModuleNotFoundError(
+                 f"unable to import module {target!r} while resolving "
+                 f"the target for {name!r}"

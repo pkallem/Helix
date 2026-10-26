@@ -1,0 +1,31 @@
+diff --git a/more_itertools/more.py b/more_itertools/more.py
+index 91d546e..b6a6706 100755
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -605,6 +605,15 @@ class sized_iterator:
+     This is useful for tools that use :func:`len`, like
+     `tqdm <https://pypi.org/project/tqdm/>`__ .
+ 
++    As with other sized iterators, the reported length goes down as items are
++    consumed:
++
++    >>> sized_it = sized_iterator(map(str, range(5)), 5)
++    >>> next(sized_it), next(sized_it)
++    ('0', '1')
++    >>> len(sized_it)
++    3
++
+     The wrapper doesn't validate the provided *length*, so be sure to choose
+     a value that reflects reality.
+     """
+@@ -614,7 +623,9 @@ class sized_iterator:
+         self._length = length
+ 
+     def __next__(self):
+-        return next(self._iterator)
++        item = next(self._iterator)
++        self._length = max(self._length - 1, 0)
++        return item
+ 
+     def __iter__(self):
+         return self

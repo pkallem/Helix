@@ -1,0 +1,13 @@
+diff --git a/payrun/engine.py b/payrun/engine.py
+index 9aed212..1b43706 100644
+--- a/payrun/engine.py
++++ b/payrun/engine.py
+@@ -12,7 +12,7 @@ def run(employee: Employee, hours) -> Pay:
+     hours = Decimal(hours)
+     pay = Pay(employee, hours, gross=money(employee.rate * hours))
+ 
+-    for name, rule in RULES.items():
++    for name, rule in sorted(RULES.items()):
+         amount = money(rule(pay))
+         if amount:
+             pay.taken[name] = amount

@@ -1,0 +1,22 @@
+diff --git a/src/dotenv/redact.py b/src/dotenv/redact.py
+new file mode 100644
+index 0000000..7ea5726
+--- /dev/null
++++ b/src/dotenv/redact.py
+@@ -0,0 +1,16 @@
++from typing import Iterable, List
++
++from .main import StrPath, dotenv_values, set_key
++
++
++def blank_keys(dotenv_path: StrPath, keys: Iterable[str]) -> List[str]:
++    """
++    Empty the values of the given keys, for example before sharing the file.
++
++    Keys that are not in the file are ignored. Returns the keys that were blanked.
++    """
++    present = dotenv_values(dotenv_path, interpolate=False)
++    blanked = [key for key in keys if key in present]
++    for key in blanked:
++        set_key(dotenv_path, key, "")
++    return blanked

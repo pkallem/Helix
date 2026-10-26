@@ -1,0 +1,23 @@
+diff --git a/src/werkzeug/datastructures/file_storage.py b/src/werkzeug/datastructures/file_storage.py
+index cb2b1777..bd551535 100644
+--- a/src/werkzeug/datastructures/file_storage.py
++++ b/src/werkzeug/datastructures/file_storage.py
+@@ -120,6 +120,18 @@ class FileStorage:
+             if close_dst:
+                 dst.close()
+ 
++    def save_rows(self, dst: str | os.PathLike[str] | t.IO[bytes]) -> bytes:
++        """Save the file without its first line, and return that line. Useful
++        for tabular data with a header row, such as CSV.
++
++        :param dst: Passed to :meth:`save`.
++
++        .. versionadded:: 3.2
++        """
++        header = self.stream.readline()
++        self.save(dst)
++        return header
++
+     def close(self) -> None:
+         """Close the underlying file if possible."""
+         try:

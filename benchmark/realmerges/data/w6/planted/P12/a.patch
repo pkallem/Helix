@@ -1,0 +1,27 @@
+diff --git a/rich/spinner.py b/rich/spinner.py
+index 91ea630e..8ba4d68b 100644
+--- a/rich/spinner.py
++++ b/rich/spinner.py
+@@ -39,7 +39,8 @@ class Spinner:
+             Text.from_markup(text) if isinstance(text, str) else text
+         )
+         self.frames = cast(List[str], spinner["frames"])[:]
+-        self.interval = cast(float, spinner["interval"])
++        # Spinner data has milliseconds, but times are in seconds everywhere else
++        self.interval = cast(float, spinner["interval"]) / 1000.0
+         self.start_time: Optional[float] = None
+         self.style = style
+         self.speed = speed
+@@ -69,9 +70,9 @@ class Spinner:
+         if self.start_time is None:
+             self.start_time = time
+ 
+-        frame_no = ((time - self.start_time) * self.speed) / (
+-            self.interval / 1000.0
+-        ) + self.frame_no_offset
++        frame_no = (
++            (time - self.start_time) * self.speed
++        ) / self.interval + self.frame_no_offset
+         frame = Text(
+             self.frames[int(frame_no) % len(self.frames)], style=self.style or ""
+         )

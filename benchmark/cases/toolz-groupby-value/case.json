@@ -1,0 +1,12 @@
+{
+  "id": "toolz-groupby-value",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Optional value function for groupby",
+  "task_a": "Often we want only one field of the grouped items. Add an optional third argument `value` to `groupby`: a function (or a key/index, as for `key`) applied to each item before it is stored in its group. The default keeps the whole item.",
+  "title_b": "top_by_group helper",
+  "task_b": "Add toolz/sandbox/ranking.py with `top_by_group(n, key, rank, seq)`: group the items of seq by `key` and return a dict with, for each group, a list of its n items with the highest `rank(item)`, best first. Use `groupby`.",
+  "why": "The new argument is optional and B does not pass it."
+}

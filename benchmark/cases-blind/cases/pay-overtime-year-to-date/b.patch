@@ -1,0 +1,33 @@
+diff --git a/payrun/payslip.py b/payrun/payslip.py
+index 5c3d9a8..52909fd 100644
+--- a/payrun/payslip.py
++++ b/payrun/payslip.py
+@@ -1,5 +1,7 @@
+ from __future__ import annotations
+ 
++from collections import Counter
++
+ from .model import Pay
+ 
+ 
+@@ -7,9 +9,19 @@ def line(label: str, amount) -> str:
+     return f"{label:<24}{amount:>10}"
+ 
+ 
+-def render(pay: Pay) -> str:
++def year_to_date(pays) -> dict:
++    totals = Counter()
++    for pay in pays:
++        totals.update({"gross": pay.gross, "net": pay.net, **pay.taken})
++    return dict(totals)
++
++
++def render(pay: Pay, earlier=None) -> str:
+     lines = [pay.employee.name, line("Gross", pay.gross)]
+     for name, amount in pay.taken.items():
+         lines.append(line(name.replace("_", " ").capitalize(), -amount))
+     lines.append(line("Net", pay.net))
++    if earlier is not None:
++        totals = year_to_date([*earlier, pay])
++        lines += [line("Gross to date", totals["gross"]), line("Net to date", totals["net"])]
+     return "\n".join(lines)

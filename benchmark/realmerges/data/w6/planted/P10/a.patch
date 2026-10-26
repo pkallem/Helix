@@ -1,0 +1,37 @@
+diff --git a/rich/traceback.py b/rich/traceback.py
+index 86371d6f..0cde94b8 100644
+--- a/rich/traceback.py
++++ b/rich/traceback.py
+@@ -44,6 +44,11 @@ LOCALS_MAX_LENGTH = 10
+ LOCALS_MAX_STRING = 80
+ 
+ 
++def _get_character_column(line: str, byte_column: int) -> int:
++    """Convert a column reported by Python (a UTF-8 byte offset) to an index in to the line."""
++    return len(line.encode("utf-8")[:byte_column].decode("utf-8", "ignore"))
++
++
+ def _iter_syntax_lines(
+     start: SyntaxPosition, end: SyntaxPosition
+ ) -> Iterable[Tuple[int, int, int]]:
+@@ -503,9 +508,17 @@ class Traceback:
+                         and start_column is not None
+                         and end_column is not None
+                     ):
+-                        last_instruction = (
+-                            (start_line, start_column),
+-                            (end_line, end_column),
++                        last_instruction = tuple(  # type: ignore[assignment]
++                            (
++                                line,
++                                _get_character_column(
++                                    linecache.getline(filename, line), column
++                                ),
++                            )
++                            for line, column in (
++                                (start_line, start_column),
++                                (end_line, end_column),
++                            )
+                         )
+ 
+                 if filename and not filename.startswith("<"):

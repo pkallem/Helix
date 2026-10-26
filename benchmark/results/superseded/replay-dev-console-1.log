@@ -1,0 +1,11 @@
+dotenv-bare-keys               conflict late 0.52 verified_regression 10.61s
+schedule-clear-count           control  late 0.52 verified_compatible 5.64s
+schedule-unknown-tag           conflict late 0.28 verified_regression 7.23s
+shop-cents                     conflict late 0.52 verified_regression 5.34s
+shop-customer-lookup           conflict late 0.34 verified_regression 6.39s
+shop-phone-column              control  late 0.28 verified_compatible 3.42s
+shop-session-ttl               conflict late 0.43 verified_regression 4.41s
+shop-split-name                conflict late 0.28 verified_regression 4.76s
+shop-two-settings              control  late 0.60 verified_compatible 3.99s
+tinydb-first-and-pluck         control  late 0.00 verified_compatible 2.91s
+the code changed during the run; nothing was written

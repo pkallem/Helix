@@ -1,0 +1,12 @@
+diff --git a/helpdesk/workload.py b/helpdesk/workload.py
+index 1f446ba..7b3cf08 100644
+--- a/helpdesk/workload.py
++++ b/helpdesk/workload.py
+@@ -6,5 +6,6 @@ def workload(payloads: list) -> dict:
+     counts = {}
+     for p in payloads:
+         if p["status"] != "closed":
+-            counts[p["assignee"]] = counts.get(p["assignee"], 0) + 1
++            name = p["assignee"] and p["assignee"]["name"]
++            counts[name] = counts.get(name, 0) + 1
+     return counts

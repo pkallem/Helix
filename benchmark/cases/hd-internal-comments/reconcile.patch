@@ -1,0 +1,13 @@
+diff --git a/helpdesk/merge.py b/helpdesk/merge.py
+index 9a95229..869fdbb 100644
+--- a/helpdesk/merge.py
++++ b/helpdesk/merge.py
+@@ -7,7 +7,7 @@ def merge_tickets(conn, keep: int, duplicate: int) -> None:
+     """Copy the comments of a duplicate to the ticket we keep and close the duplicate."""
+     get_ticket(conn, keep)
+     conn.execute(
+-        "INSERT INTO comments SELECT ?, author, body FROM comments WHERE ticket_id = ? ORDER BY rowid",
++        "INSERT INTO comments SELECT ?, author, body, internal FROM comments WHERE ticket_id = ? ORDER BY rowid",
+         (keep, duplicate),
+     )
+     set_status(conn, duplicate, "closed")

@@ -1,0 +1,12 @@
+{
+  "id": "ledger-immutable-entries",
+  "repo": "ledgerline",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Immutable entries",
+  "task_a": "A report changed an amount by accident, and the book did not balance any more. Make `Line` and `Entry` immutable, including the collection of lines of an entry. The rest of the package should behave as before.",
+  "title_b": "Annotate entries",
+  "task_b": "The accountant wants to explain entries afterwards. Add `Book.annotate(number, memo)`, which sets the memo of an entry; an existing memo is kept in front, separated by `; `.",
+  "why": "annotate assigns to a field of an entry that has become frozen."
+}

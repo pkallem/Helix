@@ -1,0 +1,33 @@
+diff --git a/tabulate.py b/tabulate.py
+index ff61339..1424527 100644
+--- a/tabulate.py
++++ b/tabulate.py
+@@ -2470,7 +2470,7 @@ def _main():
+     -h, --help                show this message
+     -1, --header              use the first row of data as a table header
+     -o FILE, --output FILE    print table to FILE (default: stdout)
+-    -s REGEXP, --sep REGEXP   use a custom column separator (default: whitespace)
++    -s SEP, --sep SEP         use a custom column separator (default: whitespace)
+     -F FPFMT, --float FPFMT   floating point number format (default: g)
+     -I INTFMT, --int INTFMT   integer point number format (default: "")
+     -f FMT, --format FMT      set output table format; supported formats:
+@@ -2499,7 +2499,7 @@ def _main():
+     intfmt = _DEFAULT_INTFMT
+     colalign = None
+     tablefmt = "simple"
+-    sep = r"\s+"
++    sep = None
+     outfile = "-"
+     for opt, value in opts:
+         if opt in ["-1", "--header"]:
+@@ -2555,7 +2555,9 @@ def _main():
+ 
+ def _pprint_file(fobject, headers, tablefmt, sep, floatfmt, intfmt, file, colalign):
+     rows = fobject.readlines()
+-    table = [re.split(sep, r.rstrip()) for r in rows if r.strip()]
++    # separators like "|" have a special meaning in a regular expression
++    pattern = r"\s+" if sep is None else re.escape(sep)
++    table = [re.split(pattern, r.rstrip()) for r in rows if r.strip()]
+     print(
+         tabulate(
+             table,

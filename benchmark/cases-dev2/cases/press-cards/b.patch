@@ -1,0 +1,19 @@
+diff --git a/pressroom/filters/dates.py b/pressroom/filters/dates.py
+new file mode 100644
+index 0000000..72679a1
+--- /dev/null
++++ b/pressroom/filters/dates.py
+@@ -0,0 +1,6 @@
++from . import register
++
++
++@register("short")
++def short(value):
++    return f"{value.day} {value:%b}"
+diff --git a/pressroom/templates/dateline.html b/pressroom/templates/dateline.html
+new file mode 100644
+index 0000000..b651286
+--- /dev/null
++++ b/pressroom/templates/dateline.html
+@@ -0,0 +1 @@
++<p>{{ date|short }} - {{ title|upper }}</p>

@@ -1,0 +1,13 @@
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index 274955d..fdaa484 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -18,7 +18,7 @@ def create_ticket(conn, title: str, requester: str, urgent: bool = False, now: f
+     if not title.strip():
+         raise ValueError("a ticket needs a title")
+     name, at, host = requester.partition("@")
+-    if not (name and host) or "@" in host:
++    if not requester.startswith("tel:") and (not (name and host) or "@" in host):
+         raise ValueError(f"not an email address: {requester}")
+     created = time.time() if now is None else now
+     cur = conn.execute(

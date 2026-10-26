@@ -1,0 +1,38 @@
+diff --git a/packmule/services.py b/packmule/services.py
+index 54d9c7f..17e4873 100644
+--- a/packmule/services.py
++++ b/packmule/services.py
+@@ -1,4 +1,4 @@
+-"""Shipping services. Each JSON file in services/ describes one."""
++"""Shipping services. Each JSON file in services/ describes one; `max_weight` is in grams."""
+ import json
+ from pathlib import Path
+ 
+@@ -14,4 +14,4 @@ def load_service(code):
+ 
+ 
+ def accepts(service, parcel):
+-    return parcel.weight_kg <= service["max_weight"]
++    return parcel.weight_kg * 1000 <= service["max_weight"]
+diff --git a/packmule/services/express.json b/packmule/services/express.json
+index cbcaf65..bccd7e5 100644
+--- a/packmule/services/express.json
++++ b/packmule/services/express.json
+@@ -2,5 +2,5 @@
+   "name": "Express",
+   "base": 9.0,
+   "per_kg": 1.5,
+-  "max_weight": 20
++  "max_weight": 20000
+ }
+diff --git a/packmule/services/ground.json b/packmule/services/ground.json
+index 4e96fe0..8731ad8 100644
+--- a/packmule/services/ground.json
++++ b/packmule/services/ground.json
+@@ -2,5 +2,5 @@
+   "name": "Ground",
+   "base": 4.0,
+   "per_kg": 0.5,
+-  "max_weight": 30
++  "max_weight": 30000
+ }

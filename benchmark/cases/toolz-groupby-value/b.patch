@@ -1,0 +1,19 @@
+diff --git a/toolz/sandbox/ranking.py b/toolz/sandbox/ranking.py
+new file mode 100644
+index 0000000..17d2d29
+--- /dev/null
++++ b/toolz/sandbox/ranking.py
+@@ -0,0 +1,13 @@
++from toolz.itertoolz import groupby
++
++
++def top_by_group(n, key, rank, seq):
++    """ The n highest ranked items of each group, best first
++
++    >>> top_by_group(1, len, str.lower, ['ox', 'cow', 'ax', 'dog'])
++    {2: ['ox'], 3: ['dog']}
++    """
++    groups = groupby(key, seq)
++    for items in groups.values():
++        items.sort(key=rank, reverse=True)
++    return {k: items[:n] for k, items in groups.items()}

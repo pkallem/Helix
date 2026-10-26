@@ -1,0 +1,26 @@
+diff --git a/clinicq/desk.py b/clinicq/desk.py
+index 5d28c5f..f33f1c9 100644
+--- a/clinicq/desk.py
++++ b/clinicq/desk.py
+@@ -12,10 +12,12 @@ class Desk:
+ 
+     # patients
+ 
+-    def add_patient(self, name, phone=None):
++    def add_patient(self, name, phone=None, email=None):
+         require(self.role, "edit_patient")
+         with self.conn:
+-            cur = self.conn.execute("INSERT INTO patients (name, phone) VALUES (?, ?)", (name, phone))
++            cur = self.conn.execute(
++                "INSERT INTO patients (name, phone, email) VALUES (?, ?, ?)", (name, phone, email)
++            )
+         return cur.lastrowid
+ 
+     def patient(self, patient_id):
+diff --git a/clinicq/migrations/003_patient_email.sql b/clinicq/migrations/003_patient_email.sql
+new file mode 100644
+index 0000000..dc3aee3
+--- /dev/null
++++ b/clinicq/migrations/003_patient_email.sql
+@@ -0,0 +1 @@
++ALTER TABLE patients ADD COLUMN email TEXT;

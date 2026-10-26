@@ -1,0 +1,12 @@
+diff --git a/racebook/announcer.py b/racebook/announcer.py
+index c9e9fdc..11bcf1e 100644
+--- a/racebook/announcer.py
++++ b/racebook/announcer.py
+@@ -4,6 +4,7 @@ from .results import load_results
+ 
+ 
+ def headline(results):
++    results = list(results)
+     runners = 0
+     winner = None
+     for result in results:

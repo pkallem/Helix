@@ -1,0 +1,20 @@
+diff --git a/helpdesk/cleanup.py b/helpdesk/cleanup.py
+index e96694b..9f753df 100644
+--- a/helpdesk/cleanup.py
++++ b/helpdesk/cleanup.py
+@@ -1,6 +1,6 @@
+ """Nightly cleanup."""
+ 
+-from .tickets import list_tickets, set_status
++from .tickets import assign, list_tickets, set_status
+ 
+ DAY = 24 * 60 * 60
+ 
+@@ -9,5 +9,7 @@ def close_abandoned(conn, days: float, now: float) -> list:
+     """Close tickets that have waited for an answer too long. Returns their ids."""
+     old = [t for t in list_tickets(conn, size=1000) if t.status == "waiting" and now - t.created > days * DAY]
+     for t in old:
++        if t.assignee is None:
++            assign(conn, t.id, "cleanup")
+         set_status(conn, t.id, "closed")
+     return [t.id for t in old]

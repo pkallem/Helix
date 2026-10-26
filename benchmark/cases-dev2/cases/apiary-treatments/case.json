@@ -1,0 +1,12 @@
+{
+  "id": "apiary-treatments",
+  "repo": "apiary",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Record treatments",
+  "task_a": "The vet asks for a record of what we give the bees. Add a table for treatments with a schema step, and `apiary/health.py` with `treat(db, hive, day, remedy)` and `record(db, hive)`, a list of `(day, remedy)` by day.",
+  "title_b": "Weigh the hives",
+  "task_b": "We have bought a hive scale. Add a table for weighings with a schema step, and `apiary/scale.py` with `weigh(db, hive, day, kilos)`, where a second weighing on the same day replaces the first, and `gain(db, hive)`, the difference between the last and the first weighing (0 if there are none).",
+  "why": "Both add a schema step number 3. Steps are collected by number, so only one of the two is ever run."
+}

@@ -1,0 +1,19 @@
+diff --git a/helpdesk/cleanup.py b/helpdesk/cleanup.py
+new file mode 100644
+index 0000000..e96694b
+--- /dev/null
++++ b/helpdesk/cleanup.py
+@@ -0,0 +1,13 @@
++"""Nightly cleanup."""
++
++from .tickets import list_tickets, set_status
++
++DAY = 24 * 60 * 60
++
++
++def close_abandoned(conn, days: float, now: float) -> list:
++    """Close tickets that have waited for an answer too long. Returns their ids."""
++    old = [t for t in list_tickets(conn, size=1000) if t.status == "waiting" and now - t.created > days * DAY]
++    for t in old:
++        set_status(conn, t.id, "closed")
++    return [t.id for t in old]

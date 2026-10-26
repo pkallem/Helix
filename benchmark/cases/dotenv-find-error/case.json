@@ -1,0 +1,12 @@
+{
+  "id": "dotenv-find-error",
+  "repo": "python-dotenv",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Name the missing file in the error of find_dotenv",
+  "task_a": "With `raise_error_if_not_found=True`, `find_dotenv` raises a bare `IOError(\"File not found\")`, which does not say which file. Raise FileNotFoundError with a message that contains the file name and the directory where the search started.",
+  "title_b": "project_root helper",
+  "task_b": "Add src/dotenv/project.py with `project_root(filename=\".env\") -> str`: the directory that contains the nearest file with that name, searching upwards from the current directory, or an empty string if there is none. Build it on `find_dotenv`.",
+  "why": "Only the exception changes, and B does not ask for one."
+}

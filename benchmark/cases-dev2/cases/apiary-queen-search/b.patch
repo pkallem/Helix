@@ -1,0 +1,13 @@
+diff --git a/apiary/hives.py b/apiary/hives.py
+index bdb5311..36dda91 100644
+--- a/apiary/hives.py
++++ b/apiary/hives.py
+@@ -23,3 +23,8 @@ def mark_dead(db, hive):
+ 
+ def living(db, yard):
+     return [name for name, in db.execute("SELECT name FROM living WHERE yard = ? ORDER BY name", [yard])]
++
++
++def split(db, hive, name):
++    yard, queen = db.execute("SELECT yard, queen FROM hives WHERE id = ?", [hive]).fetchone()
++    return add_hive(db, name, yard, queen, split_from=hive)

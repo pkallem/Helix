@@ -1,0 +1,24 @@
+diff --git a/schedule/once.py b/schedule/once.py
+index 0bbff08..8b8d02c 100644
+--- a/schedule/once.py
++++ b/schedule/once.py
+@@ -2,14 +2,14 @@
+ 
+ from typing import Callable, Hashable
+ 
+-from . import Job, Scheduler
++from . import Job, Scheduler, ScheduleValueError
+ 
+ 
+ def ensure_job(
+     scheduler: Scheduler, tag: Hashable, make_job: Callable[[Scheduler], Job]
+ ) -> Job:
+     """Return the job tagged `tag`, creating it with `make_job` if there is none."""
+-    jobs = scheduler.get_jobs(tag)
+-    if jobs:
+-        return jobs[0]
+-    return make_job(scheduler).tag(tag)
++    try:
++        return scheduler.get_jobs(tag)[0]
++    except ScheduleValueError:  # no job has this tag yet
++        return make_job(scheduler).tag(tag)

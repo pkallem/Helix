@@ -1,0 +1,1179 @@
+{
+ "source": "3411958bd12ecbfa3c1a907c57f27e56085b8fbf68dae00d5fdb847996882e81",
+ "rows": [
+  {
+   "item": "twin/P02",
+   "project": "identify",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "82de93a344e9447e",
+   "chars": 25368,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "ENV_ASSIGNMENT_RE",
+     "tags_from_path"
+    ],
+    "b": [
+     "shebang_variables_from_file"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2fc53ee718e3",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "78c22bfd99ac1fb4",
+   "chars": 87842,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/c9389509d612",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "47b1246bc8ab87c7",
+   "chars": 87839,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2d639d543945",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "badfa1e959b0c3a8",
+   "chars": 87843,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P08",
+   "project": "alembic",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "907968d9260eed32",
+   "chars": 87585,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "_find_columns"
+    ],
+    "b": [
+     "_gather_indexes_from_both_tables"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P16",
+   "project": "authlib",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "f36bbbcd8da1ef0a",
+   "chars": 87569,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "add_params_to_qs"
+    ],
+    "b": [
+     "PrivateKeyJWT",
+     "__call__",
+     "__init__"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/6966a6add0a2",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "4f8502ec6f4bdd31",
+   "chars": 87685,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/90f5fd35f356",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "ba37dc476df0829e",
+   "chars": 87652,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P06",
+   "project": "click",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "f8d37d40f5c811f8",
+   "chars": 87000,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "walk_commands"
+    ],
+    "b": [
+     "list_commands"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P09",
+   "project": "authlib",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "c17c7b19f95d68bc",
+   "chars": 87895,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__init__",
+     "refresh_token"
+    ],
+    "b": [
+     "_sign",
+     "sign_jwt_bearer_assertion"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P14",
+   "project": "tabulate",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "fcccccd3a7e07251",
+   "chars": 27686,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "_main"
+    ],
+    "b": [
+     "_main",
+     "_pprint_file"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P09",
+   "project": "authlib",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "0b64473a5b90e7e1",
+   "chars": 87937,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__init__",
+     "refresh_token"
+    ],
+    "b": [
+     "_sign",
+     "sign_jwt_bearer_assertion"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P07",
+   "project": "identify",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "89184d8e70023051",
+   "chars": 40976,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "content_tags_from_filename"
+    ],
+    "b": [
+     "_tags_from_basename",
+     "tags_from_filename"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P10",
+   "project": "rich",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "3a8cf39319f1d27b",
+   "chars": 86023,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "_get_character_column",
+     "extract"
+    ],
+    "b": [
+     "expression"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P03",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "d7141612f2970619",
+   "chars": 87655,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "guess_lexer"
+    ],
+    "b": [
+     "find_lexer_class"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P12",
+   "project": "rich",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a patch to another file left out",
+   "material": "c2118517b6a0f34e",
+   "chars": 87081,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__init__",
+     "render"
+    ],
+    "b": [
+     "__init__"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/c30628704754",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "c4675bd97831ad34",
+   "chars": 87835,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2fc98a9d0ec7",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "73a1cd686763999a",
+   "chars": 87850,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P07",
+   "project": "identify",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "23b479ed936f0694",
+   "chars": 40966,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "content_tags_from_filename"
+    ],
+    "b": [
+     "_tags_from_basename",
+     "tags_from_filename"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P06",
+   "project": "click",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "d231e33003f901a8",
+   "chars": 87219,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "walk_commands"
+    ],
+    "b": [
+     "list_commands"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P10",
+   "project": "rich",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "32cac36201054700",
+   "chars": 87028,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "_get_character_column",
+     "_render_stack"
+    ],
+    "b": [
+     "expression"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P03",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "356de973c0d719f5",
+   "chars": 87642,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "guess_lexer"
+    ],
+    "b": [
+     "find_lexer_class"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P11",
+   "project": "jinja2",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "29ba662c88974d57",
+   "chars": 87089,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "list_templates"
+    ],
+    "b": [
+     "has_template"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P18",
+   "project": "tabulate",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "1933e220e2c458c7",
+   "chars": 25983,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__all__",
+     "register_format"
+    ],
+    "b": [
+     "tabulate"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P08",
+   "project": "alembic",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "555e96bec7a2ca03",
+   "chars": 87573,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "_find_columns"
+    ],
+    "b": [
+     "_gather_indexes_from_both_tables"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P01",
+   "project": "more-itertools",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "19f3549512455b05",
+   "chars": 9654,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__next__"
+    ],
+    "b": [
+     "mark_progress"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P01",
+   "project": "more-itertools",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "84bb4c6f471071ea",
+   "chars": 9635,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__next__"
+    ],
+    "b": [
+     "mark_progress"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P15",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "284fbbf1950b934e",
+   "chars": 87543,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "__getattr__",
+     "_filename_pattern_index",
+     "_iter_lexerclasses",
+     "_load_lexers",
+     "find_lexer_class",
+     "find_lexer_class_by_name",
+     "get_lexer_by_name",
+     "get_lexer_for_mimetype"
+    ],
+    "b": [
+     "find_lexer_class_for_mimetype"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P04",
+   "project": "more-itertools",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "83146fca926be059",
+   "chars": 7951,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "first_together"
+    ],
+    "b": [
+     "sort_together"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/0bfbec1b63cc",
+   "project": "rich",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "802a6dd97445837d",
+   "chars": 87140,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P04",
+   "project": "more-itertools",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "e1ea10c20dbde09a",
+   "chars": 7946,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "first_together"
+    ],
+    "b": [
+     "sort_together"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/73537d49f574",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "92c72f899fa930c2",
+   "chars": 87790,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P02",
+   "project": "identify",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "d0405400a95cb5da",
+   "chars": 25306,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "ENV_ASSIGNMENT_RE",
+     "parse_shebang"
+    ],
+    "b": [
+     "shebang_variables_from_file"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P13",
+   "project": "werkzeug",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a patch to another file left out",
+   "material": "fda53c55532d531c",
+   "chars": 87889,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "save_rows"
+    ],
+    "b": [
+     "save"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P19",
+   "project": "wrapt",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "e14ffca3d411875c",
+   "chars": 87835,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "resolve_path"
+    ],
+    "b": [
+     "wrap_function_wrapper"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P17",
+   "project": "click",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "14585aa1eb919885",
+   "chars": 87437,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "skipped"
+    ],
+    "b": [
+     "finish"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P20",
+   "project": "pluggy",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "4ee62b45488d9c84",
+   "chars": 78094,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "after",
+     "before"
+    ],
+    "b": [
+     "traced_hookexec"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/820850b6c841",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "0eb7a0d9531aa780",
+   "chars": 87813,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "planted/P05",
+   "project": "alembic",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "67f182b60c548104",
+   "chars": 87244,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "to_diff_tuple"
+    ],
+    "b": [
+     "describe_diffs"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/4fe514988867",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "e291537e70cefaf0",
+   "chars": 87833,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "twin/P05",
+   "project": "alembic",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "all patches, part of the program",
+   "material": "8a530bfbec630120",
+   "chars": 87252,
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "names": {
+    "a": [
+     "to_diff_tuple"
+    ],
+    "b": [
+     "describe_diffs"
+    ]
+   },
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/8545beee98be",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "3c592463026700ce",
+   "chars": 87820,
+   "shown": null,
+   "names": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  }
+ ]
+}

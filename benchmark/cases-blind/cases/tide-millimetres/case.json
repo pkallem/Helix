@@ -1,0 +1,12 @@
+{
+  "id": "tide-millimetres",
+  "repo": "tidewatch",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Whole millimetres in the log",
+  "task_a": "Levels such as 1.2000000000000002 end up in the log because the gauges' drivers do arithmetic on floats. Write levels to the file as whole millimetres. This is internal to tidewatch/readings.py: `record` still takes metres and `read` still returns metres. We start new log files with this release, so old files do not matter.",
+  "title_b": "Latest reading for the harbour display",
+  "task_b": "The display in the harbour office shows the last reading of a log and refreshes every second, so it must not go through the whole file. Add tidewatch/display.py with `latest(path)`, which reads only the end of the file and returns the last reading in the same form as `read` does, or None for an empty log. A line is never longer than 500 bytes.",
+  "why": "latest() decodes the last line itself and returns the stored level, which the refactoring turned into millimetres."
+}

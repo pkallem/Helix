@@ -1,0 +1,38 @@
+diff --git a/src/wrapt/patches.py b/src/wrapt/patches.py
+index aa8727d..eaf5115 100644
+--- a/src/wrapt/patches.py
++++ b/src/wrapt/patches.py
+@@ -381,7 +381,7 @@ def function_wrapper(wrapper):
+     return FunctionWrapper(wrapper, _wrapper)
+ 
+ 
+-def wrap_function_wrapper(target, name, wrapper):
++def wrap_function_wrapper(target, name, wrapper, *, missing_ok=False):
+     """
+     Wraps a function which is the attribute of a target object with a `wrapper`
+     function. The `target` can be a module, class, or instance of a class. In
+@@ -394,7 +394,9 @@ def wrap_function_wrapper(target, name, wrapper):
+     `instance`, `args`, and `kwargs` arguments, and would return the result of
+     calling the wrapped attribute or some other appropriate value. Returns the
+     wrapped target function if the wrapping was applied immediately, or ``None``
+-    if the wrapping was deferred.
++    if the wrapping was deferred. If `missing_ok` is true and `target` is the
++    name of a module which cannot be imported, because it or something it
++    depends on is not installed, nothing is wrapped and ``None`` is returned.
+     """
+ 
+     if isinstance(target, str) and target.endswith("?"):
+@@ -409,7 +411,12 @@ def wrap_function_wrapper(target, name, wrapper):
+         register_post_import_hook(callback, target)
+         return None
+ 
+-    return wrap_object(target, name, FunctionWrapper, (wrapper,))
++    try:
++        return wrap_object(target, name, FunctionWrapper, (wrapper,))
++    except TargetModuleNotFoundError:
++        if missing_ok:
++            return None
++        raise
+ 
+ 
+ def patch_function_wrapper(target, name, _enabled=MISSING, *, enabled=MISSING):

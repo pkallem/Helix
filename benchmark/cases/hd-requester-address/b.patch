@@ -1,0 +1,14 @@
+diff --git a/helpdesk/phone.py b/helpdesk/phone.py
+new file mode 100644
+index 0000000..9643215
+--- /dev/null
++++ b/helpdesk/phone.py
+@@ -0,0 +1,8 @@
++"""Tickets for phone calls."""
++
++from .tickets import create_ticket
++
++
++def log_call(conn, number: str, summary: str) -> int:
++    """Create a ticket for a call. The requester is the number to call back."""
++    return create_ticket(conn, summary, f"tel:{number}")

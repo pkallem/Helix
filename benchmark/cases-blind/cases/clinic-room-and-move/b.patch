@@ -1,0 +1,20 @@
+diff --git a/clinicq/desk.py b/clinicq/desk.py
+index 5d28c5f..f0f7bbf 100644
+--- a/clinicq/desk.py
++++ b/clinicq/desk.py
+@@ -46,6 +46,15 @@ class Desk:
+         with self.conn:
+             self.conn.execute("DELETE FROM appointments WHERE id = ?", (appointment_id,))
+ 
++    def move(self, appointment_id, starts_at):
++        require(self.role, "book")
++        with self.conn:
++            cur = self.conn.execute(
++                "UPDATE appointments SET starts_at = ? WHERE id = ?", (starts_at.isoformat(), appointment_id)
++            )
++        if not cur.rowcount:
++            raise LookupError(f"no appointment {appointment_id}")
++
+     def day(self, date):
+         """The appointments of one day, earliest first."""
+         rows = self.conn.execute(

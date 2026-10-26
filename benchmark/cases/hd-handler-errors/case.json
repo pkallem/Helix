@@ -1,0 +1,12 @@
+{
+  "id": "hd-handler-errors",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "A failing event handler must not stop the others",
+  "task_a": "If one event handler raises, the remaining handlers are skipped and the user sees a crash. In `events.publish`, log the exception with the logging module and go on with the next handler.",
+  "title_b": "Satisfaction survey when a ticket is closed",
+  "task_b": "After a ticket is closed, mail its requester a short survey. Add helpdesk/survey.py with `install()`, which subscribes to the `ticket.closed` event; the handler sends mail with `mailer.send` to the requester with the subject `How did we do on: <title>?`.",
+  "why": "Handlers still run at once; only what happens after an exception changes."
+}

@@ -1,0 +1,15 @@
+diff --git a/payrun/engine.py b/payrun/engine.py
+index 5933df8..482aad8 100644
+--- a/payrun/engine.py
++++ b/payrun/engine.py
+@@ -15,7 +15,9 @@ def run(employee: Employee, hours) -> Pay:
+     pay = Pay(employee, hours, gross=money(employee.rate * hours))
+ 
+     for name, rule in RULES.items():
+-        amount = min(money(rule(pay)), max(pay.net - PROTECTED, Decimal(0)))
++        amount = money(rule(pay))
++        if name != "court_order":  # a court order takes precedence over the protected earnings
++            amount = min(amount, max(pay.net - PROTECTED, Decimal(0)))
+         if amount:
+             pay.taken[name] = amount
+ 

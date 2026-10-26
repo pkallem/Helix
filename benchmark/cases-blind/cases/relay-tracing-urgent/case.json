@@ -1,0 +1,12 @@
+{
+  "id": "relay-tracing-urgent",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Urgent topics",
+  "task_a": "Alarms must not wait behind thousands of statistics. `Bus` gets an argument `urgent`, a collection of topics whose messages go to the front of the queue: `Bus(urgent={\"alarm\"})`. Add a keyword to `Queue.put` for it.",
+  "title_b": "Tracing",
+  "task_b": "To find out how long messages wait we want to switch on tracing in production without changing the core. Add relay/tracing.py with `install(clock=time.time)`: from then on every message put into any Queue gets the key `queued_at` with the time from `clock`. It patches Queue and returns a function that removes the patch.",
+  "why": "The patched put() accepts only the message, so with tracing on every publish() fails with a TypeError."
+}

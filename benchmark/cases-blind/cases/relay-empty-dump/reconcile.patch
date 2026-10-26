@@ -1,0 +1,14 @@
+diff --git a/relay/dump.py b/relay/dump.py
+index 669be2f..7ab4c3b 100644
+--- a/relay/dump.py
++++ b/relay/dump.py
+@@ -7,7 +7,7 @@ def dump(queue: Queue, path) -> int:
+     """Move all messages from the queue to a file, one JSON object per line. Returns their number."""
+     count = 0
+     with open(path, "w", encoding="utf-8") as out:
+-        while (message := queue.take()) is not None:
+-            out.write(json.dumps(message) + "\n")
++        while len(queue):
++            out.write(json.dumps(queue.take()) + "\n")
+             count += 1
+     return count

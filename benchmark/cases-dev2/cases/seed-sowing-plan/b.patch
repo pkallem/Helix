@@ -1,0 +1,31 @@
+diff --git a/seedbank/cli.py b/seedbank/cli.py
+index 5cbf32b..b2c4691 100644
+--- a/seedbank/cli.py
++++ b/seedbank/cli.py
+@@ -9,6 +9,15 @@ def cmd_list(store, args):
+         print(f"{row['name']}\t{row['packets']}\t{row['year']}")
+ 
+ 
++def cmd_sow(store, args):
++    with open(args.plan) as f:
++        plan = [line.strip().split(" ", 1) for line in f if line.strip()]
++    for packets, name in plan:
++        store.take(name, int(packets))
++    for _, name in plan:
++        print(f"sown: {name}")
++
++
+ def cmd_add(store, args):
+     store.add(args.name, args.packets, args.year)
+ 
+@@ -36,6 +45,10 @@ def build_parser():
+ 
+     p = sub.add_parser("list", help="show what is in the drawer")
+     p.set_defaults(run=cmd_list)
++
++    p = sub.add_parser("sow", help="take out what a sowing plan needs")
++    p.add_argument("plan")
++    p.set_defaults(run=cmd_sow)
+     return parser
+ 
+ 

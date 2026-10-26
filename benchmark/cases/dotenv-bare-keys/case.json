@@ -1,0 +1,12 @@
+{
+  "id": "dotenv-bare-keys",
+  "repo": "python-dotenv",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Leave keys without a value out of dotenv_values",
+  "task_a": "A line that is just `FOO` (no equals sign) shows up as `{\"FOO\": None}` in `dotenv_values()`, and people pass that dict straight to subprocess, which crashes on None. Make `dotenv_values()` leave such keys out, so every value is a string. `FOO=` still gives an empty string. Update docstring and tests.",
+  "title_b": "Check a .env file against its template",
+  "task_b": "Projects ship a `.env.example` that lists the variables they need, often just as bare names without a value. Add `missing_keys(dotenv_path, template_path)` in a new module src/dotenv/template.py: the list of keys that appear in the template, with or without a value, but not in the .env file, in template order. Reuse the existing parsing functions of the package.",
+  "why": "B finds bare names through dotenv_values(); after A they are silently dropped and nothing is reported missing."
+}

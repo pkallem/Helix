@@ -1,0 +1,12 @@
+{
+  "id": "bots-batched-events",
+  "repo": "gridbots",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Deliver events after a route",
+  "task_a": "Slow handlers, such as the ones that write to disk, make robots stutter between steps. Add a context manager `Bus.hold()`: events emitted inside it are kept and delivered in order at its end. Use it in `Robot.run`, so that handlers are called when the route is done.",
+  "title_b": "Fence",
+  "task_b": "Robots drive off the edge of the warehouse floor. Add `gridbots/fence.py` with a class `Fence(bus, width, height)` that listens for moves and halts a robot as soon as it has left the floor, whose cells are (0, 0) to (width - 1, height - 1). `Fence.escaped` is the list of the names of the robots it halted.",
+  "why": "The fence stops a robot from within the event handler, which is now called only after the whole route."
+}

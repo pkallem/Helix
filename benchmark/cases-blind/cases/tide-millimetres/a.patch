@@ -1,0 +1,21 @@
+diff --git a/tidewatch/readings.py b/tidewatch/readings.py
+index edf4f46..778a1c4 100644
+--- a/tidewatch/readings.py
++++ b/tidewatch/readings.py
+@@ -6,7 +6,7 @@ from datetime import datetime
+ 
+ def record(path, station, level, at):
+     """Append one reading. ``level`` is in metres, ``at`` is the datetime reported by the gauge."""
+-    entry = {"station": station, "level": level, "at": at.isoformat()}
++    entry = {"station": station, "level": round(level * 1000), "at": at.isoformat()}
+     with open(path, "a", encoding="utf-8") as log:
+         log.write(json.dumps(entry) + "\n")
+ 
+@@ -19,6 +19,7 @@ def read(path, station=None):
+             entry = json.loads(line)
+             if station is not None and entry["station"] != station:
+                 continue
++            entry["level"] /= 1000
+             entry["at"] = datetime.fromisoformat(entry["at"])
+             found.append(entry)
+     return found

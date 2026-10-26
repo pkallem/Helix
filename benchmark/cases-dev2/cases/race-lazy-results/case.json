@@ -1,0 +1,12 @@
+{
+  "id": "race-lazy-results",
+  "repo": "racebook",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Read results as they come",
+  "task_a": "During a race the results are read from a pipe that stays open, and `load_results` waits for its end. Make it a generator that yields each result as soon as its line is there.",
+  "title_b": "Announce the median",
+  "task_b": "The speaker would like to say how the field is doing. Let `headline` add the median time once there are results: `3 runners have finished, Tom leads. Half of them took 0:41:05 or less.` With an even number of runners take the faster of the two in the middle.",
+  "why": "load_results gives an iterator that can be used once, and the headline goes over the results a second time for the median."
+}

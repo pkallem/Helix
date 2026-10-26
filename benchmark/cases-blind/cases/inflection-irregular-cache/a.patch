@@ -1,0 +1,25 @@
+diff --git a/inflection/__init__.py b/inflection/__init__.py
+index c735701..8419d9f 100644
+--- a/inflection/__init__.py
++++ b/inflection/__init__.py
+@@ -147,6 +147,20 @@ def _irregular(singular: str, plural: str) -> None:
+         ))
+ 
+ 
++def add_irregular(singular: str, plural: str) -> None:
++    """
++    Teach :func:`pluralize` and :func:`singularize` an irregular word.
++
++    Example::
++
++        >>> add_irregular('die', 'dice')
++        >>> pluralize('die')
++        'dice'
++
++    """
++    _irregular(singular, plural)
++
++
+ def camelize(string: str, uppercase_first_letter: bool = True) -> str:
+     """
+     Convert strings to CamelCase.

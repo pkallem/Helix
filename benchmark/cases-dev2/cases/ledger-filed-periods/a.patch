@@ -1,0 +1,24 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 739a0b5..7613cd6 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -11,6 +11,10 @@ class LedgerError(Exception):
+     pass
+ 
+ 
++class PeriodClosed(LedgerError):
++    pass
++
++
+ @dataclass
+ class Line:
+     account: str
+@@ -38,6 +42,8 @@ class Book:
+         lines = [Line(account, Decimal(amount)) for account, amount in amounts.items()]
+         if sum(line.amount for line in lines) != 0:
+             raise LedgerError("entry does not balance")
++        if self.closed_through and on <= self.closed_through:
++            raise PeriodClosed(f"the books are filed through {self.closed_through}")
+ 
+         entry = Entry(len(self.entries) + 1, on, lines, memo)
+         self.entries.append(entry)

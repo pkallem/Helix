@@ -1,0 +1,12 @@
+{
+  "id": "ledger-slim-entries",
+  "repo": "ledgerline",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Smaller entries",
+  "task_a": "Importing ten years of a big client takes several gigabytes. Give `Line` and `Entry` slots, so that they do without an instance dictionary each. The rest of the package should behave as before.",
+  "title_b": "Annotate entries",
+  "task_b": "The accountant wants to explain entries afterwards. Add `Book.annotate(number, memo)`, which sets the memo of an entry; an existing memo is kept in front, separated by `; `.",
+  "why": "With slots, no new attributes can be added, but annotate assigns to an existing field."
+}

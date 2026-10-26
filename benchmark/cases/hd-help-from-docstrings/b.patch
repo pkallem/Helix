@@ -1,0 +1,15 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index 0f49fd3..905167a 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -33,3 +33,10 @@ def close(conn, user, ticket_id):
+     """Close a ticket."""
+     tickets.set_status(conn, int(ticket_id), "closed")
+     return f"closed #{ticket_id}"
++
++
++@command("assign")
++def assign(conn, user, ticket_id, person):
++    """Give a ticket to somebody."""
++    tickets.assign(conn, int(ticket_id), person)
++    return f"#{ticket_id} is now with {person}"

@@ -1,0 +1,19 @@
+diff --git a/schedule/replace.py b/schedule/replace.py
+new file mode 100644
+index 0000000..d04a3ec
+--- /dev/null
++++ b/schedule/replace.py
+@@ -0,0 +1,13 @@
++"""Swapping a job for a new version."""
++
++from typing import Callable, Hashable
++
++from . import Job, Scheduler
++
++
++def replace_job(
++    scheduler: Scheduler, tag: Hashable, job_factory: Callable[[Scheduler], Job]
++) -> Job:
++    """Drop every job tagged `tag` and schedule the one made by `job_factory`."""
++    scheduler.clear(tag)
++    return job_factory(scheduler).tag(tag)

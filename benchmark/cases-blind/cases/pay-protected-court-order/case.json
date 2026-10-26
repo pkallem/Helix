@@ -1,0 +1,12 @@
+{
+  "id": "pay-protected-court-order",
+  "repo": "payrun",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Protected earnings",
+  "task_a": "Nobody should go home with next to nothing. No deduction may bring the net pay of a week below 90.00: reduce the deduction that would do so to what is possible, and drop it if nothing is.",
+  "title_b": "Court orders",
+  "task_b": "We have to execute court orders. Add `court_order` (a Decimal per week, default 0) to Employee and a deduction `court_order`, applied after all the others. The court wants the full amount whenever the remaining pay covers it; if it does not, take all that remains.",
+  "why": "A court order that leaves less than 90.00 has to be taken in full under one rule and reduced under the other."
+}

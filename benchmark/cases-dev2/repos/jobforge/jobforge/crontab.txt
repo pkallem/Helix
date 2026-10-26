@@ -1,0 +1,10 @@
+# hour  task
+
+# mail
+6       jobforge.tasks:send_digest
+
+# housekeeping
+0       jobforge.tasks:rotate_log
+
+# monitoring
+12      jobforge.tasks:heartbeat

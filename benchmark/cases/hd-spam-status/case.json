@@ -1,0 +1,12 @@
+{
+  "id": "hd-spam-status",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Mark tickets as spam",
+  "task_a": "Add a ticket status `spam` and a chat command `spam <ticket id>` that sets it and replies `#<id> is spam`.",
+  "title_b": "Ticket board",
+  "task_b": "Add helpdesk/board.py with `board(conn)`: a dict from column heading to the list of ticket titles in it, oldest first. The columns are `To do` (open), `Blocked` (waiting) and `Done` (closed), and all three are present even when empty. Every ticket has to be somewhere on the board.",
+  "why": "B maps each known status to a column; A adds a status that has none."
+}

@@ -1,0 +1,62 @@
+diff --git a/tests/test_tables.py b/tests/test_tables.py
+index 249fb82..54928db 100644
+--- a/tests/test_tables.py
++++ b/tests/test_tables.py
+@@ -17,7 +17,7 @@ def test_tables_list(db):
+     db.table('table1').insert({'a': 1})
+     db.table('table2').insert({'a': 1})
+ 
+-    assert db.tables() == {'_default', 'table1', 'table2'}
++    assert db.tables() == ['_default', 'table1', 'table2']
+ 
+ 
+ def test_one_table(db):
+diff --git a/tests/test_tinydb.py b/tests/test_tinydb.py
+index d5fea18..e5ac182 100644
+--- a/tests/test_tinydb.py
++++ b/tests/test_tinydb.py
+@@ -831,14 +831,14 @@ def test_drop_table():
+     table_name = 'some-other-table'
+     db = TinyDB(storage=MemoryStorage)
+     db.table(table_name).insert({'a': 1})
+-    assert {table_name} == db.tables()
++    assert [table_name] == db.tables()
+ 
+     db.drop_table(table_name)
+-    assert set() == db.tables()
++    assert [] == db.tables()
+     assert table_name not in db._tables
+ 
+     db.drop_table('non-existent-table-name')
+-    assert set() == db.tables()
++    assert [] == db.tables()
+ 
+ 
+ def test_empty_write(tmpdir):
+diff --git a/tinydb/database.py b/tinydb/database.py
+index 0cd2b7e..199fa83 100644
+--- a/tinydb/database.py
++++ b/tinydb/database.py
+@@ -132,11 +132,11 @@ class TinyDB(TableBase):
+ 
+         return table
+ 
+-    def tables(self) -> set[str]:
++    def tables(self) -> list[str]:
+         """
+         Get the names of all tables in the database.
+ 
+-        :returns: a set of table names
++        :returns: a sorted list of table names
+         """
+ 
+         # TinyDB stores data as a dict of tables like this:
+@@ -158,7 +158,7 @@ class TinyDB(TableBase):
+         # so we need to consider this case to and return an empty set in this
+         # case.
+ 
+-        return set(self.storage.read() or {})
++        return sorted(self.storage.read() or {})
+ 
+     def drop_tables(self) -> None:
+         """

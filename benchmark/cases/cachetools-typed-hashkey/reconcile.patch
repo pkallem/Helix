@@ -1,0 +1,18 @@
+diff --git a/src/cachetools/forget.py b/src/cachetools/forget.py
+index efab7a3..a646c4f 100644
+--- a/src/cachetools/forget.py
++++ b/src/cachetools/forget.py
+@@ -1,9 +1,12 @@
+ """Dropping cached calls by their arguments."""
+ 
++from .keys import hashkey
++
+ 
+ def forget(cache, *args):
+     """Remove every cached call that started with `args`; return how many there were."""
+-    stale = [key for key in cache if key[: len(args)] == args]
++    prefix = hashkey(*args)
++    stale = [key for key in cache if key[: len(prefix)] == prefix]
+     for key in stale:
+         del cache[key]
+     return len(stale)

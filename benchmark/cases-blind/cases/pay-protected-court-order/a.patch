@@ -1,0 +1,22 @@
+diff --git a/payrun/engine.py b/payrun/engine.py
+index 9aed212..5933df8 100644
+--- a/payrun/engine.py
++++ b/payrun/engine.py
+@@ -6,6 +6,8 @@ from .deductions import RULES
+ from .model import Employee, Pay
+ from .money import money
+ 
++PROTECTED = Decimal("90.00")  # net pay per week that deductions cannot touch
++
+ 
+ def run(employee: Employee, hours) -> Pay:
+     """The pay of one employee for one week."""
+@@ -13,7 +15,7 @@ def run(employee: Employee, hours) -> Pay:
+     pay = Pay(employee, hours, gross=money(employee.rate * hours))
+ 
+     for name, rule in RULES.items():
+-        amount = money(rule(pay))
++        amount = min(money(rule(pay)), max(pay.net - PROTECTED, Decimal(0)))
+         if amount:
+             pay.taken[name] = amount
+ 

@@ -1,0 +1,229 @@
+{
+ "drawn": "2026-12-27T02:45:16",
+ "seed": 1,
+ "per_project": 2,
+ "rule": "Draws the 20 merges of study W6 once. Rule: docs/RESEARCH_AGENDA.md, W6. The merges of the W5 sample, sorted by project and commit, are shuffled with seed 1 and taken in that order; a merge is passed over if its project already has 2. They are named P01 to P20 in the order drawn. Twins are written for P01 to P10, so that nobody chooses them. The file is written once and never replaced; a merge that cannot be used is counted, not replaced.",
+ "drawn_from_sha256": "dca882f6db17a79805cda7344fb112d6234741bf72be0067fe3e044959454d44",
+ "merges": [
+  {
+   "id": "P01",
+   "twin": true,
+   "project": "more-itertools",
+   "sha": "ceafee8ce96f4bc1eb74c528bc247c91d648a0bb",
+   "base": "4aeb4338ae1407d8da9723e86da99efeb446f719",
+   "a": "00383df5e6e3059501efee0fec8a51b13031dd4e",
+   "b": "9971bedb2db953e9d682892c1964f2d42cc30c82",
+   "merged_tree": "ebfc4ad684494beadff1fc5a682304cce1d8df02",
+   "date": "2026-11-10"
+  },
+  {
+   "id": "P02",
+   "twin": true,
+   "project": "identify",
+   "sha": "751a08f4c2436faf99e46d8195e818c662c7626e",
+   "base": "5d96f711ba999d0f5450a7275e5f8c8610455030",
+   "a": "76c2936c6fe026c14f276ea3ca52a0d40fe881e0",
+   "b": "d4663b331d5af6ec352406a9dfb221493c49e54c",
+   "merged_tree": "cb06115cecb40ae4fbdd795d36787e23b893660b",
+   "date": "2022-02-01"
+  },
+  {
+   "id": "P03",
+   "twin": true,
+   "project": "pygments",
+   "sha": "0474bbc1eb2b1bf73b10ce34a07fa5baacb7db2d",
+   "base": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "a": "b97e2be30fceb27a025fc9e2a0185df362fd93ae",
+   "b": "5ee37194afdf8bc7dbc5573345561409fba26748",
+   "merged_tree": "8f2cd3fe0bdd6462e6b87c998172e8f86bc20eb9",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "P04",
+   "twin": true,
+   "project": "more-itertools",
+   "sha": "b2f3aff7633057d234ec9186c18a53f4df306d08",
+   "base": "9ed3dbb0ae527230cd156d91d0af305478558fba",
+   "a": "4ebeea3e569388911a0bec740092f3cf996d79f3",
+   "b": "def2dabea858b6ecb84ee0c52e6e07929f2c409c",
+   "merged_tree": "09f0a4e8a7acc5b4187fc39ca7f12ac645d7cadd",
+   "date": "2026-09-14"
+  },
+  {
+   "id": "P05",
+   "twin": true,
+   "project": "alembic",
+   "sha": "7b9d377b4b9acbe8cd78d48c5bd3f0f16d40331e",
+   "base": "02d72c21d97c0f62b43d4856b60767524f17a00f",
+   "a": "0ab90276fc583d52e31e95d3f59b4b6c00ec39ee",
+   "b": "2ddef1e4bd1b97f091038b782ee1de5fce0b1385",
+   "merged_tree": "94371846fdcfa2f939786353d1ec6921195d4706",
+   "date": "2026-04-24"
+  },
+  {
+   "id": "P06",
+   "twin": true,
+   "project": "click",
+   "sha": "00f257bb8e714064bea16425007543bbc0800445",
+   "base": "08a7bc6d2a2af02268b09b3b5fd8079546c81c03",
+   "a": "b47c0529e99129d4785fecc2cb39a8ec8b4aa5f8",
+   "b": "fc518e41218b447e875fe27244ae692c269bcb77",
+   "merged_tree": "f4b2e4e1aa784e463cab95c486bb20c4ba434436",
+   "date": "2026-08-31"
+  },
+  {
+   "id": "P07",
+   "twin": true,
+   "project": "identify",
+   "sha": "c7022f757316691dfd74ee8917717c43de3dd05e",
+   "base": "67db71ab78960df11616ac610680f3295c4e9db2",
+   "a": "2337b73030112f555653e1916cfb5760aa621f84",
+   "b": "edf40beeca4d33681096f0e3005c028acca5f75e",
+   "merged_tree": "e27bd913239fe0be76aa638855da48a13b3f8f93",
+   "date": "2023-04-25"
+  },
+  {
+   "id": "P08",
+   "twin": true,
+   "project": "alembic",
+   "sha": "f1ae53ebc6c490c2dcfa9ac1e79d6cfa629a1f47",
+   "base": "d881db066678a032583f4f055236f9060d16c73f",
+   "a": "7b54f1cf25e36040c6b8fc270750f2cdc80b0e3a",
+   "b": "762b2d2b11a24a37ce87820c265d42701683544b",
+   "merged_tree": "2c0e163116be326caaaf39462782cf2a17d582a5",
+   "date": "2025-02-12"
+  },
+  {
+   "id": "P09",
+   "twin": true,
+   "project": "authlib",
+   "sha": "787f3b42c9f27ceac960d6b003edb10f74c60a25",
+   "base": "d42f8482bb59eccbc992efc66964ec3ce21f2818",
+   "a": "17c331935d4573f4fedf572c257b06807a4c1939",
+   "b": "e3bd41cb29dcfee434453b135ffb487884baeedf",
+   "merged_tree": "c7c9273750bc40b6991b0cb726e82bcafd2c7bea",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "P10",
+   "twin": true,
+   "project": "rich",
+   "sha": "4de139ef0ec2581a6e1fe045949a86c183b734ac",
+   "base": "d43db994181f91cfa996f2f3df3b557ba87494e4",
+   "a": "2ffd9d69763ed09269214c8ffe2fe435581febd8",
+   "b": "dab648cc486025c8613fd5dd5761b67ac188dc35",
+   "merged_tree": "3dfd1166384b5895484d5911d733f1e8d15dfd76",
+   "date": "2025-03-30"
+  },
+  {
+   "id": "P11",
+   "twin": false,
+   "project": "jinja2",
+   "sha": "36b601f24b30a91fe2fdc857116382bcb7655466",
+   "base": "bf251517c1da7f543ec226906e5a412dcb3003ea",
+   "a": "ae53ea5350c5dd622c7e4b85f8aca5dedc5af7a7",
+   "b": "3fadee01b712580d811bdd2cb06cd8a1b5ee0821",
+   "merged_tree": "00e6017484912d679af5d5641984fa5566b71b7d",
+   "date": "2022-12-29"
+  },
+  {
+   "id": "P12",
+   "twin": false,
+   "project": "rich",
+   "sha": "9e3933fec2cec29b56d93b43dd9e8fc231dd3d16",
+   "base": "2eb5cbfd46b41617a4b3a906955bcda17d88fb75",
+   "a": "f14920de99cd5a92f1657c3603739ebb57e1ac4e",
+   "b": "4d32ac689ccb528b106a003c554bf350dc9073cf",
+   "merged_tree": "2762a00603f7876c90b7aa6c1b9a4dd980468556",
+   "date": "2024-07-01"
+  },
+  {
+   "id": "P13",
+   "twin": false,
+   "project": "werkzeug",
+   "sha": "e543df40bf90efe46a82ca23cc747799200b36f8",
+   "base": "86e11c29e44726dae524cd9db11549b3b1ad681d",
+   "a": "54bb70e6cf15e7b90eecc8e479261d45a62fe883",
+   "b": "4abfbd553cdeb6d4e6fa693340d52b13c884079f",
+   "merged_tree": "697bc8c67924147a743befe76fc43917a537111f",
+   "date": "2026-02-05"
+  },
+  {
+   "id": "P14",
+   "twin": false,
+   "project": "tabulate",
+   "sha": "569fc990e971bf585536ee4fa1de584e0a846d23",
+   "base": "3f0757e117ed2ca1171bbf84b61793f353d67282",
+   "a": "c0d30f15e281a8fd04eff44b53963acbfab993e2",
+   "b": "1309bdc2f81b5569824f106176ea28c52eec0ef1",
+   "merged_tree": "ac296a335f8e9424be522e140fe3fe402f940ae3",
+   "date": "2022-10-06"
+  },
+  {
+   "id": "P15",
+   "twin": false,
+   "project": "pygments",
+   "sha": "198b442d1faa48d957c2847e4c218a1494f79ade",
+   "base": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "a": "091b1c72cdc555ae35b6b88e31715afa2ce8d061",
+   "b": "091d6840e105ef5858f631147e6a387013b7139b",
+   "merged_tree": "3af47ec685aebfcd4e00342e403874bbea761ddf",
+   "date": "2026-12-26"
+  },
+  {
+   "id": "P16",
+   "twin": false,
+   "project": "authlib",
+   "sha": "c85c7f2b02faf2667f62b27aa60df042dbc9b4ab",
+   "base": "5eb4a860600ea2f3acc1a2a9c3e621a430da9d0f",
+   "a": "a3b2adda43b4452ba9f384d224f95848974b4eb4",
+   "b": "f2578eaa198aedbaaaf3bb00eccc451e15e45e3a",
+   "merged_tree": "467ff3ce64de04a33ea7bfd1a4345b766339d36f",
+   "date": "2026-05-06"
+  },
+  {
+   "id": "P17",
+   "twin": false,
+   "project": "click",
+   "sha": "5f86603a84e12bdec1584c15c9f982740e613c45",
+   "base": "309ce9178707e1efaf994f191d062edbdffd5ce6",
+   "a": "413f76f37dcdb2c475a800870d3f8c1c623238d6",
+   "b": "34723d12b1e5abe1459813ce0596535da53b55d8",
+   "merged_tree": "d1ed59d09082175edc5123aaeaae262dac1baa4d",
+   "date": "2025-10-02"
+  },
+  {
+   "id": "P18",
+   "twin": false,
+   "project": "tabulate",
+   "sha": "6dd44cac86b41b1c45b6b2640546b9b842b4ab7b",
+   "base": "95ae5eb61ef969749e904c90ab429003238d6212",
+   "a": "8a269938678629b70cec4116701c4270da017979",
+   "b": "a37d34af8ea72a6b3a5afb18862fe2dedb391690",
+   "merged_tree": "7b452c138741f8f6736df0e2fcbda3a75ede7228",
+   "date": "2024-09-26"
+  },
+  {
+   "id": "P19",
+   "twin": false,
+   "project": "wrapt",
+   "sha": "e9d491c7c8b31747e9dc280f48783d69d9ac2904",
+   "base": "cf102c205da815bcdecc0d193b38569f24e7fe2b",
+   "a": "0d6c935bac4fe9c4b3ca2a0f696950024b8b07bc",
+   "b": "5158128564f942fbb9400a6d2b47f2743cf255e9",
+   "merged_tree": "053bd2c659f5567d07bfc472dce25693fd504028",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "P20",
+   "twin": false,
+   "project": "pluggy",
+   "sha": "ebeb2f2e7865369e48d953c3dff1789d448f104e",
+   "base": "29912d77ba24aa4ddfb3d9ff1e9d8a4a783e56b6",
+   "a": "3a28b4d7a6d07ff3b3263ac2909be804323f578c",
+   "b": "13b3661080cd3f6dcae1dedbceac6814b740c6dc",
+   "merged_tree": "95c87bd91947d5fcb11c46b46bdd8fb8086fa108",
+   "date": "2024-01-24"
+  }
+ ]
+}

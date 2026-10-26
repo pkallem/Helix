@@ -1,0 +1,1 @@
+{"case": "quill-implied-product", "fingerprint": "ae6488a7990c5165", "condition": "helix_lean", "seed": 2, "model": "claude-haiku-5-5", "effort": "low", "base": "4f936a5f8cfa66a65e144f3bb21d2a0e7a91f3a4", "states": {"a": "failed", "b": "failed"}, "patches": {"last_a": "", "last_b": "", "final": ""}}

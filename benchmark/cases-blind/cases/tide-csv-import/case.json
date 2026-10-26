@@ -1,0 +1,12 @@
+{
+  "id": "tide-csv-import",
+  "repo": "tidewatch",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Refuse times without an offset",
+  "task_a": "A driver passed local times without an offset and we could not tell afterwards what they meant. `record` should raise ValueError for a naive datetime and write nothing.",
+  "title_b": "Import CSV files",
+  "task_b": "Older gauges give us CSV files with the columns station, time and level. Add tidewatch/importer.py with `import_csv(source, path)`, which appends the rows of the file `source` to the log at `path` and returns how many there were. Times in these files look like `2024-11-03 06:10` and are in UTC.",
+  "why": "The import attaches UTC to the times it parses before it calls record(), so the new check never triggers."
+}

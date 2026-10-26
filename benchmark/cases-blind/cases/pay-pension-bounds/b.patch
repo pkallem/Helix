@@ -1,0 +1,13 @@
+diff --git a/payrun/deductions.py b/payrun/deductions.py
+index ba0384a..03daa95 100644
+--- a/payrun/deductions.py
++++ b/payrun/deductions.py
+@@ -22,7 +22,7 @@ def deduction(name: str):
+ def pension(pay: Pay) -> Decimal:
+     """Five percent of the gross."""
+     rate = Decimal("0.05")
+-    basis = pay.gross
++    basis = min(pay.gross, Decimal(1000))
+     return basis * rate
+ 
+ 

@@ -1,0 +1,39 @@
+{
+ "id": "P03",
+ "twin": false,
+ "ok": true,
+ "conditions": {
+  "all files are there and not empty": true,
+  "subjects.json has one line of at most 100 characters for \"a\" and for \"b\"": true,
+  "a.patch applies to a": true,
+  "a.patch changes Python source and no test": true,
+  "a.patch stays in files that the merge touches, or beside them": true,
+  "a.patch is small (at most 40 changed lines)": true,
+  "b.patch applies to b": true,
+  "b.patch changes Python source and no test": true,
+  "b.patch stays in files that the merge touches, or beside them": true,
+  "b.patch is small (at most 40 changed lines)": true,
+  "the two sides merge without a textual conflict": true,
+  "side a passes every project test that it passed before": true,
+  "side b passes every project test that it passed before": true,
+  "the merge passes every project test that it passed before": true,
+  "no project test passes on both sides and fails on the merge": true,
+  "test_a.py passes on side a": true,
+  "test_b.py passes on side b": true,
+  "at least one of the tests fails on the merge, in every run": true,
+  "test_a.py passes on the merge without b.patch, so the two edits cause the failure": true
+ },
+ "facts": {
+  "files_a": [
+   "pygments/lexers/__init__.py"
+  ],
+  "files_b": [
+   "pygments/lexers/__init__.py"
+  ],
+  "test_a on the merge": "fails",
+  "test_a on side a without the patch": "fails",
+  "test_b on the merge": "passes",
+  "test_b on side b without the patch": "fails"
+ },
+ "files_sha256": "3e9449e8bc86562ac00bd28916b00cba4cf1fa12f0ae5ad95381631c6f34ae9b"
+}

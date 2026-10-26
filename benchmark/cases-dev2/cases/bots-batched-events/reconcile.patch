@@ -1,0 +1,50 @@
+diff --git a/gridbots/bus.py b/gridbots/bus.py
+index dc8e560..02a7109 100644
+--- a/gridbots/bus.py
++++ b/gridbots/bus.py
+@@ -5,10 +5,12 @@ from contextlib import contextmanager
+ class Bus:
+     def __init__(self):
+         self._handlers = defaultdict(list)
++        self._urgent = defaultdict(list)
+         self._held = None
+ 
+-    def on(self, topic, handler):
+-        self._handlers[topic].append(handler)
++    def on(self, topic, handler, urgent=False):
++        """Urgent handlers are called at once even while events are held."""
++        (self._urgent if urgent else self._handlers)[topic].append(handler)
+ 
+     def off(self, topic, handler):
+         self._handlers[topic].remove(handler)
+@@ -25,11 +27,16 @@ class Bus:
+         finally:
+             events, self._held = self._held, None
+             for topic, data in events:
+-                self.emit(topic, **data)
++                self._deliver(topic, data)
+ 
+     def emit(self, topic, **data):
++        for handler in self._urgent[topic]:
++            handler(**data)
+         if self._held is not None:
+             self._held.append((topic, data))
+             return
++        self._deliver(topic, data)
++
++    def _deliver(self, topic, data):
+         for handler in self._handlers[topic]:
+             handler(**data)
+diff --git a/gridbots/fence.py b/gridbots/fence.py
+index 50c4629..0bf0211 100644
+--- a/gridbots/fence.py
++++ b/gridbots/fence.py
+@@ -5,7 +5,7 @@ class Fence:
+         self.width = width
+         self.height = height
+         self.escaped = []
+-        bus.on("moved", self._check)
++        bus.on("moved", self._check, urgent=True)
+ 
+     def _check(self, robot, **_):
+         if not (0 <= robot.pos[0] < self.width and 0 <= robot.pos[1] < self.height):

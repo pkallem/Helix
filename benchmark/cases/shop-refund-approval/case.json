@@ -1,0 +1,12 @@
+{
+  "id": "shop-refund-approval",
+  "repo": "shopkit",
+  "category": "contradictory_rules",
+  "label": "joint",
+  "split": "heldout",
+  "title_a": "Large refunds need approval",
+  "task_a": "Finance wants a second pair of eyes on big refunds. In shopkit/refunds.py, `refund()` for more than 100 dollars must not pay out: record it with status 'pending' and return it like that. Add `approve_refund(conn, refund_id)` which marks a pending refund as 'paid'. Refunds of 100 dollars or less are paid straight away as today.",
+  "title_b": "Refund late orders automatically",
+  "task_b": "Add shopkit/late.py with `refund_late_orders(conn, now)`. Every order with status 'open' or 'shipped' that was created more than 14 days before `now` gets refunded in full and its status set to 'closed'. Return the list of order ids whose money has gone back to the customer. An order may only be closed once the customer has the money.",
+  "why": "The automatic job closes and reports every order it calls refund() for; under A's rule large ones have only been recorded as pending."
+}

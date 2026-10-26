@@ -1,0 +1,12 @@
+{
+  "id": "toolz-get-in-dotted",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Dotted paths in get_in",
+  "task_a": "Allow `get_in` to take a dotted string as its path: `get_in('a.b', d)` is the same as `get_in(['a', 'b'], d)`. Lists work as before.",
+  "title_b": "pluck_in for nested records",
+  "task_b": "Add toolz/sandbox/records.py with `pluck_in(keys, seqs, default=None)`: like `pluck`, but follows a path of keys into each record, as `get_in` does. Our records are messy (the same field can be a dict in one record and a plain string or None in the next); any record where the path does not lead anywhere yields the default. Return an iterator.",
+  "why": "A adds a new kind of path and leaves lists and the default alone."
+}

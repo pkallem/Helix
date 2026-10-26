@@ -1,0 +1,4 @@
+{
+  "a": "Include the existing comment in the remove_table_comment diff",
+  "b": "Add describe_diffs() to summarize autogenerate diffs"
+}

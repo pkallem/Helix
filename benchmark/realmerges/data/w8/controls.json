@@ -1,0 +1,194 @@
+[
+ {
+  "control": "pygments",
+  "project": "pygments",
+  "sha": "c9389509d612bc95f0cf4081ecc2da0943bc3909",
+  "date": "2026-12-26",
+  "packages of": {
+   "today": [
+    6461,
+    6463,
+    ""
+   ]
+  },
+  "used": "today",
+  "interpreter": "3.12",
+  "pass on the recorded merge": 6461,
+  "on the automatic merge": {
+   "passes": 6460,
+   "fails": 1
+  },
+  "run ended early": "",
+  "found": [
+   {
+    "test": "tests/test_firstchar.py::test_prebuilt_data_is_up_to_date",
+    "confirmed": true,
+    "problems": [],
+    "states": {
+     "recorded": {
+      "state": "passes"
+     },
+     "automatic": {
+      "state": "fails",
+      "type": "AssertionError",
+      "message": "run \"tox -e firstchars\" to update the first characters of ['hare.py']\nassert not ['hare.py']",
+      "line": 362,
+      "file": "tests/test_firstchar.py",
+      "where": "tests/test_firstchar.py"
+     },
+     "a": {
+      "state": "passes"
+     },
+     "b": {
+      "state": "inapplicable",
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '/private/var/folders/m6/0pf0pj7d315_11hhn2jdz3_40000gn/T/helix-verify-pzgt01ik/box-1/tree/scripts/gen_firstchars.py'",
+      "line": 354,
+      "file": "tests/test_firstchar.py",
+      "where": "<frozen importlib._bootstrap_external>",
+      "no file": "scripts/gen_firstchars.py"
+     }
+    }
+   }
+  ],
+  "functions that fail": 1,
+  "confirmed": true
+ },
+ {
+  "control": "pygments",
+  "project": "pygments",
+  "sha": "2d639d543945b8cdc74f4646e92a8ce2a047a8ee",
+  "date": "2026-12-26",
+  "packages of": {
+   "today": [
+    6494,
+    6496,
+    ""
+   ]
+  },
+  "used": "today",
+  "interpreter": "3.12",
+  "pass on the recorded merge": 6494,
+  "on the automatic merge": {
+   "passes": 6493,
+   "fails": 1
+  },
+  "run ended early": "",
+  "found": [
+   {
+    "test": "tests/test_firstchar.py::test_prebuilt_data_is_up_to_date",
+    "confirmed": true,
+    "problems": [],
+    "states": {
+     "recorded": {
+      "state": "passes"
+     },
+     "automatic": {
+      "state": "fails",
+      "type": "AssertionError",
+      "message": "run \"tox -e firstchars\" to update the first characters of ['make.py']\nassert not ['make.py']",
+      "line": 362,
+      "file": "tests/test_firstchar.py",
+      "where": "tests/test_firstchar.py"
+     },
+     "a": {
+      "state": "passes"
+     },
+     "b": {
+      "state": "inapplicable",
+      "type": "FileNotFoundError",
+      "message": "[Errno 2] No such file or directory: '/private/var/folders/m6/0pf0pj7d315_11hhn2jdz3_40000gn/T/helix-verify-utk34pen/box-1/tree/scripts/gen_firstchars.py'",
+      "line": 354,
+      "file": "tests/test_firstchar.py",
+      "where": "<frozen importlib._bootstrap_external>",
+      "no file": "scripts/gen_firstchars.py"
+     }
+    }
+   }
+  ],
+  "functions that fail": 1,
+  "confirmed": true
+ },
+ {
+  "control": "tabulate",
+  "project": "tabulate",
+  "sha": "55a9c0a73c8dee8fd01a6ebb0cf522d2f52d2b9a",
+  "date": "2022-06-22",
+  "packages of": {
+   "2022-06-22": [
+    211,
+    211,
+    ""
+   ]
+  },
+  "used": "2022-06-22",
+  "interpreter": "3.10",
+  "pass on the recorded merge": 211,
+  "on the automatic merge": {
+   "passes": 210,
+   "fails": 1
+  },
+  "run ended early": "",
+  "found": [
+   {
+    "test": "test/test_textwrapper.py::test_header_like_a_boolean",
+    "confirmed": true,
+    "problems": [],
+    "states": {
+     "recorded": {
+      "state": "passes"
+     },
+     "automatic": {
+      "state": "fails",
+      "type": "AttributeError",
+      "message": "'bool' object has no attribute 'expandtabs'",
+      "line": 210,
+      "file": "test/test_textwrapper.py",
+      "where": "outside"
+     },
+     "a": {
+      "state": "passes"
+     },
+     "b": {
+      "state": "inapplicable",
+      "type": "TypeError",
+      "message": "tabulate() got an unexpected keyword argument 'maxheadercolwidths'",
+      "line": 210,
+      "file": "test/test_textwrapper.py",
+      "where": "test/test_textwrapper.py"
+     }
+    }
+   }
+  ],
+  "functions that fail": 1,
+  "confirmed": true
+ },
+ {
+  "control": "flask",
+  "project": "flask",
+  "sha": "c6e3fc8072cc33b5f2c67ddbb723e71f67c5e9a7",
+  "date": "2022-05-31",
+  "packages of": {
+   "today": [
+    0,
+    0,
+    "no report"
+   ],
+   "2022-05-31": [
+    475,
+    475,
+    ""
+   ]
+  },
+  "used": "2022-05-31",
+  "interpreter": "3.10",
+  "pass on the recorded merge": 475,
+  "on the automatic merge": {
+   "passes": 475
+  },
+  "run ended early": "",
+  "found": [],
+  "functions that fail": 0,
+  "confirmed": false
+ }
+]

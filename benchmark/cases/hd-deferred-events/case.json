@@ -1,0 +1,12 @@
+{
+  "id": "hd-deferred-events",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Run event handlers after the command",
+  "task_a": "Slow event handlers make chat commands feel slow. Let `events.publish` only queue the event, and add `events.flush()`, which runs the handlers of all queued events in order. `commands.run` calls flush after it has worked out its reply. `reset` also empties the queue. Update the existing test.",
+  "title_b": "Satisfaction survey when a ticket is closed",
+  "task_b": "After a ticket is closed, mail its requester a short survey. Add helpdesk/survey.py with `install()`, which subscribes to the `ticket.closed` event; the handler sends mail with `mailer.send` to the requester with the subject `How did we do on: <title>?`.",
+  "why": "B expects its handler to have run when set_status returns; A postpones handlers until a flush that only chat commands make."
+}

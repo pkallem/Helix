@@ -1,0 +1,35 @@
+diff --git a/helpdesk/db.py b/helpdesk/db.py
+index 0dcf0cb..200b9ba 100644
+--- a/helpdesk/db.py
++++ b/helpdesk/db.py
+@@ -19,8 +19,20 @@ CREATE TABLE IF NOT EXISTS comments (
+ """
+ 
+ 
++_open = {}
++
++
+ def connect(path: str = ":memory:") -> sqlite3.Connection:
++    """The connection for this path, opened on first use."""
++    if path in _open:
++        return _open[path]
+     conn = sqlite3.connect(path)
+     conn.row_factory = sqlite3.Row
+     conn.executescript(SCHEMA)
++    _open[path] = conn
+     return conn
++
++
++def close_all() -> None:
++    while _open:
++        _open.popitem()[1].close()
+diff --git a/tests/conftest.py b/tests/conftest.py
+index 3b8f218..1c63316 100644
+--- a/tests/conftest.py
++++ b/tests/conftest.py
+@@ -9,4 +9,4 @@ def conn():
+     mailer.outbox.clear()
+     yield conn
+     events.reset()
+-    conn.close()
++    db.close_all()

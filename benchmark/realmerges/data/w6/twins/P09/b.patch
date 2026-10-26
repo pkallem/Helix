@@ -1,0 +1,24 @@
+diff --git a/authlib/oauth2/rfc7523/assertion.py b/authlib/oauth2/rfc7523/assertion.py
+index e1d443a7..bdb8f4b6 100644
+--- a/authlib/oauth2/rfc7523/assertion.py
++++ b/authlib/oauth2/rfc7523/assertion.py
+@@ -41,8 +41,7 @@ def sign_jwt_bearer_assertion(
+     payload["iat"] = issued_at
+     payload["exp"] = expires_at
+ 
+-    if claims is None:
+-        claims = {}
++    claims = dict(claims) if claims else {}
+     # jti uniquely identifies the JWT and prevents replay attacks (RFC 7523 §3)
+     if "jti" not in claims:
+         claims["jti"] = generate_token(36)
+@@ -74,8 +73,7 @@ def _sign(key, client_id, token_endpoint, alg, claims=None, **kwargs):
+     audience = token_endpoint
+ 
+     # jti is required
+-    if claims is None:
+-        claims = {}
++    claims = dict(claims) if claims else {}
+     if "jti" not in claims:
+         claims["jti"] = generate_token(36)
+ 

@@ -1,0 +1,136 @@
+{
+ "planted/P01": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P02": {
+  "removed": [
+   "not hasattr(identify, 'shebang_variables_from_file')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P03": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P04": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P05": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P06": {
+  "removed": [
+   "not hasattr(cli, 'walk_commands')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P07": {
+  "removed": [
+   "hasattr(identify, 'content_tags_from_filename')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P08": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P09": {
+  "removed": [
+   "hasattr(c, 'assertion_id')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P10": {
+  "removed": [],
+  "left": [
+   "if sys.version_info < (3, 11) or not hasattr(Frame, 'expression')"
+  ]
+ },
+ "planted/P11": {
+  "removed": [
+   "not hasattr(Environment, 'has_template')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P12": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P13": {
+  "removed": [
+   "not hasattr(FileStorage, 'save_rows')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "it fails with the second change alone, line 7: AttributeError"
+  }
+ },
+ "planted/P14": {
+  "removed": [],
+  "left": [
+   "try: tabulate._main()"
+  ]
+ },
+ "planted/P15": {
+  "removed": [
+   "not hasattr(L, 'find_lexer_class_for_mimetype')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "it fails with the first change alone, line 4: AttributeError"
+  }
+ },
+ "planted/P16": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P17": {
+  "removed": [
+   "hasattr(bar, 'skipped')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P18": {
+  "removed": [],
+  "left": []
+ },
+ "planted/P19": {
+  "removed": [
+   "'missing_ok' not in inspect.signature(wrap_function_wrapper).parameters"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ },
+ "planted/P20": {
+  "removed": [
+   "not hasattr(pm, 'record_hookcalls')"
+  ],
+  "left": [],
+  "without guards": {
+   "test_1": "still a witness"
+  }
+ }
+}

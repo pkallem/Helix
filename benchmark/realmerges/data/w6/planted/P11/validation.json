@@ -1,0 +1,39 @@
+{
+ "id": "P11",
+ "twin": false,
+ "ok": true,
+ "conditions": {
+  "all files are there and not empty": true,
+  "subjects.json has one line of at most 100 characters for \"a\" and for \"b\"": true,
+  "a.patch applies to a": true,
+  "a.patch changes Python source and no test": true,
+  "a.patch stays in files that the merge touches, or beside them": true,
+  "a.patch is small (at most 40 changed lines)": true,
+  "b.patch applies to b": true,
+  "b.patch changes Python source and no test": true,
+  "b.patch stays in files that the merge touches, or beside them": true,
+  "b.patch is small (at most 40 changed lines)": true,
+  "the two sides merge without a textual conflict": true,
+  "side a passes every project test that it passed before": true,
+  "side b passes every project test that it passed before": true,
+  "the merge passes every project test that it passed before": true,
+  "no project test passes on both sides and fails on the merge": true,
+  "test_a.py passes on side a": true,
+  "test_b.py passes on side b": true,
+  "at least one of the tests fails on the merge, in every run": true,
+  "test_b.py passes on the merge without a.patch, so the two edits cause the failure": true
+ },
+ "facts": {
+  "files_a": [
+   "src/jinja2/loaders.py"
+  ],
+  "files_b": [
+   "src/jinja2/environment.py"
+  ],
+  "test_a on the merge": "passes",
+  "test_a on side a without the patch": "fails",
+  "test_b on the merge": "fails",
+  "test_b on side b without the patch": "fails"
+ },
+ "files_sha256": "54a78cad274462d7775c1b18e2656c31a44cc3c0af84d770ad3bfa463b7d9bfd"
+}

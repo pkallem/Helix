@@ -1,0 +1,30 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 88b2666..3e861b1 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -927,6 +927,25 @@ class Environment:
+ 
+         return names
+ 
++    def has_template(self, name: str) -> bool:
++        """Check if the loader can find a template, without compiling it if
++        possible. Templates are only loaded if the loader does not support
++        :meth:`list_templates`.
++
++        .. versionadded:: 3.2
++        """
++        try:
++            return name in self.list_templates()
++        except TypeError:
++            pass
++
++        try:
++            self.get_template(name)
++        except TemplateNotFound:
++            return False
++
++        return True
++
+     def handle_exception(self, source: t.Optional[str] = None) -> "te.NoReturn":
+         """Exception handling helper.  This is used internally to either raise
+         rewritten exceptions or return a rendered traceback for the template.

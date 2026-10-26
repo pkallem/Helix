@@ -1,0 +1,12 @@
+{
+  "id": "apiary-queen-search",
+  "repo": "apiary",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Find hives by queen",
+  "task_a": "Queen numbers are written as `B12`, `b 12` or `B-12`, so nobody finds anything. Let `add_hive` store them in capitals without blanks and hyphens, and add `hives_of_queen(db, queen)`, the names of the hives with that number, sorted, however it is written. Create an index for it.",
+  "title_b": "Splitting a hive",
+  "task_b": "In spring we split strong hives. Add `split(db, hive, name)` to hives.py: a new hive in the same yard, with `split_from` set, which returns its id. We breed by line, so the new colony is recorded under the queen number of the hive it came from.",
+  "why": "Queen numbers are written uniformly and indexed, but several hives may still have the same one, as after a split."
+}

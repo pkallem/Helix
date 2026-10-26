@@ -1,0 +1,12 @@
+{
+  "id": "clinic-nurse-cancel",
+  "repo": "clinicq",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Nurses",
+  "task_a": "Add the role `nurse`. Nurses can see patients and book and cancel appointments; they cannot edit patients.",
+  "title_b": "Keep past appointments",
+  "task_b": "Cancelling an appointment that has already begun falsifies our records. `Desk.cancel` should raise ValueError for it, whoever asks. Add an optional argument `now` (default: the current local time) to make this testable. Cancelling an unknown id remains a no-op.",
+  "why": "The role decides who may cancel and the time decides what can be cancelled; nurses are subject to the second rule like everybody else."
+}

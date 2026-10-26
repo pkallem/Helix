@@ -1,0 +1,21 @@
+diff --git a/helpdesk/preview.py b/helpdesk/preview.py
+new file mode 100644
+index 0000000..4678b5e
+--- /dev/null
++++ b/helpdesk/preview.py
+@@ -0,0 +1,15 @@
++"""Trying a change on a copy of the data."""
++
++from . import db
++from .tickets import set_status
++
++
++def preview_close(conn, ticket_ids: list) -> dict:
++    """Tickets per status if these were closed. The real data is not touched."""
++    scratch = db.connect()
++    conn.commit()
++    conn.backup(scratch)
++    for ticket_id in ticket_ids:
++        set_status(scratch, ticket_id, "closed")
++    rows = scratch.execute("SELECT status, COUNT(*) AS n FROM tickets GROUP BY status")
++    return {r["status"]: r["n"] for r in rows}

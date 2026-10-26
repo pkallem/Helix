@@ -1,0 +1,13 @@
+diff --git a/helpdesk/checklist.py b/helpdesk/checklist.py
+index b833ff6..69fb5de 100644
+--- a/helpdesk/checklist.py
++++ b/helpdesk/checklist.py
+@@ -7,7 +7,7 @@ def open_checklist(conn, title: str, requester: str, rooms: list) -> list:
+     """Create a ticket per room and return their ids."""
+     ids = []
+     for room in rooms:
+-        ticket_id = create_ticket(conn, title, requester)
++        ticket_id = create_ticket(conn, f"{title} ({room})", requester)
+         add_comment(conn, ticket_id, requester, room)
+         ids.append(ticket_id)
+     return ids

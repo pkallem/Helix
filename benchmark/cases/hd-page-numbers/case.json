@@ -1,0 +1,12 @@
+{
+  "id": "hd-page-numbers",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Number pages from 1",
+  "task_a": "`list_tickets` calls its first page 0, which confuses everybody. Number pages from 1: `page=1` is the first page and the default, and a page below 1 raises ValueError.",
+  "title_b": "Export tickets as CSV",
+  "task_b": "Add helpdesk/export.py with `export_csv(conn) -> str`: a header line `id,title,status` followed by one line for every ticket, oldest first. Read the tickets through `list_tickets` a page at a time so that a large table is not loaded in one query.",
+  "why": "B walks the pages from 0; after A the first page is 1 and page 0 is an error."
+}

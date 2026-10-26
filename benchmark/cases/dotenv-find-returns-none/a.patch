@@ -1,0 +1,83 @@
+diff --git a/src/dotenv/main.py b/src/dotenv/main.py
+index 97f04e3..705880c 100644
+--- a/src/dotenv/main.py
++++ b/src/dotenv/main.py
+@@ -380,14 +380,14 @@ def find_dotenv(
+     filename: str = ".env",
+     raise_error_if_not_found: bool = False,
+     usecwd: bool = False,
+-) -> str:
++) -> Optional[str]:
+     """
+     Search in increasingly higher folders for the given file
+ 
+     A leading `~` in `filename` is expanded to the user's home directory, and
+     an absolute `filename` is returned as is if it exists.
+ 
+-    Returns path to the file if found, or an empty string otherwise
++    Returns path to the file if found, or None otherwise
+     """
+     filename = os.path.expanduser(filename)
+ 
+@@ -428,7 +428,7 @@ def find_dotenv(
+     if raise_error_if_not_found:
+         raise IOError("File not found")
+ 
+-    return ""
++    return None
+ 
+ 
+ def load_dotenv(
+diff --git a/tests/test_is_interactive.py b/tests/test_is_interactive.py
+index 1c07347..8790975 100644
+--- a/tests/test_is_interactive.py
++++ b/tests/test_is_interactive.py
+@@ -108,7 +108,7 @@ class TestIsInteractive:
+         # Since _is_interactive() returns False, find_dotenv should not find anything
+         # without usecwd=True
+         result = find_dotenv()
+-        assert result == ""
++        assert result is None
+ 
+     def test_is_interactive_main_without_file(self, tmp_path, monkeypatch):
+         """Test that _is_interactive returns True when __main__ has no __file__ attribute."""
+@@ -142,7 +142,7 @@ class TestIsInteractive:
+         # Since _is_interactive() returns False, find_dotenv should not find anything
+         # without usecwd=True
+         result = find_dotenv()
+-        assert result == ""
++        assert result is None
+ 
+     def test_is_interactive_precedence_ps1_over_main(self, tmp_path, monkeypatch):
+         """Test that ps1/ps2 attributes take precedence over __main__ module check."""
+@@ -196,7 +196,7 @@ class TestIsInteractive:
+         # __file__ = None should still be considered non-interactive
+         # and with no debugger, find_dotenv should not search from cwd
+         result = find_dotenv()
+-        assert result == ""
++        assert result is None
+ 
+     def test_is_interactive_no_ps_attributes_and_normal_execution(
+         self, tmp_path, monkeypatch
+@@ -213,7 +213,7 @@ class TestIsInteractive:
+         # In normal execution, _is_interactive() should return False
+         # so find_dotenv should not find anything without usecwd=True
+         result = find_dotenv()
+-        assert result == ""
++        assert result is None
+ 
+     def test_is_interactive_with_usecwd_override(self, tmp_path, monkeypatch):
+         """Test that usecwd=True overrides _is_interactive behavior."""
+diff --git a/tests/test_main.py b/tests/test_main.py
+index 573b4cd..259e61a 100644
+--- a/tests/test_main.py
++++ b/tests/test_main.py
+@@ -578,7 +578,7 @@ def test_find_dotenv_no_file_no_raise(tmp_path):
+ 
+     result = dotenv.find_dotenv(usecwd=True)
+ 
+-    assert result == ""
++    assert result is None
+ 
+ 
+ def test_find_dotenv_found(tmp_path):

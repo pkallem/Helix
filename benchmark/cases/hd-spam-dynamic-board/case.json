@@ -1,0 +1,12 @@
+{
+  "id": "hd-spam-dynamic-board",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Mark tickets as spam",
+  "task_a": "Add a ticket status `spam` and a chat command `spam <ticket id>` that sets it and replies `#<id> is spam`.",
+  "title_b": "Ticket board",
+  "task_b": "Add helpdesk/board.py with `board(conn)`: a dict with one entry for every ticket status, in the order of STATUSES, holding the list of ticket titles with that status, oldest first.",
+  "why": "B derives its columns from STATUSES, so the status A adds gets one."
+}

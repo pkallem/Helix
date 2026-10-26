@@ -1,0 +1,24 @@
+diff --git a/src/werkzeug/datastructures/file_storage.py b/src/werkzeug/datastructures/file_storage.py
+index 3a17f512..fe9bf95e 100644
+--- a/src/werkzeug/datastructures/file_storage.py
++++ b/src/werkzeug/datastructures/file_storage.py
+@@ -115,6 +115,9 @@ class FileStorage:
+         :param buffer_size: Passed as the ``length`` parameter of
+             :func:`shutil.copyfileobj`.
+ 
++        .. versionchanged:: 3.2
++            The whole file is saved if part of it was read before.
++
+         .. versionchanged:: 1.0
+             Supports :mod:`pathlib`.
+         """
+@@ -129,6 +132,9 @@ class FileStorage:
+             dst = open(dst, "wb")
+             close_dst = True
+ 
++        if self.seekable():
++            self.seek(0)
++
+         try:
+             copyfileobj(self.stream, dst, buffer_size)
+         finally:

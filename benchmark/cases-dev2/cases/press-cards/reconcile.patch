@@ -1,0 +1,30 @@
+diff --git a/pressroom/filters/dates.py b/pressroom/filters/dates.py
+index 72679a1..7b3ce32 100644
+--- a/pressroom/filters/dates.py
++++ b/pressroom/filters/dates.py
+@@ -1,6 +1,2 @@
+-from . import register
+-
+-
+-@register("short")
+-def short(value):
++def short_date(value):
+     return f"{value.day} {value:%b}"
+diff --git a/pressroom/filters/text.py b/pressroom/filters/text.py
+index 9cf2bcf..923e97f 100644
+--- a/pressroom/filters/text.py
++++ b/pressroom/filters/text.py
+@@ -1,8 +1,13 @@
++from datetime import date
++
+ from . import register
++from .dates import short_date
+ 
+ LIMIT = 24
+ 
+ 
+ @register("short")
+ def short(value):
++    if isinstance(value, date):
++        return short_date(value)
+     return value if len(value) <= LIMIT else value[:LIMIT - 1] + "…"

@@ -1,0 +1,43 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 739a0b5..1063d41 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -2,7 +2,7 @@
+ 
+ from __future__ import annotations
+ 
+-from dataclasses import dataclass, field
++from dataclasses import dataclass
+ from datetime import date
+ from decimal import Decimal
+ 
+@@ -11,17 +11,17 @@ class LedgerError(Exception):
+     pass
+ 
+ 
+-@dataclass
++@dataclass(frozen=True)
+ class Line:
+     account: str
+     amount: Decimal
+ 
+ 
+-@dataclass
++@dataclass(frozen=True)
+ class Entry:
+     number: int
+     on: date
+-    lines: list[Line] = field(default_factory=list)
++    lines: tuple[Line, ...] = ()
+     memo: str = ""
+ 
+ 
+@@ -35,7 +35,7 @@ class Book:
+         self.closed_through = day
+ 
+     def post(self, on: date, amounts: dict[str, str], memo: str = "") -> Entry:
+-        lines = [Line(account, Decimal(amount)) for account, amount in amounts.items()]
++        lines = tuple(Line(account, Decimal(amount)) for account, amount in amounts.items())
+         if sum(line.amount for line in lines) != 0:
+             raise LedgerError("entry does not balance")
+ 

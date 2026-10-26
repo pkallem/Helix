@@ -1,0 +1,47 @@
+{
+ "apiary": {
+  "kind": "synthetic",
+  "path": "repos/apiary",
+  "license": "project"
+ },
+ "gridbots": {
+  "kind": "synthetic",
+  "path": "repos/gridbots",
+  "license": "project"
+ },
+ "jobforge": {
+  "kind": "synthetic",
+  "path": "repos/jobforge",
+  "license": "project"
+ },
+ "ledgerline": {
+  "kind": "synthetic",
+  "path": "repos/ledgerline",
+  "license": "project"
+ },
+ "packmule": {
+  "kind": "synthetic",
+  "path": "repos/packmule",
+  "license": "project"
+ },
+ "pressroom": {
+  "kind": "synthetic",
+  "path": "repos/pressroom",
+  "license": "project"
+ },
+ "quillc": {
+  "kind": "synthetic",
+  "path": "repos/quillc",
+  "license": "project"
+ },
+ "racebook": {
+  "kind": "synthetic",
+  "path": "repos/racebook",
+  "license": "project"
+ },
+ "seedbank": {
+  "kind": "synthetic",
+  "path": "repos/seedbank",
+  "license": "project"
+ }
+}

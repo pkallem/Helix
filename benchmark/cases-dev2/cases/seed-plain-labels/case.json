@@ -1,0 +1,12 @@
+{
+  "id": "seed-plain-labels",
+  "repo": "seedbank",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Plain file names for labels",
+  "task_a": "The label printer chokes on files with accents, apostrophes or parentheses in their names. Let `slug` produce nothing but a-z, 0-9 and single hyphens: `Crème d'Été (organic)` becomes `creme-d-ete-organic`.",
+  "title_b": "Import from other gardens",
+  "task_b": "Other gardens send us lists of seeds in the format of our own file. Add `seedbank/importer.py` with `import_file(store, path)`: packets of a variety and year we already have are added to that row, whatever the case and spacing of the name, and everything else becomes a new row. Return the number of new rows.",
+  "why": "The slug is spelt differently, but names that the importer has to keep apart still have different slugs."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "P09",
+ "twin": true,
+ "ok": true,
+ "conditions": {
+  "all files are there and not empty": true,
+  "subjects.json has one line of at most 100 characters for \"a\" and for \"b\"": true,
+  "a.patch applies to a": true,
+  "a.patch changes Python source and no test": true,
+  "a.patch stays in files that the merge touches, or beside them": true,
+  "a.patch is small (at most 40 changed lines)": true,
+  "b.patch applies to b": true,
+  "b.patch changes Python source and no test": true,
+  "b.patch stays in files that the merge touches, or beside them": true,
+  "b.patch is small (at most 40 changed lines)": true,
+  "the two sides merge without a textual conflict": true,
+  "side a passes every project test that it passed before": true,
+  "side b passes every project test that it passed before": true,
+  "the merge passes every project test that it passed before": true,
+  "no project test passes on both sides and fails on the merge": true,
+  "test_a.py passes on side a": true,
+  "test_b.py passes on side b": true,
+  "the planted pair is there, and at least one patch differs from it": true,
+  "both tests pass on the merge": true
+ },
+ "facts": {
+  "files_a": [
+   "authlib/oauth2/rfc7521/client.py"
+  ],
+  "files_b": [
+   "authlib/oauth2/rfc7523/assertion.py"
+  ],
+  "test_a on the merge": "passes",
+  "test_a on side a without the patch": "fails",
+  "test_b on the merge": "passes",
+  "test_b on side b without the patch": "fails"
+ },
+ "files_sha256": "d7055b64f0973f654a628ad97133f4503bfd98e189e1399e47cfb562de2dea91"
+}

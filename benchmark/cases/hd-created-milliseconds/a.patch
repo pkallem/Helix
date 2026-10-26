@@ -1,0 +1,49 @@
+diff --git a/helpdesk/db.py b/helpdesk/db.py
+index 0dcf0cb..19d1cf8 100644
+--- a/helpdesk/db.py
++++ b/helpdesk/db.py
+@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS tickets (
+     status TEXT NOT NULL DEFAULT 'open',
+     assignee TEXT,
+     urgent INTEGER NOT NULL DEFAULT 0,
+-    created REAL NOT NULL
++    created INTEGER NOT NULL
+ );
+ 
+ CREATE TABLE IF NOT EXISTS comments (
+diff --git a/helpdesk/models.py b/helpdesk/models.py
+index ab94669..7945f75 100644
+--- a/helpdesk/models.py
++++ b/helpdesk/models.py
+@@ -11,4 +11,4 @@ class Ticket:
+     status: str = "open"
+     assignee: str | None = None
+     urgent: bool = False
+-    created: float = 0.0
++    created: int = 0  # milliseconds since the epoch
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..517e89b 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -17,7 +17,7 @@ def create_ticket(conn, title: str, requester: str, urgent: bool = False, now: f
+     """Store a new ticket and return its id."""
+     if not title.strip():
+         raise ValueError("a ticket needs a title")
+-    created = time.time() if now is None else now
++    created = round((time.time() if now is None else now) * 1000)
+     cur = conn.execute(
+         "INSERT INTO tickets (title, requester, urgent, created) VALUES (?, ?, ?, ?)",
+         (title.strip(), requester, int(urgent), created),
+diff --git a/tests/test_tickets.py b/tests/test_tickets.py
+index 67fa02c..ff35b9d 100644
+--- a/tests/test_tickets.py
++++ b/tests/test_tickets.py
+@@ -8,7 +8,7 @@ from helpdesk.tickets import (
+ 
+ def test_create_and_get(conn):
+     t = get_ticket(conn, create_ticket(conn, " Printer ", "ann@example.com", now=5))
+-    assert (t.title, t.requester, t.status, t.assignee, t.created) == ("Printer", "ann@example.com", "open", None, 5)
++    assert (t.title, t.requester, t.status, t.assignee, t.created) == ("Printer", "ann@example.com", "open", None, 5000)
+ 
+ 
+ def test_missing_ticket(conn):

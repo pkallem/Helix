@@ -1,0 +1,12 @@
+{
+  "id": "press-missing-slash",
+  "repo": "pressroom",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Forgotten slash in base address",
+  "task_a": "Half of our sites write `base_url` with a slash at the end and half without, and the latter get broken links. Let `read_config` put it right, so that the setting always ends in exactly one slash.",
+  "title_b": "robots.txt",
+  "task_b": "Search engines do not find our sitemap. Add `pressroom/robots.py` with `robots_txt(site)`, which returns the text of robots.txt: `User-agent: *`, `Allow: /` and `Sitemap:` followed by the full address of sitemap.xml, which is next to the front page. One per line, with a newline at the end.",
+  "why": "The setting is normalised to the form that robots.txt relies on."
+}

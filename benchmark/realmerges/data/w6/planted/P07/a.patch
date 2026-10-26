@@ -1,0 +1,20 @@
+diff --git a/identify/identify.py b/identify/identify.py
+index 2bf2125..ee083e2 100644
+--- a/identify/identify.py
++++ b/identify/identify.py
+@@ -105,6 +105,15 @@ def tags_from_filename(path: str) -> set[str]:
+     return ret
+ 
+ 
++def content_tags_from_filename(path: str) -> set[str]:
++    """Return the tags for the content of a file, for example `python`, but
++    not whether the file is text or binary.
++    """
++    tags = tags_from_filename(path)
++    tags -= ENCODING_TAGS
++    return tags
++
++
+ def tags_from_interpreter(interpreter: str) -> set[str]:
+     _, _, interpreter = interpreter.rpartition('/')
+ 

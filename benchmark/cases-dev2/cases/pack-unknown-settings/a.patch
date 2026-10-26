@@ -1,0 +1,23 @@
+diff --git a/packmule/settings.py b/packmule/settings.py
+index bd1abe7..f3b128e 100644
+--- a/packmule/settings.py
++++ b/packmule/settings.py
+@@ -8,9 +8,17 @@ DEFAULTS = {
+ }
+ 
+ 
++class SettingsError(ValueError):
++    pass
++
++
+ def read_settings(path=None):
+     settings = dict(DEFAULTS)
+     if path is not None:
+         with open(path) as f:
+-            settings.update(json.load(f))
++            changes = json.load(f)
++        unknown = sorted(set(changes) - set(DEFAULTS))
++        if unknown:
++            raise SettingsError(f"unknown settings: {', '.join(unknown)}")
++        settings.update(changes)
+     return settings

@@ -1,0 +1,7 @@
+{
+  "sha256": "453d8352d507fd237e3f2d99be081da89d6989c6eef7b8dbccb57ced3e5f2be7",
+  "files": 203,
+  "sealed_at": "2026-12-26T15:45:33",
+  "rule": "Python: h = sha256(); for each file p in sorted(Path.rglob('*')) (pathlib path order): h.update(str(relative path).encode() + b'\\0' + sha256(contents).digest(), raw 32 bytes). Paths containing .cache or __pycache__, and files named .DS_Store or SEAL.json, are excluded.",
+  "note": "Wording of the rule clarified after sealing; the hash and the sealed files are unchanged."
+}

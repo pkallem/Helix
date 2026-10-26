@@ -1,0 +1,19 @@
+diff --git a/helpdesk/checklist.py b/helpdesk/checklist.py
+new file mode 100644
+index 0000000..b833ff6
+--- /dev/null
++++ b/helpdesk/checklist.py
+@@ -0,0 +1,13 @@
++"""One ticket for every room that needs the same check."""
++
++from .tickets import add_comment, create_ticket
++
++
++def open_checklist(conn, title: str, requester: str, rooms: list) -> list:
++    """Create a ticket per room and return their ids."""
++    ids = []
++    for room in rooms:
++        ticket_id = create_ticket(conn, title, requester)
++        add_comment(conn, ticket_id, requester, room)
++        ids.append(ticket_id)
++    return ids

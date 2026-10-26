@@ -1,0 +1,546 @@
+{
+ "projects": {
+  "examined": 227,
+  "admitted": 20,
+  "dropped": {
+   "merges": 80,
+   "license": 8,
+   "eligible": 36,
+   "pure": 35,
+   "metadata": 26,
+   "suite": 19,
+   "size": 3
+  },
+  "suite_reasons": {
+   "suite too slow": 8,
+   "below 90% passing": 4,
+   "no report": 4,
+   "fewer than 20 tests pass": 3
+  }
+ },
+ "merges_examined": 3481,
+ "merges_excluded": {
+  "one side changed no Python source": 807,
+  "parents not diverged": 1983,
+  "textual conflict outside Python files only": 117,
+  "textual conflict": 133,
+  "no single merge base": 4
+ },
+ "eligible": 437,
+ "unusable": {
+  "parent run ended without a report": 34,
+  "fewer than 20 passing tests on a parent": 21,
+  "parent below 90% passing": 1
+ },
+ "classes": {
+  "clean": 366,
+  "unusable": 56,
+  "interference": 12,
+  "flaky": 3
+ },
+ "left_out_merge_equals_a_parent": 1,
+ "usable": {
+  "x": 12,
+  "n": 380,
+  "projects": 20,
+  "rate": 0.031578947368421054,
+  "wilson": [
+   0.018155098692943624,
+   0.05437864730322832
+  ],
+  "exact": [
+   0.016421652006800434,
+   0.05451194518318233
+  ],
+  "mean_of_project_rates": 0.015000000000000003,
+  "cluster_bootstrap": [
+   0.0,
+   0.08970976253298153
+  ]
+ },
+ "strict": {
+  "x": 0,
+  "n": 122,
+  "projects": 10,
+  "rate": 0.0,
+  "wilson": [
+   0.0,
+   0.03052617885588548
+  ],
+  "exact": [
+   0.0,
+   0.029784160061428706
+  ],
+  "mean_of_project_rates": 0.0
+ },
+ "edited_in_merge_commit": {
+  "n": 17,
+  "classes": {
+   "interference": 11,
+   "clean": 6
+  },
+  "recorded_classes": {
+   "clean": 17
+  }
+ },
+ "per_project": {
+  "idna": {
+   "clean": 9
+  },
+  "pluggy": {
+   "clean": 10,
+   "unusable": 3
+  },
+  "pygments": {
+   "interference": 11,
+   "clean": 29
+  },
+  "click": {
+   "clean": 38,
+   "flaky": 2
+  },
+  "jinja2": {
+   "clean": 5
+  },
+  "rich": {
+   "clean": 38,
+   "flaky": 1,
+   "interference": 1
+  },
+  "wrapt": {
+   "clean": 5,
+   "unusable": 3
+  },
+  "zipp": {
+   "unusable": 5,
+   "clean": 1
+  },
+  "importlib-metadata": {
+   "clean": 11,
+   "unusable": 5
+  },
+  "sse-starlette": {
+   "clean": 5,
+   "unusable": 8
+  },
+  "requests-oauthlib": {
+   "clean": 6
+  },
+  "oauthlib": {
+   "clean": 22
+  },
+  "more-itertools": {
+   "clean": 40
+  },
+  "werkzeug": {
+   "clean": 3,
+   "unusable": 11
+  },
+  "alembic": {
+   "clean": 40
+  },
+  "tabulate": {
+   "clean": 28
+  },
+  "flask": {
+   "clean": 1,
+   "unusable": 14
+  },
+  "docker": {
+   "clean": 2,
+   "unusable": 7
+  },
+  "authlib": {
+   "clean": 40
+  },
+  "identify": {
+   "clean": 33
+  }
+ },
+ "wall_seconds": 13658,
+ "suites_run": 1544,
+ "wall_per_merge": 31.3,
+ "false_alarms": {
+  "any finding": {
+   "x": 123,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.33791208791208793,
+   "wilson": [
+    0.291238431520613,
+    0.3879711922154676
+   ],
+   "exact": [
+    0.28944037405875755,
+    0.38904591118191206
+   ],
+   "mean_of_project_rates": 0.2969770393688628,
+   "cluster_bootstrap": [
+    0.19480519480519481,
+    0.5191873589164786
+   ]
+  },
+  "risk >= 0.2 (check)": {
+   "x": 103,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.28296703296703296,
+   "wilson": [
+    0.23914628323761516,
+    0.3313208400700182
+   ],
+   "exact": [
+    0.2372503930065919,
+    0.3322544001448115
+   ],
+   "mean_of_project_rates": 0.2576631461744653,
+   "cluster_bootstrap": [
+    0.14420062695924765,
+    0.4709141274238227
+   ]
+  },
+  "risk >= 0.5 (notify)": {
+   "x": 51,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.1401098901098901,
+   "wilson": [
+    0.10819873426177018,
+    0.17953788793190023
+   ],
+   "exact": [
+    0.10613235787845916,
+    0.1800722295995395
+   ],
+   "mean_of_project_rates": 0.10956104874100862,
+   "cluster_bootstrap": [
+    0.04838709677419355,
+    0.27445652173913043
+   ]
+  },
+  "risk >= 0.6 (escalate)": {
+   "x": 50,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.13736263736263737,
+   "wilson": [
+    0.10576888213825472,
+    0.17653061503399334
+   ],
+   "exact": [
+    0.1037014781005099,
+    0.1770566060468636
+   ],
+   "mean_of_project_rates": 0.10824525926732441,
+   "cluster_bootstrap": [
+    0.04472843450479233,
+    0.27307692307692305
+   ]
+  },
+  "status detected": {
+   "x": 1,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.0027472527472527475,
+   "wilson": [
+    0.00048512228714033684,
+    0.015395248835411848
+   ],
+   "exact": [
+    6.955199868683924e-05,
+    0.01521093570676284
+   ],
+   "mean_of_project_rates": 0.005263157894736842,
+   "cluster_bootstrap": [
+    0.0,
+    0.01056338028169014
+   ]
+  },
+  "file overlap (baseline)": {
+   "x": 192,
+   "n": 364,
+   "projects": 19,
+   "rate": 0.5274725274725275,
+   "wilson": [
+    0.47616590435979766,
+    0.5782053458544261
+   ],
+   "exact": [
+    0.47476706666417046,
+    0.5797276100767872
+   ],
+   "mean_of_project_rates": 0.5169695978870685,
+   "cluster_bootstrap": [
+    0.3949843260188088,
+    0.6857142857142857
+   ]
+  }
+ },
+ "after_reading": {
+  "unread": [],
+  "x": 11,
+  "n": 380,
+  "projects": 20,
+  "rate": 0.02894736842105263,
+  "wilson": [
+   0.0162391914183679,
+   0.051084070004748836
+  ],
+  "exact": [
+   0.014537153524309846,
+   0.05120367510080118
+  ],
+  "mean_of_project_rates": 0.013750000000000002,
+  "cluster_bootstrap": [
+   0.0,
+   0.08776595744680851
+  ],
+  "distinct_causes": 3,
+  "projects_with_one": 1,
+  "per_day": {
+   "pygments 2026-12-26": 11
+  }
+ },
+ "without_top_project": {
+  "left_out": "pygments",
+  "x": 0,
+  "n": 340,
+  "projects": 19,
+  "rate": 0.0,
+  "wilson": [
+   0.0,
+   0.011172180614270203
+  ],
+  "exact": [
+   0.0,
+   0.010791000334582761
+  ],
+  "mean_of_project_rates": 0.0
+ },
+ "span": [
+  "2022-01-29",
+  "2026-12-26"
+ ],
+ "detector_code": [
+  "d83968927cd91a39"
+ ],
+ "detector_crashes": {
+  "AttributeError: 'Call' object has no attribute 'value' (effects.py:499)": 5
+ },
+ "positives": [
+  {
+   "project": "pygments",
+   "sha": "2d639d543945b8cdc74f4646e92a8ce2a047a8ee",
+   "tests": 1,
+   "risk": 0.0,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 364
+  },
+  {
+   "project": "pygments",
+   "sha": "8545beee98bea5d0a1a5664743ec2f5e4ceb163e",
+   "tests": 1,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "820850b6c84164e785540779edf25b18c3d7f0cd",
+   "tests": 1,
+   "risk": 0.0,
+   "file_overlap": 0,
+   "clean_merges_with_higher_or_equal_risk": 364
+  },
+  {
+   "project": "pygments",
+   "sha": "2fc98a9d0ec707e14e628249284c28d3438ed081",
+   "tests": 1,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "c30628704754c6292cf9df6c2580cbd9d965dea9",
+   "tests": 2,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "c9389509d612bc95f0cf4081ecc2da0943bc3909",
+   "tests": 2,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "73537d49f574e8cbac0cb5e68a16bc23549fb07b",
+   "tests": 1,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "2fc53ee718e391ec2db7d0b2602c032cde0ff1fd",
+   "tests": 1,
+   "risk": 0.475,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 58
+  },
+  {
+   "project": "pygments",
+   "sha": "6966a6add0a256af536f512bbaeff5f673b23284",
+   "tests": 1,
+   "risk": 0.0,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 364
+  },
+  {
+   "project": "pygments",
+   "sha": "90f5fd35f356d7ea47a130b1ba17ff66bcda88ec",
+   "tests": 1,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "pygments",
+   "sha": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "tests": 1,
+   "risk": 0.6,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 50
+  },
+  {
+   "project": "rich",
+   "sha": "0bfbec1b63ccda1fd20af7ae79b5eddc474dd780",
+   "tests": 4,
+   "risk": 0.0,
+   "file_overlap": 1,
+   "clean_merges_with_higher_or_equal_risk": 364
+  }
+ ],
+ "other_detector_versions": {
+  "9d78d9ccb9f5efc2": {
+   "disclosure": "Before this version was written, the detector's owner was given two minimal reproductions that came from these merges, without the merges' names. The second one resembles the merge behind the one false 'detected' finding of the first version, so the new scores are not fully blind.",
+   "false_alarms": {
+    "any finding": {
+     "x": 122,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.33152173913043476,
+     "wilson": [
+      0.28538206944939265,
+      0.38114247471235746
+     ],
+     "exact": [
+      0.2835916228730934,
+      0.38218889136183976
+     ],
+     "mean_of_project_rates": 0.27967011915287776,
+     "cluster_bootstrap": [
+      0.1927710843373494,
+      0.5063291139240507
+     ]
+    },
+    "risk >= 0.2 (check)": {
+     "x": 101,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.27445652173913043,
+     "wilson": [
+      0.23137047151903647,
+      0.3222027085684677
+     ],
+     "exact": [
+      0.2294808269767474,
+      0.32310330936824583
+     ],
+     "mean_of_project_rates": 0.23789306000512894,
+     "cluster_bootstrap": [
+      0.13803680981595093,
+      0.4558303886925795
+     ]
+    },
+    "risk >= 0.5 (notify)": {
+     "x": 50,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.1358695652173913,
+     "wilson": [
+      0.10460148006372677,
+      0.1746612444148946
+     ],
+     "exact": [
+      0.10255453729953143,
+      0.1751764158677437
+     ],
+     "mean_of_project_rates": 0.09901551992069232,
+     "cluster_bootstrap": [
+      0.04436860068259386,
+      0.27137546468401486
+     ]
+    },
+    "risk >= 0.6 (escalate)": {
+     "x": 49,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.1331521739130435,
+     "wilson": [
+      0.10220325003560106,
+      0.17168083805853246
+     ],
+     "exact": [
+      0.1001554970691518,
+      0.17218778639555057
+     ],
+     "mean_of_project_rates": 0.09776551992069234,
+     "cluster_bootstrap": [
+      0.040880503144654086,
+      0.2699530516431925
+     ]
+    },
+    "status detected": {
+     "x": 0,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.0,
+     "wilson": [
+      0.0,
+      0.010330905254226424
+     ],
+     "exact": [
+      0.0,
+      0.009974054826946351
+     ],
+     "mean_of_project_rates": 0.0
+    },
+    "file overlap (baseline)": {
+     "x": 193,
+     "n": 368,
+     "projects": 20,
+     "rate": 0.5244565217391305,
+     "wilson": [
+      0.4734435345986976,
+      0.5749641928616935
+     ],
+     "exact": [
+      0.47205351146436136,
+      0.5764630141222948
+     ],
+     "mean_of_project_rates": 0.540682521501487,
+     "cluster_bootstrap": [
+      0.39,
+      0.6864864864864865
+     ]
+    }
+   },
+   "detector_crashes": {}
+  }
+ }
+}

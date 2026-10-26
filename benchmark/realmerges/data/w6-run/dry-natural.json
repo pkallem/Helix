@@ -1,0 +1,244 @@
+{
+ "source": "3411958bd12ecbfa3c1a907c57f27e56085b8fbf68dae00d5fdb847996882e81",
+ "rows": [
+  {
+   "item": "natural/820850b6c841",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "0eb7a0d9531aa780",
+   "chars": 87813,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/c9389509d612",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "47b1246bc8ab87c7",
+   "chars": 87839,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/0bfbec1b63cc",
+   "project": "rich",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "802a6dd97445837d",
+   "chars": 87140,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/8545beee98be",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "3c592463026700ce",
+   "chars": 87820,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/6966a6add0a2",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "4f8502ec6f4bdd31",
+   "chars": 87685,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/73537d49f574",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "92c72f899fa930c2",
+   "chars": 87790,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2fc98a9d0ec7",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "73a1cd686763999a",
+   "chars": 87850,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/c30628704754",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "c4675bd97831ad34",
+   "chars": 87835,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/4fe514988867",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "e291537e70cefaf0",
+   "chars": 87833,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2d639d543945",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "badfa1e959b0c3a8",
+   "chars": 87843,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/90f5fd35f356",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "ba37dc476df0829e",
+   "chars": 87652,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  },
+  {
+   "item": "natural/2fc53ee718e3",
+   "project": "pygments",
+   "status": [
+    "done",
+    "done"
+   ],
+   "coverage": "a source patch left out",
+   "material": "78c22bfd99ac1fb4",
+   "chars": 87842,
+   "shown": null,
+   "same_material": true,
+   "merged_state": [
+    "knows the merged state"
+   ],
+   "notes": [
+    "the task of a was cut after 4000 characters",
+    "the program does not fit into 90000 characters; the model saw the changed files and their direct users"
+   ]
+  }
+ ]
+}

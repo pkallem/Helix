@@ -1,0 +1,37 @@
+diff --git a/helpdesk/db.py b/helpdesk/db.py
+index 0dcf0cb..e0ebc00 100644
+--- a/helpdesk/db.py
++++ b/helpdesk/db.py
+@@ -14,7 +14,8 @@ CREATE TABLE IF NOT EXISTS tickets (
+ CREATE TABLE IF NOT EXISTS comments (
+     ticket_id INTEGER NOT NULL REFERENCES tickets(id),
+     author TEXT NOT NULL,
+-    body TEXT NOT NULL
++    body TEXT NOT NULL,
++    internal INTEGER NOT NULL DEFAULT 0
+ );
+ """
+ 
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..4f7a526 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -54,11 +54,14 @@ def assign(conn, ticket_id: int, person: str) -> None:
+     conn.execute("UPDATE tickets SET assignee = ? WHERE id = ?", (person, ticket_id))
+ 
+ 
+-def add_comment(conn, ticket_id: int, author: str, body: str) -> None:
++def add_comment(conn, ticket_id: int, author: str, body: str, internal: bool = False) -> None:
+     get_ticket(conn, ticket_id)
+-    conn.execute("INSERT INTO comments VALUES (?, ?, ?)", (ticket_id, author, body))
++    conn.execute("INSERT INTO comments VALUES (?, ?, ?, ?)", (ticket_id, author, body, int(internal)))
+ 
+ 
+-def comments(conn, ticket_id: int) -> list:
+-    rows = conn.execute("SELECT author, body FROM comments WHERE ticket_id = ? ORDER BY rowid", (ticket_id,))
++def comments(conn, ticket_id: int, include_internal: bool = False) -> list:
++    rows = conn.execute(
++        "SELECT author, body FROM comments WHERE ticket_id = ? AND internal <= ? ORDER BY rowid",
++        (ticket_id, int(include_internal)),
++    )
+     return [(r["author"], r["body"]) for r in rows]

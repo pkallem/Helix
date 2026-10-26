@@ -1,0 +1,53 @@
+diff --git a/src/blinker/__init__.py b/src/blinker/__init__.py
+index 1772fa4..3fb6cd4 100644
+--- a/src/blinker/__init__.py
++++ b/src/blinker/__init__.py
+@@ -5,6 +5,7 @@ from .base import default_namespace
+ from .base import NamedSignal
+ from .base import Namespace
+ from .base import Signal
++from .base import Veto
+ from .base import signal
+ 
+ __all__ = [
+@@ -14,4 +15,5 @@ __all__ = [
+     "Namespace",
+     "Signal",
+     "signal",
++    "Veto",
+ ]
+diff --git a/src/blinker/base.py b/src/blinker/base.py
+index d051b94..1256efc 100644
+--- a/src/blinker/base.py
++++ b/src/blinker/base.py
+@@ -21,6 +21,12 @@ ANY = Symbol("ANY")
+ ANY_ID = 0
+ 
+ 
++class Veto(Exception):
++    """Raised by a receiver to object to what the signal announces. See
++    :meth:`Signal.permits`.
++    """
++
++
+ class Signal:
+     """A notification emitter.
+ 
+@@ -302,6 +308,17 @@ class Signal:
+ 
+         return results
+ 
++    def permits(self, sender: t.Any | None = None, /, **kwargs: t.Any) -> bool:
++        """Send the signal and return whether no receiver raised :exc:`Veto`.
++        Any other exception propagates.
++        """
++        try:
++            self.send(sender, **kwargs)
++        except Veto:
++            return False
++
++        return True
++
+     def has_receivers_for(self, sender: t.Any) -> bool:
+         """Check if there is at least one receiver that will be called with the
+         given ``sender``. A receiver connected to :data:`ANY` will always be

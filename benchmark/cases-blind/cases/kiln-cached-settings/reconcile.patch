@@ -1,0 +1,13 @@
+diff --git a/kiln/main.py b/kiln/main.py
+index 7c3ac4a..12bddb6 100644
+--- a/kiln/main.py
++++ b/kiln/main.py
+@@ -7,7 +7,7 @@ def build(recipe, path, task, settings=()):
+ 
+     ``settings`` are strings ``key=value`` that override the file for this run.
+     """
+-    config = load(path)
++    config = dict(load(path))
+     config.update(s.split("=", 1) for s in settings)
+     runner = Runner(recipe, config)
+     runner.run(task)

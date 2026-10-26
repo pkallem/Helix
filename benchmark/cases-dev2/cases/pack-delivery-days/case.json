@@ -1,0 +1,12 @@
+{
+  "id": "pack-delivery-days",
+  "repo": "packmule",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Delivery times",
+  "task_a": "Customers ask how long a parcel takes. Add `days` to the service files (ground 4, express 1) and `delivery_time(service)` to services.py, which returns `1 day` or `4 days`. For a service that does not say, return `unknown`.",
+  "title_b": "Parcel lockers",
+  "task_b": "We can now deliver to parcel lockers: at most 10 kg, 2.50 plus 0.40 per kg. Add the service `locker`, and add `cheapest(parcel, settings)` to quotes.py: the code of the cheapest service that takes the parcel. Raise NotAccepted if there is none.",
+  "why": "The service files get another key, and the code copes with files such as the new one that do not have it."
+}

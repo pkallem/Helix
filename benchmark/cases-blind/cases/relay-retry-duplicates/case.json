@@ -1,0 +1,12 @@
+{
+  "id": "relay-retry-duplicates",
+  "repo": "relay",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Try again",
+  "task_a": "Handlers fail now and then because a service is briefly away. If a handler raises, put the message back in the queue; give up and add it to `failed` when the third attempt fails.",
+  "title_b": "Ignore duplicates",
+  "task_b": "Some publishers send the same event twice, with the same id. The queue should accept a message with a given id only once: ignore a second one, even if the first has already been taken.",
+  "why": "The second attempt has the id of the first, so the queue drops it: the message is neither handled nor listed as failed."
+}

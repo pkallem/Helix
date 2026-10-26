@@ -1,0 +1,21 @@
+diff --git a/quillc/parser.py b/quillc/parser.py
+index 9184d1b..c998dcf 100644
+--- a/quillc/parser.py
++++ b/quillc/parser.py
+@@ -1,6 +1,7 @@
+ """Recursive descent parser. Nodes are tuples whose first item is the kind:
+ ("num", 2.0), ("name", "x"), ("neg", node), ("bin", "+", left, right), ("call", "max", [node, ...])."""
+ 
++from .functions import FUNCTIONS
+ from .lexer import tokenize
+ 
+ 
+@@ -67,7 +68,7 @@ class Parser:
+         if kind == "num":
+             return ("num", float(text))
+         if kind == "name":
+-            if self.at("("):
++            if text in FUNCTIONS and self.at("("):
+                 return ("call", text, self.arguments())
+             return ("name", text)
+         raise ParseError(f"unexpected {text or 'end of input'!r}")

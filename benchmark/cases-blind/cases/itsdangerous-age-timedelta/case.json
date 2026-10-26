@@ -1,0 +1,12 @@
+{
+  "id": "itsdangerous-age-timedelta",
+  "repo": "itsdangerous",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "max_age as timedelta",
+  "task_a": "Accept a `datetime.timedelta` for `max_age` wherever TimestampSigner and TimedSerializer accept a number of seconds.",
+  "title_b": "Age of a signature",
+  "task_b": "Add `TimestampSigner.age(signed_value)`, which returns how many seconds ago the value was signed, as an int. It raises the same exceptions as `unsign` for an invalid value.",
+  "why": "age() asks unsign() for the timestamp only, and the conversion of max_age leaves the comparison in seconds."
+}

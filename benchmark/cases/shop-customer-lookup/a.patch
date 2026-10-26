@@ -1,0 +1,127 @@
+diff --git a/shopkit/api.py b/shopkit/api.py
+index bfa59f8..842e2f7 100644
+--- a/shopkit/api.py
++++ b/shopkit/api.py
+@@ -1,21 +1,23 @@
+ """JSON handlers. Each returns (status code, body)."""
+ 
+ from .customers import find_customer
+-from .errors import ShopError
++from .errors import CustomerNotFound, ShopError
+ from .orders import place_order
+ from .pricing import order_total
+ 
+ 
+ def get_customer(conn, email: str):
+-    customer = find_customer(conn, email)
+-    if customer is None:
++    try:
++        customer = find_customer(conn, email)
++    except CustomerNotFound:
+         return 404, {"error": "customer not found"}
+     return 200, {"id": customer.id, "email": customer.email, "name": customer.name}
+ 
+ 
+ def post_order(conn, body: dict):
+-    customer = find_customer(conn, body.get("email", ""))
+-    if customer is None:
++    try:
++        customer = find_customer(conn, body.get("email", ""))
++    except CustomerNotFound:
+         return 404, {"error": "customer not found"}
+     try:
+         order_id = place_order(conn, customer, body.get("items", {}))
+diff --git a/shopkit/customers.py b/shopkit/customers.py
+index b42be86..7e83145 100644
+--- a/shopkit/customers.py
++++ b/shopkit/customers.py
+@@ -2,6 +2,8 @@
+ 
+ from dataclasses import dataclass
+ 
++from .errors import CustomerNotFound
++
+ 
+ @dataclass
+ class Customer:
+@@ -21,13 +23,13 @@ def add_customer(conn, email: str, name: str) -> Customer:
+     return Customer(cur.lastrowid, normalize_email(email), name)
+ 
+ 
+-def find_customer(conn, email: str):
+-    """Look a customer up by email. Returns None when there is no such customer."""
++def find_customer(conn, email: str) -> Customer:
++    """Look a customer up by email. Raises CustomerNotFound when there is no such customer."""
+     row = conn.execute(
+         "SELECT id, email, name FROM customers WHERE email = ?", (normalize_email(email),)
+     ).fetchone()
+     if row is None:
+-        return None
++        raise CustomerNotFound(email)
+     return Customer(row["id"], row["email"], row["name"])
+ 
+ 
+diff --git a/shopkit/errors.py b/shopkit/errors.py
+index e8362b5..b216b06 100644
+--- a/shopkit/errors.py
++++ b/shopkit/errors.py
+@@ -6,6 +6,10 @@ class OutOfStock(ShopError):
+     pass
+ 
+ 
++class CustomerNotFound(ShopError):
++    pass
++
++
+ class AuthError(ShopError):
+     pass
+ 
+diff --git a/shopkit/sessions.py b/shopkit/sessions.py
+index a0b191f..c44cfdb 100644
+--- a/shopkit/sessions.py
++++ b/shopkit/sessions.py
+@@ -5,7 +5,7 @@ import time
+ 
+ from .config import Settings
+ from .customers import find_customer
+-from .errors import AuthError
++from .errors import AuthError, CustomerNotFound
+ 
+ 
+ class SessionStore:
+@@ -14,9 +14,10 @@ class SessionStore:
+         self._sessions = {}
+ 
+     def login(self, conn, email: str, now: float | None = None) -> str:
+-        customer = find_customer(conn, email)
+-        if customer is None:
+-            raise AuthError(f"unknown customer {email}")
++        try:
++            customer = find_customer(conn, email)
++        except CustomerNotFound:
++            raise AuthError(f"unknown customer {email}") from None
+         now = time.time() if now is None else now
+         token = secrets.token_hex(8)
+         self._sessions[token] = (customer.id, now + self.settings.session_ttl)
+diff --git a/tests/test_customers.py b/tests/test_customers.py
+index 4b665ce..6754617 100644
+--- a/tests/test_customers.py
++++ b/tests/test_customers.py
+@@ -1,4 +1,7 @@
++import pytest
++
+ from shopkit.customers import close_account, find_customer
++from shopkit.errors import CustomerNotFound
+ 
+ 
+ def test_find_customer_ignores_case(conn, ada):
+@@ -6,7 +9,8 @@ def test_find_customer_ignores_case(conn, ada):
+ 
+ 
+ def test_unknown_customer(conn):
+-    assert find_customer(conn, "nobody@example.com") is None
++    with pytest.raises(CustomerNotFound):
++        find_customer(conn, "nobody@example.com")
+ 
+ 
+ def test_close_account(conn, ada):

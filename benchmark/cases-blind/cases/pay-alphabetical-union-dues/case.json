@@ -1,0 +1,12 @@
+{
+  "id": "pay-alphabetical-union-dues",
+  "repo": "payrun",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "List deductions alphabetically",
+  "task_a": "Accounts compare payslips and exports side by side and want the deductions in the same, alphabetical order everywhere: in `Pay.taken` and therefore on the payslip.",
+  "title_b": "Union dues",
+  "task_b": "Some employees pay union dues through the payroll. Add `union_dues` (a Decimal per week, default 0) to Employee and a deduction `union_dues` that takes it. Union dues are exempt from tax in the same way as pension contributions.",
+  "why": "Sorting makes 'tax' run before 'union_dues', so pay.taken has no dues yet when the tax is worked out and the employee is taxed on them."
+}

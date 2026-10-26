@@ -1,0 +1,31 @@
+diff --git a/more_itertools/more.py b/more_itertools/more.py
+index fc6f832..a1a1a05 100755
+--- a/more_itertools/more.py
++++ b/more_itertools/more.py
+@@ -1996,7 +1996,16 @@ def sort_together(
+     ``ValueError`` will be raised if any of the iterables have
+     different lengths.
+ 
++    There is always one tuple for each of the input iterables, so the result
++    can be unpacked even if there was nothing to sort::
++
++        >>> names, lengths = sort_together([[], []])
++        >>> names, lengths
++        ((), ())
++
+     """
++    iterables = list(iterables)
++
+     if key is None:
+         # if there is no key function, the key argument to sorted is an
+         # itemgetter
+@@ -2020,6 +2029,9 @@ def sort_together(
+ 
+     transposed = zip(*iterables, strict=strict)
+     reordered = sorted(transposed, key=key_argument, reverse=reverse)
++    if not reordered:
++        return [()] * len(iterables)
++
+     untransposed = zip(*reordered, strict=strict)
+     return list(untransposed)
+ 

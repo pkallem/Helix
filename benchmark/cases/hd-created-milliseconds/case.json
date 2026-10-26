@@ -1,0 +1,12 @@
+{
+  "id": "hd-created-milliseconds",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Store creation times as integer milliseconds",
+  "task_a": "The web client compares timestamps for equality and trips over floats. Store `created` as a whole number of milliseconds since the epoch: make the column INTEGER, and let `Ticket.created` be that int. `create_ticket` still takes `now` in seconds, like time.time(). Update the existing test.",
+  "title_b": "List stale tickets",
+  "task_b": "Add helpdesk/stale.py with `stale_tickets(conn, days, now)`: the tickets that are not closed and were created more than `days` days before `now` (seconds, like time.time()), oldest first.",
+  "why": "B computes an age in seconds from a column that A changes to milliseconds."
+}

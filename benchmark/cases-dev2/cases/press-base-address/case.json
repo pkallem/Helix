@@ -1,0 +1,12 @@
+{
+  "id": "press-base-address",
+  "repo": "pressroom",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Base address without slash",
+  "task_a": "Half of our sites write `base_url` with a slash at the end and half without, and the latter get broken links. Settle on the form without: `read_config` strips trailing slashes from `base_url`, and the links of pages are right for both ways of writing it.",
+  "title_b": "robots.txt",
+  "task_b": "Search engines do not find our sitemap. Add `pressroom/robots.py` with `robots_txt(site)`, which returns the text of robots.txt: `User-agent: *`, `Allow: /` and `Sitemap:` followed by the full address of sitemap.xml, which is next to the front page. One per line, with a newline at the end.",
+  "why": "The loaded base_url no longer ends in a slash, and robots.txt appends the file name directly to it."
+}

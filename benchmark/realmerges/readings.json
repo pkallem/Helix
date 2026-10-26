@@ -1,0 +1,88 @@
+{
+ "2d639d543945b8cdc74f4646e92a8ce2a047a8ee": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "8545beee98bea5d0a1a5664743ec2f5e4ceb163e": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "820850b6c84164e785540779edf25b18c3d7f0cd": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "2fc98a9d0ec707e14e628249284c28d3438ed081": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "c30628704754c6292cf9df6c2580cbd9d965dea9": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data",
+   "pygments: devicetree tokens"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes. Also, both sides changed how byte strings are split into tokens, and one side's expected output no longer matches; the recorded merge rewrote the rule."
+ },
+ "c9389509d612bc95f0cf4081ecc2da0943bc3909": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data",
+   "pygments: hare tokens"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes. Also, one side made the lexer mark calls as Name.Function.Call while the other added expected output with plain Name."
+ },
+ "73537d49f574e8cbac0cb5e68a16bc23549fb07b": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "2fc53ee718e391ec2db7d0b2602c032cde0ff1fd": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "6966a6add0a256af536f512bbaeff5f673b23284": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "90f5fd35f356d7ea47a130b1ba17ff66bcda88ec": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "4fe514988867c5ba5fcee6c89b06956a33848b21": {
+  "joint": true,
+  "groups": [
+   "pygments: stale first-character data"
+  ],
+  "cause": "One side added generated data (_firstchars) and a test that it is current; the other side changed or added a lexer without it, because it branched off earlier. The recorded merge commit contains the regenerated data and passes."
+ },
+ "0bfbec1b63ccda1fd20af7ae79b5eddc474dd780": {
+  "joint": false,
+  "groups": [
+   "rich: broken parent"
+  ],
+  "cause": "Parent B is broken alone: Table.add_column passes highlight= to Column, which does not accept it, and 23 of its own tests fail with the same TypeError. The four new tests exist only on parent A, so the formal rule cannot see that B fails them too."
+ }
+}

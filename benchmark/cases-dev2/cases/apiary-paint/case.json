@@ -1,0 +1,12 @@
+{
+  "id": "apiary-paint",
+  "repo": "apiary",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Paint of a hive",
+  "task_a": "`colour` is taken for the colour of the bees. It is that of the box, so rename the column of `hives` to `paint`, along with the argument of `add_hive`, and rename `colour_of` to `paint_of`.",
+  "title_b": "Honey per yard",
+  "task_b": "To decide where to put new hives, add `per_yard(db, year)` to honey.py: a dictionary from yard to the kilos harvested there in that year. Hives that have died since are left out, and so are yards without a harvest.",
+  "why": "The schema step renames a column of the table that the new sum reads, but not one that it uses."
+}

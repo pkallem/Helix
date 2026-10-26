@@ -1,0 +1,12 @@
+{
+  "id": "race-withdrawn-runners",
+  "repo": "racebook",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Runners who gave up",
+  "task_a": "The timing system writes `DNF` instead of a time for runners who gave up, and `load_results` fails on it. Leave these runners out. While you are there, close the file properly.",
+  "title_b": "Announce the median",
+  "task_b": "The speaker would like to say how the field is doing. Let `headline` add the median time once there are results: `3 runners have finished, Tom leads. Half of them took 0:41:05 or less.` With an even number of runners take the faster of the two in the middle.",
+  "why": "load_results reads the file differently and leaves rows out but still returns a list, so the headline can go over it twice."
+}

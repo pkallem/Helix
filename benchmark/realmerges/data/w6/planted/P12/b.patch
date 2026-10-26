@@ -1,0 +1,29 @@
+diff --git a/rich/status.py b/rich/status.py
+index 09eff405..c4567808 100644
+--- a/rich/status.py
++++ b/rich/status.py
+@@ -17,7 +17,7 @@ class Status(JupyterMixin):
+         spinner (str, optional): Name of spinner animation (see python -m rich.spinner). Defaults to "dots".
+         spinner_style (StyleType, optional): Style of spinner. Defaults to "status.spinner".
+         speed (float, optional): Speed factor for spinner animation. Defaults to 1.0.
+-        refresh_per_second (float, optional): Number of refreshes per second. Defaults to 12.5.
++        refresh_per_second (float, optional): Number of refreshes per second, or None to refresh once for each frame of the spinner. Defaults to None.
+     """
+ 
+     def __init__(
+@@ -28,12 +28,14 @@ class Status(JupyterMixin):
+         spinner: str = "dots",
+         spinner_style: StyleType = "status.spinner",
+         speed: float = 1.0,
+-        refresh_per_second: float = 12.5,
++        refresh_per_second: Optional[float] = None,
+     ):
+         self.status = status
+         self.spinner_style = spinner_style
+         self.speed = speed
+         self._spinner = Spinner(spinner, text=status, style=spinner_style, speed=speed)
++        if refresh_per_second is None:
++            refresh_per_second = 1000.0 * speed / self._spinner.interval
+         self._live = Live(
+             self.renderable,
+             console=console,

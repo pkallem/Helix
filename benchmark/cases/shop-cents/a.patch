@@ -1,0 +1,83 @@
+diff --git a/shopkit/api.py b/shopkit/api.py
+index bfa59f8..392de21 100644
+--- a/shopkit/api.py
++++ b/shopkit/api.py
+@@ -21,4 +21,4 @@ def post_order(conn, body: dict):
+         order_id = place_order(conn, customer, body.get("items", {}))
+     except ShopError as exc:
+         return 400, {"error": f"{type(exc).__name__}: {exc}"}
+-    return 201, {"order_id": order_id, "total": f"{order_total(conn, order_id):.2f}"}
++    return 201, {"order_id": order_id, "total": f"{order_total(conn, order_id) / 100:.2f}"}
+diff --git a/shopkit/pricing.py b/shopkit/pricing.py
+index 1cea9bf..5a232e1 100644
+--- a/shopkit/pricing.py
++++ b/shopkit/pricing.py
+@@ -1,4 +1,4 @@
+-"""Prices and discounts."""
++"""Prices and discounts. Totals are integer cents."""
+ 
+ 
+ def bulk_discount(quantity: int) -> float:
+@@ -10,14 +10,14 @@ def bulk_discount(quantity: int) -> float:
+     return 0.0
+ 
+ 
+-def line_total(unit_price: float, quantity: int) -> float:
+-    gross = unit_price * quantity
+-    return round(gross * (1 - bulk_discount(quantity)), 2)
++def line_total(unit_price: float, quantity: int) -> int:
++    gross = round(unit_price * 100) * quantity
++    return round(gross * (1 - bulk_discount(quantity)))
+ 
+ 
+-def order_total(conn, order_id: int) -> float:
+-    """What the customer pays for the order."""
++def order_total(conn, order_id: int) -> int:
++    """What the customer pays for the order, in cents."""
+     rows = conn.execute(
+         "SELECT unit_price, quantity FROM order_lines WHERE order_id = ?", (order_id,)
+     ).fetchall()
+-    return round(sum(line_total(r["unit_price"], r["quantity"]) for r in rows), 2)
++    return sum(line_total(r["unit_price"], r["quantity"]) for r in rows)
+diff --git a/shopkit/refunds.py b/shopkit/refunds.py
+index e3fcb69..61af98b 100644
+--- a/shopkit/refunds.py
++++ b/shopkit/refunds.py
+@@ -15,7 +15,7 @@ class Refund:
+ 
+ def refund(conn, order_id: int) -> Refund:
+     """Pay back the full value of an order."""
+-    amount = order_total(conn, order_id)
++    amount = order_total(conn, order_id) / 100
+     cur = conn.execute(
+         "INSERT INTO refunds (order_id, amount, status) VALUES (?, ?, 'paid')", (order_id, amount)
+     )
+diff --git a/shopkit/reports.py b/shopkit/reports.py
+index d1f12bd..17dbe55 100644
+--- a/shopkit/reports.py
++++ b/shopkit/reports.py
+@@ -6,7 +6,7 @@ from .pricing import order_total
+ def revenue(conn) -> float:
+     """Total value of all orders."""
+     ids = [r["id"] for r in conn.execute("SELECT id FROM orders")]
+-    return round(sum(order_total(conn, i) for i in ids), 2)
++    return sum(order_total(conn, i) for i in ids) / 100
+ 
+ 
+ def low_stock(conn, threshold: int = 5) -> list:
+diff --git a/tests/test_pricing.py b/tests/test_pricing.py
+index d119f2f..011e85c 100644
+--- a/tests/test_pricing.py
++++ b/tests/test_pricing.py
+@@ -7,9 +7,9 @@ def test_bulk_discount():
+ 
+ 
+ def test_line_total():
+-    assert line_total(2.50, 10) == 22.50
++    assert line_total(2.50, 10) == 2250
+ 
+ 
+ def test_order_total(conn, ada):
+     order_id = place_order(conn, ada, {"PEN": 2, "MUG": 1})
+-    assert order_total(conn, order_id) == 17.00
++    assert order_total(conn, order_id) == 1700

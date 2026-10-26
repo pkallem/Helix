@@ -1,0 +1,52 @@
+diff --git a/schedule/__init__.py b/schedule/__init__.py
+index 8e12eeb..6f87094 100644
+--- a/schedule/__init__.py
++++ b/schedule/__init__.py
+@@ -122,7 +122,7 @@ class Scheduler:
+     def get_jobs(self, tag: Optional[Hashable] = None) -> List["Job"]:
+         """
+         Gets scheduled jobs marked with the given tag, or all jobs
+-        if tag is omitted.
++        if tag is omitted. Raises ScheduleValueError if no job has the tag.
+ 
+         :param tag: An identifier used to identify a subset of
+                     jobs to retrieve
+@@ -130,7 +130,10 @@ class Scheduler:
+         if tag is None:
+             return self.jobs[:]
+         else:
+-            return [job for job in self.jobs if tag in job.tags]
++            jobs = [job for job in self.jobs if tag in job.tags]
++            if not jobs:
++                raise ScheduleValueError(f"No job is tagged {tag!r}")
++            return jobs
+ 
+     def clear(self, tag: Optional[Hashable] = None) -> None:
+         """
+@@ -187,8 +190,9 @@ class Scheduler:
+         """
+         if not self.jobs:
+             return None
+-        jobs_filtered = self.get_jobs(tag)
+-        if not jobs_filtered:
++        try:
++            jobs_filtered = self.get_jobs(tag)
++        except ScheduleValueError:
+             return None
+         return min(jobs_filtered).next_run
+ 
+diff --git a/test_schedule.py b/test_schedule.py
+index f497826..3182df7 100644
+--- a/test_schedule.py
++++ b/test_schedule.py
+@@ -1564,8 +1564,8 @@ class SchedulerTests(TestCase):
+         assert "job1" not in {*jobs[0].tags, *jobs[1].tags}
+ 
+         # Test no tag.
+-        jobs = schedule.get_jobs("tag5")
+-        assert len(jobs) == 0
++        with self.assertRaises(schedule.ScheduleValueError):
++            schedule.get_jobs("tag5")
+         schedule.clear()
+         assert len(schedule.jobs) == 0
+ 

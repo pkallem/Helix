@@ -1,0 +1,21 @@
+diff --git a/schedule/once.py b/schedule/once.py
+new file mode 100644
+index 0000000..0bbff08
+--- /dev/null
++++ b/schedule/once.py
+@@ -0,0 +1,15 @@
++"""Helpers for setup code that may run more than once."""
++
++from typing import Callable, Hashable
++
++from . import Job, Scheduler
++
++
++def ensure_job(
++    scheduler: Scheduler, tag: Hashable, make_job: Callable[[Scheduler], Job]
++) -> Job:
++    """Return the job tagged `tag`, creating it with `make_job` if there is none."""
++    jobs = scheduler.get_jobs(tag)
++    if jobs:
++        return jobs[0]
++    return make_job(scheduler).tag(tag)

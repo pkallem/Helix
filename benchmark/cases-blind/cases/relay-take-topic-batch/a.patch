@@ -1,0 +1,23 @@
+diff --git a/relay/queue.py b/relay/queue.py
+index 15b8f1a..d2cf2eb 100644
+--- a/relay/queue.py
++++ b/relay/queue.py
+@@ -10,11 +10,13 @@ class Queue:
+     def put(self, message: dict) -> None:
+         self._messages.append(message)
+ 
+-    def take(self) -> dict | None:
+-        """Remove and return the next message, or None if there is none."""
+-        if not self._messages:
+-            return None
+-        return self._messages.popleft()
++    def take(self, topic: str | None = None) -> dict | None:
++        """Remove and return the next message (of a topic), or None if there is none."""
++        for position, message in enumerate(self._messages):
++            if topic is None or message["topic"] == topic:
++                del self._messages[position]
++                return message
++        return None
+ 
+     def __len__(self) -> int:
+         return len(self._messages)

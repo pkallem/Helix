@@ -1,0 +1,25 @@
+diff --git a/identify/identify.py b/identify/identify.py
+index 2bf2125..e3b3f41 100644
+--- a/identify/identify.py
++++ b/identify/identify.py
+@@ -219,6 +219,20 @@ def parse_shebang_from_file(path: str) -> tuple[str, ...]:
+             raise
+ 
+ 
++def shebang_variables_from_file(path: str) -> dict[str, str]:
++    """Return the environment variables set by the shebang of a file.
++
++    For example `#!/usr/bin/env -S LC_ALL=C python3` sets `LC_ALL` to `C`.
++    """
++    ret = {}
++    for arg in parse_shebang_from_file(path):
++        name, eq, value = arg.partition('=')
++        if not eq or not name.isidentifier():
++            break
++        ret[name] = value
++    return ret
++
++
+ COPYRIGHT_RE = re.compile(r'^\s*(Copyright|\(C\)) .*$', re.I | re.MULTILINE)
+ WS_RE = re.compile(r'\s+')
+ 

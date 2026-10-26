@@ -1,0 +1,110 @@
+diff --git a/src/cachetools/func.py b/src/cachetools/func.py
+index b379c66..8d325ca 100644
+--- a/src/cachetools/func.py
++++ b/src/cachetools/func.py
+@@ -19,13 +19,18 @@ class _UnboundTTLCache(TTLCache):
+         return None
+ 
+ 
++def _untypedkey(*args, **kwargs):
++    # functools.lru_cache treats 1 and 1.0 as the same argument, unlike hashkey()
++    return args + (_untypedkey,) + tuple(sorted(kwargs.items())) if kwargs else args
++
++
+ def _cache(cache, maxsize, typed):
+     def decorator(func):
+         # Like functools.lru_cache, this has to be thread-safe.  Using
+         # a condition variable also prevents cache stampedes.  Passing
+         # its lock separately skips the Python-level __enter__() and
+         # __exit__() methods of Condition on every call.
+-        key = keys.typedkey if typed else keys.hashkey
++        key = keys.typedkey if typed else _untypedkey
+         lock = RLock()
+         wrapper = cached(
+             cache=cache, key=key, lock=lock, condition=Condition(lock), info=True
+diff --git a/src/cachetools/keys.py b/src/cachetools/keys.py
+index 4f33519..50591f4 100644
+--- a/src/cachetools/keys.py
++++ b/src/cachetools/keys.py
+@@ -20,12 +20,17 @@ _kwmark = (_HashedTuple,)
+ 
+ 
+ def hashkey(*args, **kwargs):
+-    """Return a cache key for the specified hashable arguments."""
++    """Return a cache key for the specified hashable arguments.
+ 
++    Values are paired with their type, so 1, 1.0 and True give different keys.
++
++    """
++
++    key = tuple([(type(v), v) for v in args])
+     if kwargs:
+-        return args + _kwmark + tuple(sorted(kwargs.items()))
++        return key + _kwmark + tuple([(k, type(v), v) for k, v in sorted(kwargs.items())])
+     else:
+-        return args
++        return key
+ 
+ 
+ def methodkey(self, /, *args, **kwargs):
+diff --git a/tests/test_cached.py b/tests/test_cached.py
+index c22e252..7470073 100644
+--- a/tests/test_cached.py
++++ b/tests/test_cached.py
+@@ -21,7 +21,7 @@ class DecoratorTestMixin(SimplifiedTestCaseProtocol):
+         raise ValueError("test error")
+ 
+     def test_decorator(self):
+-        cache = self.cache(2)
++        cache = self.cache(3)
+         wrapper = cachetools.cached(cache)(self.func)
+ 
+         self.assertEqual(len(cache), 0)
+@@ -35,16 +35,16 @@ class DecoratorTestMixin(SimplifiedTestCaseProtocol):
+         self.assertEqual(len(cache), 2)
+         self.assertIn(cachetools.keys.hashkey(0), cache)
+         self.assertIn(cachetools.keys.hashkey(1), cache)
+-        self.assertIn(cachetools.keys.hashkey(1.0), cache)
++        self.assertNotIn(cachetools.keys.hashkey(1.0), cache)
+ 
+         self.assertEqual(wrapper(1), 1)
+         self.assertEqual(len(cache), 2)
+ 
+-        self.assertEqual(wrapper(1.0), 1)
+-        self.assertEqual(len(cache), 2)
++        self.assertEqual(wrapper(1.0), 2)
++        self.assertEqual(len(cache), 3)
+ 
+-        self.assertEqual(wrapper(1.0), 1)
+-        self.assertEqual(len(cache), 2)
++        self.assertEqual(wrapper(1.0), 2)
++        self.assertEqual(len(cache), 3)
+ 
+     def test_decorator_typed(self):
+         cache = self.cache(3)
+@@ -592,7 +592,7 @@ class InvalidCacheTest(unittest.TestCase):
+         wrapper = cachetools.cached(cache, info=True)(self.func)  # type: ignore
+         self.assertEqual(wrapper(0), (0,))
+         self.assertEqual(wrapper(0), (0,))
+-        self.assertEqual(cache.data, {(0,): (0,)})
++        self.assertEqual(cache.data, {cachetools.keys.hashkey(0): (0,)})
+         with self.assertRaisesRegex(TypeError, "len"):
+             wrapper.cache_info()
+         wrapper.cache_clear()
+diff --git a/tests/test_keys.py b/tests/test_keys.py
+index ab1ca65..2d00b01 100644
+--- a/tests/test_keys.py
++++ b/tests/test_keys.py
+@@ -17,9 +17,9 @@ class CacheKeysTest(unittest.TestCase):
+         self.assertNotEqual(key(1, 2, 3, x=0), key(1, 2, 3, y=0))
+         with self.assertRaises(TypeError):
+             hash(key({}))
+-        # untyped keys compare equal
+-        self.assertEqual(key(1, 2, 3), key(1.0, 2.0, 3.0))
+-        self.assertEqual(hash(key(1, 2, 3)), hash(key(1.0, 2.0, 3.0)))
++        # keys of different types compare unequal
++        self.assertNotEqual(key(1, 2, 3), key(1.0, 2.0, 3.0))
++        self.assertNotEqual(key(1), key(True))
+ 
+     def test_methodkey(self, key=cachetools.keys.methodkey):
+         # similar to hashkey(), but ignores its first positional argument

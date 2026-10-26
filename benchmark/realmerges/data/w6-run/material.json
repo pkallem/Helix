@@ -1,0 +1,1134 @@
+{
+ "items": [
+  {
+   "project": "identify",
+   "sha": "twin/P02",
+   "kind": "twin",
+   "base": "5d96f711ba999d0f5450a7275e5f8c8610455030",
+   "a": "35802d61eec81fc3df7b0233ed4020429d870cf3",
+   "b": "e1d6cd2c4309bae2afb15bba841d3e6a4019d90a",
+   "merged_tree": "c8303aa7b73ab5e2ef075c1f7d5cdf66bf3311f4",
+   "before": "cb06115cecb40ae4fbdd795d36787e23b893660b",
+   "real": {
+    "a": "76c2936c6fe026c14f276ea3ca52a0d40fe881e0",
+    "b": "d4663b331d5af6ec352406a9dfb221493c49e54c"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: Add `.liquid` extension for Liquid templates (#274)",
+     "task": "- [pre-commit.ci] pre-commit autoupdate (#278)\n- Find the interpreter after variable assignments in env -S shebangs\n- Add `.liquid` extension for Liquid templates (#274)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add shebang_variables_from_file",
+     "task": "- Add `.hbs` extension for Handlebars templates\n- Add shebang_variables_from_file"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "8549c5a79686ebc733ed5970d27b9e9659bafe6f",
+   "a": "6966a6add0a256af536f512bbaeff5f673b23284",
+   "b": "4f7ac05df229edee818c00aa777146f074af4a53",
+   "merged_tree": "70649ae0988b7359926608a52769e4ac67cf3517",
+   "sha": "natural/2fc53ee718e3",
+   "kind": "natural"
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "c2d877cce250b20c9b47f33664eaa6d32b91ee9e",
+   "b": "d86c39500ebfd3603e35aa15e5a337e93bc6cbb5",
+   "merged_tree": "6a5dbfbb165f24e0483b82011f62faf0d530b608",
+   "sha": "natural/c9389509d612",
+   "kind": "natural"
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "68e7837b1d290eccdc79060e63be970295955b25",
+   "b": "ee6c3411bb6c9f3a0d1ba29a7c6822e01430fae4",
+   "merged_tree": "ae12d1bef5f9c47ae3be9421ec9d0bc08072deba",
+   "sha": "natural/2d639d543945",
+   "kind": "natural"
+  },
+  {
+   "project": "alembic",
+   "sha": "twin/P08",
+   "kind": "twin",
+   "base": "d881db066678a032583f4f055236f9060d16c73f",
+   "a": "ce0a5cc6ed98926505535de8f11275a2c7d42b65",
+   "b": "454a80bdb911cd6ff8fc7fc17394651218eeeec3",
+   "merged_tree": "f3516aca76bfc9b3d11c1b5d4fde424e2721b897",
+   "before": "2c0e163116be326caaaf39462782cf2a17d582a5",
+   "real": {
+    "a": "7b54f1cf25e36040c6b8fc270750f2cdc80b0e3a",
+    "b": "762b2d2b11a24a37ce87820c265d42701683544b"
+   },
+   "words": {
+    "a": {
+     "title": "5 commits, the newest: Return columns of an expression in a stable order",
+     "task": "- drop SQLAlchemy 1.3, Python 3.8\n- remove sqla13 tags from github files\n- remove python 3.8 from github files\n- more 3.8 cleanups\n- Return columns of an expression in a stable order"
+    },
+    "b": {
+     "title": "2 commits, the newest: Render labels in autogenerate index",
+     "task": "- Skip indexes on dropped columns when a batch recreates the table\n- Render labels in autogenerate index"
+    }
+   }
+  },
+  {
+   "project": "authlib",
+   "sha": "planted/P16",
+   "kind": "planted",
+   "base": "5eb4a860600ea2f3acc1a2a9c3e621a430da9d0f",
+   "a": "56bae40df3d1f70ea11f3305b28c532b4aafa5dc",
+   "b": "fd724d70b93687c7d3483ca12a385f006c0e9ed3",
+   "merged_tree": "bd7a369a7485593a11bffb11e7bd6dd5289a96b5",
+   "before": "467ff3ce64de04a33ea7bfd1a4345b766339d36f",
+   "real": {
+    "a": "a3b2adda43b4452ba9f384d224f95848974b4eb4",
+    "b": "f2578eaa198aedbaaaf3bb00eccc451e15e45e3a"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: Replace parameters that are already present in add_params_to_qs",
+     "task": "- Validate BCP47 language tags with a regex (#873)\n- Replace parameters that are already present in add_params_to_qs"
+    },
+    "b": {
+     "title": "5 commits, the newest: Allow a default resource indicator for the JWT client authentication methods",
+     "task": "- fix: RFC7523 signing with non RSA keys\n- Merge branch 'main' into 852-rfc7523-key-import\n- fix: fallback support RSAKey when client_secret is text\n- fix: Import RSAKey in auth.py for additional key support\n- Allow a default resource indicator for the JWT client authentication methods"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "0328cfaf1d953b3a0c7eb0ec0efd363deb2f9d51",
+   "a": "90f5fd35f356d7ea47a130b1ba17ff66bcda88ec",
+   "b": "c40bd893e987d04c0ac3b73803e0829c70718e00",
+   "merged_tree": "e514621f1092b917116c0e5bc08b3c0b86e70482",
+   "sha": "natural/6966a6add0a2",
+   "kind": "natural"
+  },
+  {
+   "project": "pygments",
+   "base": "3c6b1761aab187eeeeef17b0574acfe4a2a437e4",
+   "a": "1a379d54f290725e055f5e9d9150a579bc5b2280",
+   "b": "207c2e935a06f45d6b409c6a1fb92ef1501c9301",
+   "merged_tree": "411067864dbc3ddd5697827771fe569b101a20cc",
+   "sha": "natural/90f5fd35f356",
+   "kind": "natural"
+  },
+  {
+   "project": "click",
+   "sha": "planted/P06",
+   "kind": "planted",
+   "base": "08a7bc6d2a2af02268b09b3b5fd8079546c81c03",
+   "a": "693b39058d16a439e03c8772dff9eaafecd87384",
+   "b": "cfbf575085a8130bb8beffd5dfadf19c5486f891",
+   "merged_tree": "a41372fd3450fc9d45f8e821d1802784c6562173",
+   "before": "f4b2e4e1aa784e463cab95c486bb20c4ba434436",
+   "real": {
+    "a": "b47c0529e99129d4785fecc2cb39a8ec8b4aa5f8",
+    "b": "fc518e41218b447e875fe27244ae692c269bcb77"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: Document completion of path in shells (#3819)",
+     "task": "- Remove unused bindings and constants from `_winconsole` (#3817)\n- Add Group.walk_commands to iterate over nested commands\n- Document completion of path in shells (#3819)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Fix race condition on `KeyboardInterrupt` arriving in `Command.main()`",
+     "task": "- Leave hidden commands out of Group.list_commands\n- Fix race condition on `KeyboardInterrupt` arriving in `Command.main()`"
+    }
+   }
+  },
+  {
+   "project": "authlib",
+   "sha": "twin/P09",
+   "kind": "twin",
+   "base": "d42f8482bb59eccbc992efc66964ec3ce21f2818",
+   "a": "f8c9adeda488afa984894984118e6e7bbecf56c6",
+   "b": "bd91a603023f017bde10e1ab6cc40551ac8f13b8",
+   "merged_tree": "dd313c6c5878435c79f028a4e11dea688bf9caeb",
+   "before": "c7c9273750bc40b6991b0cb726e82bcafd2c7bea",
+   "real": {
+    "a": "17c331935d4573f4fedf572c257b06807a4c1939",
+    "b": "e3bd41cb29dcfee434453b135ffb487884baeedf"
+   },
+   "words": {
+    "a": {
+     "title": "7 commits, the newest: ci: run CodeQL on the main branch",
+     "task": "- OAuth2 token fetch crashes with JSONDecodeError instead of a catchable error on rate-limit responses (#929)\n- chore: prek autoupdate\n- Keep the jti of the last assertion on AssertionClient\n- docs: add i18n wrappers in conf.py and templates (#901)\n- docs: fix import order and keep the license link out of translations\n- chore: GHA update\n- ci: run CodeQL on the main branch"
+    },
+    "b": {
+     "title": "2 commits, the newest: fix(oauth): enforce JOSE key, scope, and audience validation",
+     "task": "- Do not modify the claims passed to sign_jwt_bearer_assertion\n- fix(oauth): enforce JOSE key, scope, and audience validation"
+    }
+   }
+  },
+  {
+   "project": "tabulate",
+   "sha": "planted/P14",
+   "kind": "planted",
+   "base": "3f0757e117ed2ca1171bbf84b61793f353d67282",
+   "a": "c36fd13c032f419056a0c1d0663b5d29c4045c8b",
+   "b": "3d6af87efe2952e8aef6b46f728242a448cbdc1f",
+   "merged_tree": "4fe095c5440ed766b9fef0121cfb38fc929454fc",
+   "before": "ac296a335f8e9424be522e140fe3fe402f940ae3",
+   "real": {
+    "a": "c0d30f15e281a8fd04eff44b53963acbfab993e2",
+    "b": "1309bdc2f81b5569824f106176ea28c52eec0ef1"
+   },
+   "words": {
+    "a": {
+     "title": "5 commits, the newest: Add a --tabs option to the command line utility",
+     "task": "- fix #192 - Can't print bytes with non-ascii encoding (#196)\n- Simple asciidoc support (#194)\n- Improve support for ANSI escape sequences and document the behavior (#184)\n- Fix typo found by codespell (#198)\n- Add a --tabs option to the command line utility"
+    },
+    "b": {
+     "title": "2 commits, the newest: Implements {heavy,mixed}_{grid,outline}.",
+     "task": "- Take the --sep value of the command line utility literally\n- Implements {heavy,mixed}_{grid,outline}."
+    }
+   }
+  },
+  {
+   "project": "authlib",
+   "sha": "planted/P09",
+   "kind": "planted",
+   "base": "d42f8482bb59eccbc992efc66964ec3ce21f2818",
+   "a": "fa6a2688112c53e960733e4c8d9ae3676f183aef",
+   "b": "bd91a603023f017bde10e1ab6cc40551ac8f13b8",
+   "merged_tree": "f2cce4b629706b8af88b9934975d9ef24a99af90",
+   "before": "c7c9273750bc40b6991b0cb726e82bcafd2c7bea",
+   "real": {
+    "a": "17c331935d4573f4fedf572c257b06807a4c1939",
+    "b": "e3bd41cb29dcfee434453b135ffb487884baeedf"
+   },
+   "words": {
+    "a": {
+     "title": "7 commits, the newest: ci: run CodeQL on the main branch",
+     "task": "- OAuth2 token fetch crashes with JSONDecodeError instead of a catchable error on rate-limit responses (#929)\n- chore: prek autoupdate\n- Keep the jti of the last assertion on AssertionClient\n- docs: add i18n wrappers in conf.py and templates (#901)\n- docs: fix import order and keep the license link out of translations\n- chore: GHA update\n- ci: run CodeQL on the main branch"
+    },
+    "b": {
+     "title": "2 commits, the newest: fix(oauth): enforce JOSE key, scope, and audience validation",
+     "task": "- Do not modify the claims passed to sign_jwt_bearer_assertion\n- fix(oauth): enforce JOSE key, scope, and audience validation"
+    }
+   }
+  },
+  {
+   "project": "identify",
+   "sha": "twin/P07",
+   "kind": "twin",
+   "base": "67db71ab78960df11616ac610680f3295c4e9db2",
+   "a": "0256b9ee5b8ccf166bc9828a6981a490cf5867ff",
+   "b": "f5719ee2a3ea55bebda9a74e1ddb116d77fec1cf",
+   "merged_tree": "ee5560b9a7649d02fce1799625c815ae0f04b0aa",
+   "before": "e27bd913239fe0be76aa638855da48a13b3f8f93",
+   "real": {
+    "a": "2337b73030112f555653e1916cfb5760aa621f84",
+    "b": "edf40beeca4d33681096f0e3005c028acca5f75e"
+   },
+   "words": {
+    "a": {
+     "title": "42 commits, the newest: [pre-commit.ci] pre-commit autoupdate (#382)",
+     "task": "- [pre-commit.ci] pre-commit autoupdate (#344)\n- remove no_implicit_optional (#345)\n- Erlang extensions and files (#340)\n- v2.5.9\n- [pre-commit.ci] pre-commit autoupdate (#346)\n- Add content_tags_from_filename\n- [pre-commit.ci] pre-commit autoupdate (#347)\n- [pre-commit.ci] pre-commit autoupdate (#349)\n- [pre-commit.ci] pre-commit autoupdate (#351)\n- Add ppm file to extensions (#352)\n- v2.5.10\n- Adds .make to extensions (#353)\n- v2.5.11\n- [pre-commit.ci] pre-commit autoupdate (#354)\n- azure pipelines -> github actions (#357)\n- Add .pug to extensions.py (#359)\n- v2.5.12\n- FreePascal and Lazarus extensions (#362)\n- v2.5.13\n- Add m4 macro language file extension support (#363)\n- v2.5.14\n- v2.5.15\n- Add file type support for CAN database files (.dbc) (#364)\n- v2.5.16\n- Add meson (#365)\n- v2.5.17\n- Add .mustache file type (#367)\n- v2.5.18\n- [pre-commit.ci] pre-commit autoupdate (#368)\n- [pre-commit.ci] pre-commit autoupdate (#369)\n- [pre-commit.ci] pre-commit autoupdate (#371)\n- Add 'pom' for Maven pom.xml and *.pom files (#372)\n- v2.5.19\n- Add *.textproto support (#373)\n- v2.5.20\n- [pre-commit.ci] pre-commit autoupdate (#374)\n- Add *.beancount support (#375)\n- v2.5.21\n- Identify config.ru rackup file as ruby (#379)\n- v2.5.22\n- [pre-commit.ci] pre-commit autoupdate (#380)\n- [pre-commit.ci] pre-commit autoupdate (#382)"
+    },
+    "b": {
+     "title": "3 commits, the newest: Add php7/php8, test to verify",
+     "task": "- Add php to interpreters list\n- Cache the tags of file names that occur many times\n- Add php7/php8, test to verify"
+    }
+   }
+  },
+  {
+   "project": "rich",
+   "sha": "planted/P10",
+   "kind": "planted",
+   "base": "d43db994181f91cfa996f2f3df3b557ba87494e4",
+   "a": "0d3d473fc9718a5a31430a3fa9e7f37c173d358b",
+   "b": "d20d52c0750454d0b836f3a209a4fbcc33c18153",
+   "merged_tree": "a6cbd4d3a166ceb05c6c3569b6d143811a9364ad",
+   "before": "3dfd1166384b5895484d5911d733f1e8d15dfd76",
+   "real": {
+    "a": "2ffd9d69763ed09269214c8ffe2fe435581febd8",
+    "b": "dab648cc486025c8613fd5dd5761b67ac188dc35"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: changelog",
+     "task": "- Fix error range in tracebacks for lines with non-ASCII characters\n- Don't underline indentation (#3678)\n- changelog"
+    },
+    "b": {
+     "title": "3 commits, the newest: Add Frame.expression with the source of the failing expression",
+     "task": "- remove code leftover from previous commit\n- update CONTRIBUTORS.md\n- Add Frame.expression with the source of the failing expression"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "sha": "twin/P03",
+   "kind": "twin",
+   "base": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "a": "29f719a0e7552ad6e496faa034e90eb0813ebe2b",
+   "b": "a25c72f94f678c1a7236a480b2f9eea9d3a431ce",
+   "merged_tree": "5fd413fb3991922ffdb089c89286d3579138c8b9",
+   "before": "8f2cd3fe0bdd6462e6b87c998172e8f86bc20eb9",
+   "real": {
+    "a": "b97e2be30fceb27a025fc9e2a0185df362fd93ae",
+    "b": "5ee37194afdf8bc7dbc5573345561409fba26748"
+   },
+   "words": {
+    "a": {
+     "title": "23 commits, the newest: Liquid: fix quadratic running time of the name of a tag parameter",
+     "task": "- Merge remote-tracking branch 'origin/master'\n- Merge branch 'batch-prs-14'\n- Merge PR #3528: Highlight inverted Bird-style Haskell specification lines\n- Merge PR #3656: Matlab: recognize indented functions and properties after a blank line\n- Merge PR #3644: C#: lex interpolated strings with expression tokens\n- Merge PR #3777: C#: don't read the end of a range as a float\n- Merge PR #3779: PostgreSQL: lex a dot between names as punctuation\n- Merge PR #3778: PHP: support \\u{...} and \\e escapes and floats without a leading digit\n- Merge PR #3776: R: support the \\(x) function syntax and hexadecimal floats\n- Merge PR #3780: LaTeX: use the typewriter font for mono styles\n- Merge PR #3576: Report invalid pygmentize filter options as configuration errors\n- Merge PR #3574: VHDL: highlight character literals beyond the std_logic values\n- Merge PR #3790: Bash: lex `coproc` as a keyword\n- Merge PR #3788: Cypher: support floats, hexadecimal and octal numbers\n- Merge PR #3787: OpenSCAD: support member access and floats without a digit around the dot\n- Merge PR #3786: PostgreSQL: don't read integers and dots as floats, support hex, octal and binary\n- Accept the full name of a lexer in a vim modeline\n- Merge PR #3775: SQL: support numbers with a decimal point or an exponent\n- Merge PR #3785: Liquid: support whitespace control\n- Liquid: fix quadratic running time of the name of a tag parameter\n- Merge PR #3784: Mathematica: support number bases and precisions, escaped quotes and nested comments\n- Merge PR #3782: Turtle: support numbers with a fraction and an exponent\n- Merge PR #3781: GLSL, HLSL: support suffixes, exponents and leading dots in numbers"
+    },
+    "b": {
+     "title": "2 commits, the newest: Raise ClassNotFound in find_lexer_class if there is no such lexer",
+     "task": "- Elm: Support character literals, multiline strings and more numbers\n- Raise ClassNotFound in find_lexer_class if there is no such lexer"
+    }
+   }
+  },
+  {
+   "project": "rich",
+   "sha": "planted/P12",
+   "kind": "planted",
+   "base": "2eb5cbfd46b41617a4b3a906955bcda17d88fb75",
+   "a": "eaed16b4560d16a67ca0c018248aacd5e5258638",
+   "b": "0899ccf3d72d2040c259e1217b5efe0ae2c96ebe",
+   "merged_tree": "9531a2f635cd00cb715f54059cdab00b9db5db74",
+   "before": "2762a00603f7876c90b7aa6c1b9a4dd980468556",
+   "real": {
+    "a": "f14920de99cd5a92f1657c3603739ebb57e1ac4e",
+    "b": "4d32ac689ccb528b106a003c554bf350dc9073cf"
+   },
+   "words": {
+    "a": {
+     "title": "69 commits, the newest: changelog",
+     "task": "- FRENCH FIXES (#2887)\n- Added Style.reset method (#2903)\n- fix for is_terminal (#2923)\n- version bump\n- fix superfluous italics (#2940)\n- use env var\n- Markdown tables (#2977)\n- version bump (#2978)\n- changelog\n- fix for typing extension issue\n- Test typing extensions fix (#2980)\n- bump markdown lib (#2998)\n- changelog\n- Update tables.rst (#3004)\n- Add CodeQL workflow (#3019)\n- Extend tabs with styles (#3061)\n- remove superfluous doc\n- fix negative time\n- Store the interval of a Spinner in seconds\n- Fix escaping trailing backslash (#3063)\n- fix for markdown table (#3064)\n- Fix markup.rst (#3060)\n- Fix the HTML export template (#3043)\n- Fixed issue with custom classes (fixes #2875) (#3006)\n- Fix iPython breakage (#3065)\n- version bump 13.5.0 (#3066)\n- Allow tilde in URL (fixes #3057) (#3067)\n- Update FUNDING.yml (#3069)\n- version bump (#3070)\n- Fix nonsensical date in changelog (#3071)\n- fix tab size issue\n- Fix markdown table rendering issue with inline styles/links (#3130)\n- changelog\n- fix markdown on light (#3132)\n- version bump\n- changelog\n- enable py312 (#3139)\n- Merge branch 'py312'\n- Update progress.py: doc: Progress.default_columns -> Progress.get_def\u2026 (#3170)\n- Corrected Typo in Portuguese README (#3178)\n- Fix a few typos in the repository that were resulting in the codespel\u2026 (#3181)\n- Bump actions/checkout from 2 to 4 (#3122)\n- Add missing Panel.fit parameters (#3192)\n- \u270f\ufe0f Fix micro-typo in README.es.md (#3145)\n- Update README.tr.md (#3162)\n- Various docstring fixes, removing unused variables (#3191)\n- Fix #3104 (#3105)\n- Update pre-commit hooks (#3113)\n- [docs] Fix typos and other small stuff (#3094)\n- Black formatting (#3035)\n- Fix typing for FloatPrompt (#3151)\n- Fix issue with trailing whitespace (#3195)\n- Fix double-width characters disappearing when wrapping (#3180)\n- new version (#3202)\n- Export TextType into the docs. (#3257)\n- Update wcwidth and cell widths. (#3289)\n- bump (#3293)\n- Fix `leading` Parameter Type In Docstring (#3276)\n- chore(changelog): fix release date for 13.7.1 (#3333)\n- faqs\n- punctuation\n- Fix warning in test suite (#3350)\n- Fix CI for macOS ARM (#3351)\n- feat: speedup import time using sys.platform (#3399)\n- fix table rendering order of box elements (#2725)\n- fix changelog\n- fix for panel title (#3401)\n- Update \"logging.level.warning\" to yellow\" (#2858)\n- changelog"
+    },
+    "b": {
+     "title": "4 commits, the newest: docs(CHANGELOG): update CHANGELOG.md",
+     "task": "- Refresh Status once per spinner frame by default\n- fix: fix get braces for `deque`\n- test: add `test_deque` for `pretty_repr`\n- docs(CHANGELOG): update CHANGELOG.md"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "c9389509d612bc95f0cf4081ecc2da0943bc3909",
+   "b": "1c8e6f9d5a5041e14d8cb859c9adef89c8743c81",
+   "merged_tree": "d1172e2da5e03c7b9c2f781075e7cfe4918df394",
+   "sha": "natural/c30628704754",
+   "kind": "natural"
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "c30628704754c6292cf9df6c2580cbd9d965dea9",
+   "b": "7fcf3aa5f2dad0db1ab2a249e760125dee04ebda",
+   "merged_tree": "191adc4ea533ca27c622d6d9a72baf7e6ae04863",
+   "sha": "natural/2fc98a9d0ec7",
+   "kind": "natural"
+  },
+  {
+   "project": "identify",
+   "sha": "planted/P07",
+   "kind": "planted",
+   "base": "67db71ab78960df11616ac610680f3295c4e9db2",
+   "a": "0256b9ee5b8ccf166bc9828a6981a490cf5867ff",
+   "b": "b56e27012e139746ddd57b3b7ca4f52007a4c8ee",
+   "merged_tree": "313399c0b435f6cf69f42dfc927cfabcc78e1f1e",
+   "before": "e27bd913239fe0be76aa638855da48a13b3f8f93",
+   "real": {
+    "a": "2337b73030112f555653e1916cfb5760aa621f84",
+    "b": "edf40beeca4d33681096f0e3005c028acca5f75e"
+   },
+   "words": {
+    "a": {
+     "title": "42 commits, the newest: [pre-commit.ci] pre-commit autoupdate (#382)",
+     "task": "- [pre-commit.ci] pre-commit autoupdate (#344)\n- remove no_implicit_optional (#345)\n- Erlang extensions and files (#340)\n- v2.5.9\n- [pre-commit.ci] pre-commit autoupdate (#346)\n- Add content_tags_from_filename\n- [pre-commit.ci] pre-commit autoupdate (#347)\n- [pre-commit.ci] pre-commit autoupdate (#349)\n- [pre-commit.ci] pre-commit autoupdate (#351)\n- Add ppm file to extensions (#352)\n- v2.5.10\n- Adds .make to extensions (#353)\n- v2.5.11\n- [pre-commit.ci] pre-commit autoupdate (#354)\n- azure pipelines -> github actions (#357)\n- Add .pug to extensions.py (#359)\n- v2.5.12\n- FreePascal and Lazarus extensions (#362)\n- v2.5.13\n- Add m4 macro language file extension support (#363)\n- v2.5.14\n- v2.5.15\n- Add file type support for CAN database files (.dbc) (#364)\n- v2.5.16\n- Add meson (#365)\n- v2.5.17\n- Add .mustache file type (#367)\n- v2.5.18\n- [pre-commit.ci] pre-commit autoupdate (#368)\n- [pre-commit.ci] pre-commit autoupdate (#369)\n- [pre-commit.ci] pre-commit autoupdate (#371)\n- Add 'pom' for Maven pom.xml and *.pom files (#372)\n- v2.5.19\n- Add *.textproto support (#373)\n- v2.5.20\n- [pre-commit.ci] pre-commit autoupdate (#374)\n- Add *.beancount support (#375)\n- v2.5.21\n- Identify config.ru rackup file as ruby (#379)\n- v2.5.22\n- [pre-commit.ci] pre-commit autoupdate (#380)\n- [pre-commit.ci] pre-commit autoupdate (#382)"
+    },
+    "b": {
+     "title": "3 commits, the newest: Add php7/php8, test to verify",
+     "task": "- Add php to interpreters list\n- Cache the tags of file names that occur many times\n- Add php7/php8, test to verify"
+    }
+   }
+  },
+  {
+   "project": "click",
+   "sha": "twin/P06",
+   "kind": "twin",
+   "base": "08a7bc6d2a2af02268b09b3b5fd8079546c81c03",
+   "a": "693b39058d16a439e03c8772dff9eaafecd87384",
+   "b": "21056ba872cc673f342ee220a81043dea5ce6e68",
+   "merged_tree": "816af92131815f723f7facb1bdb913b4f28138fe",
+   "before": "f4b2e4e1aa784e463cab95c486bb20c4ba434436",
+   "real": {
+    "a": "b47c0529e99129d4785fecc2cb39a8ec8b4aa5f8",
+    "b": "fc518e41218b447e875fe27244ae692c269bcb77"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: Document completion of path in shells (#3819)",
+     "task": "- Remove unused bindings and constants from `_winconsole` (#3817)\n- Add Group.walk_commands to iterate over nested commands\n- Document completion of path in shells (#3819)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Fix race condition on `KeyboardInterrupt` arriving in `Command.main()`",
+     "task": "- Let Group.list_commands leave out hidden commands\n- Fix race condition on `KeyboardInterrupt` arriving in `Command.main()`"
+    }
+   }
+  },
+  {
+   "project": "rich",
+   "sha": "twin/P10",
+   "kind": "twin",
+   "base": "d43db994181f91cfa996f2f3df3b557ba87494e4",
+   "a": "1c3859bfe523fa10367ac882f42be11eb7812fa3",
+   "b": "d20d52c0750454d0b836f3a209a4fbcc33c18153",
+   "merged_tree": "7a4735fa0c51c9b0eb207e98bda82f859a63bb51",
+   "before": "3dfd1166384b5895484d5911d733f1e8d15dfd76",
+   "real": {
+    "a": "2ffd9d69763ed09269214c8ffe2fe435581febd8",
+    "b": "dab648cc486025c8613fd5dd5761b67ac188dc35"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: changelog",
+     "task": "- Fix error range in tracebacks for lines with non-ASCII characters\n- Don't underline indentation (#3678)\n- changelog"
+    },
+    "b": {
+     "title": "3 commits, the newest: Add Frame.expression with the source of the failing expression",
+     "task": "- remove code leftover from previous commit\n- update CONTRIBUTORS.md\n- Add Frame.expression with the source of the failing expression"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "sha": "planted/P03",
+   "kind": "planted",
+   "base": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "a": "1d7eda49e23ecc60845034828898eaf7f716f066",
+   "b": "a25c72f94f678c1a7236a480b2f9eea9d3a431ce",
+   "merged_tree": "4ad8c96cff64f54ce0f13230340c690d1ab5abe2",
+   "before": "8f2cd3fe0bdd6462e6b87c998172e8f86bc20eb9",
+   "real": {
+    "a": "b97e2be30fceb27a025fc9e2a0185df362fd93ae",
+    "b": "5ee37194afdf8bc7dbc5573345561409fba26748"
+   },
+   "words": {
+    "a": {
+     "title": "23 commits, the newest: Liquid: fix quadratic running time of the name of a tag parameter",
+     "task": "- Merge remote-tracking branch 'origin/master'\n- Merge branch 'batch-prs-14'\n- Merge PR #3528: Highlight inverted Bird-style Haskell specification lines\n- Merge PR #3656: Matlab: recognize indented functions and properties after a blank line\n- Merge PR #3644: C#: lex interpolated strings with expression tokens\n- Merge PR #3777: C#: don't read the end of a range as a float\n- Merge PR #3779: PostgreSQL: lex a dot between names as punctuation\n- Merge PR #3778: PHP: support \\u{...} and \\e escapes and floats without a leading digit\n- Merge PR #3776: R: support the \\(x) function syntax and hexadecimal floats\n- Merge PR #3780: LaTeX: use the typewriter font for mono styles\n- Merge PR #3576: Report invalid pygmentize filter options as configuration errors\n- Merge PR #3574: VHDL: highlight character literals beyond the std_logic values\n- Merge PR #3790: Bash: lex `coproc` as a keyword\n- Merge PR #3788: Cypher: support floats, hexadecimal and octal numbers\n- Merge PR #3787: OpenSCAD: support member access and floats without a digit around the dot\n- Merge PR #3786: PostgreSQL: don't read integers and dots as floats, support hex, octal and binary\n- Accept the full name of a lexer in a vim modeline\n- Merge PR #3775: SQL: support numbers with a decimal point or an exponent\n- Merge PR #3785: Liquid: support whitespace control\n- Liquid: fix quadratic running time of the name of a tag parameter\n- Merge PR #3784: Mathematica: support number bases and precisions, escaped quotes and nested comments\n- Merge PR #3782: Turtle: support numbers with a fraction and an exponent\n- Merge PR #3781: GLSL, HLSL: support suffixes, exponents and leading dots in numbers"
+    },
+    "b": {
+     "title": "2 commits, the newest: Raise ClassNotFound in find_lexer_class if there is no such lexer",
+     "task": "- Elm: Support character literals, multiline strings and more numbers\n- Raise ClassNotFound in find_lexer_class if there is no such lexer"
+    }
+   }
+  },
+  {
+   "project": "jinja2",
+   "sha": "planted/P11",
+   "kind": "planted",
+   "base": "bf251517c1da7f543ec226906e5a412dcb3003ea",
+   "a": "31d761cdb83ee910b743f76892de0cc7ce540ae6",
+   "b": "06240695da58d9b3c497eb44ed61bb5fc8e59ab0",
+   "merged_tree": "8fc138e4f932715ef5c1fb7d56f419427cf0de98",
+   "before": "00e6017484912d679af5d5641984fa5566b71b7d",
+   "real": {
+    "a": "ae53ea5350c5dd622c7e4b85f8aca5dedc5af7a7",
+    "b": "3fadee01b712580d811bdd2cb06cd8a1b5ee0821"
+   },
+   "words": {
+    "a": {
+     "title": "20 commits, the newest: Bump actions/cache from 3.0.9 to 3.0.11 (#1750)",
+     "task": "- start version 3.2.0\n- Merge branch '3.1.x'\n- Bump actions/cache from 2 to 3.0.1 (#1644)\n- Bump actions/checkout from 2 to 3 (#1643)\n- Skip loaders without template listing in ChoiceLoader.list_templates\n- Merge branch '3.1.x'\n- Merge branch '3.1.x'\n- Merge branch '3.1.x'\n- Merge branch '3.1.x'\n- Bump actions/cache from 3.0.1 to 3.0.2 (#1662)\n- Bump actions/cache from 3.0.2 to 3.0.3 (#1670)\n- Merge branch '3.1.x'\n- Bump actions/setup-python from 3 to 4 (#1678)\n- Bump actions/cache from 3.0.3 to 3.0.4 (#1679)\n- Bump actions/cache from 3.0.4 to 3.0.5 (#1699)\n- Replacing os.path.sep with os.sep in loader (#1698)\n- Bump actions/cache from 3.0.5 to 3.0.8 (#1713)\n- Bump actions/cache from 3.0.8 to 3.0.9 (#1729)\n- Merge branch '3.1.x'\n- Bump actions/cache from 3.0.9 to 3.0.11 (#1750)"
+    },
+    "b": {
+     "title": "7 commits, the newest: Add Environment.has_template",
+     "task": "- Update templates.rst (#1742)\n- [pre-commit.ci] pre-commit autoupdate (#1748)\n- [pre-commit.ci] pre-commit autoupdate (#1756)\n- [pre-commit.ci] pre-commit autoupdate (#1772)\n- ignore flake8-bugbear B905 (#1784)\n- update dependencies\n- Add Environment.has_template"
+    }
+   }
+  },
+  {
+   "project": "tabulate",
+   "sha": "planted/P18",
+   "kind": "planted",
+   "base": "95ae5eb61ef969749e904c90ab429003238d6212",
+   "a": "6ab6e25680d6835147edac4f450a2ff0d6c37dc7",
+   "b": "fe7e1502c5ef7937bfbea398a9a7f0b86c5446be",
+   "merged_tree": "c6137f968502d440b7852b9889b791934b5c9166",
+   "before": "7b452c138741f8f6736df0e2fcbda3a75ede7228",
+   "real": {
+    "a": "8a269938678629b70cec4116701c4270da017979",
+    "b": "a37d34af8ea72a6b3a5afb18862fe2dedb391690"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: Fix bug/issue #231: SEPARATING_LINE feature doesn't work when the requested format pads columns (#232)",
+     "task": "- Add register_format to give a custom table format a name\n- Fix bug/issue #231: SEPARATING_LINE feature doesn't work when the requested format pads columns (#232)"
+    },
+    "b": {
+     "title": "5 commits, the newest: Upgrade Python syntax with pyupgrade --py38-plus",
+     "task": "- Add support for Python 3.12\n- Raise ValueError for an unknown table format instead of using \"simple\"\n- Drop support for EOL Python 3.7\n- Fix Black and Flake8\n- Upgrade Python syntax with pyupgrade --py38-plus"
+    }
+   }
+  },
+  {
+   "project": "alembic",
+   "sha": "planted/P08",
+   "kind": "planted",
+   "base": "d881db066678a032583f4f055236f9060d16c73f",
+   "a": "ce0a5cc6ed98926505535de8f11275a2c7d42b65",
+   "b": "b0ddd4614425c6ea493d9078fff518d666dbf4b6",
+   "merged_tree": "6f96b4bd0cc791f33d1dc52bb3eb371bd948162e",
+   "before": "2c0e163116be326caaaf39462782cf2a17d582a5",
+   "real": {
+    "a": "7b54f1cf25e36040c6b8fc270750f2cdc80b0e3a",
+    "b": "762b2d2b11a24a37ce87820c265d42701683544b"
+   },
+   "words": {
+    "a": {
+     "title": "5 commits, the newest: Return columns of an expression in a stable order",
+     "task": "- drop SQLAlchemy 1.3, Python 3.8\n- remove sqla13 tags from github files\n- remove python 3.8 from github files\n- more 3.8 cleanups\n- Return columns of an expression in a stable order"
+    },
+    "b": {
+     "title": "2 commits, the newest: Render labels in autogenerate index",
+     "task": "- Skip indexes on dropped columns when a batch recreates the table\n- Render labels in autogenerate index"
+    }
+   }
+  },
+  {
+   "project": "more-itertools",
+   "sha": "twin/P01",
+   "kind": "twin",
+   "base": "4aeb4338ae1407d8da9723e86da99efeb446f719",
+   "a": "103dd6295b964ac0db86492288ab597ba354f3c4",
+   "b": "ab6664e307908008b9d368980d9dda2fedcdbf23",
+   "merged_tree": "86ad7b53d7c7778920ce83bab15e80f539cac97a",
+   "before": "ebfc4ad684494beadff1fc5a682304cce1d8df02",
+   "real": {
+    "a": "00383df5e6e3059501efee0fec8a51b13031dd4e",
+    "b": "9971bedb2db953e9d682892c1964f2d42cc30c82"
+   },
+   "words": {
+    "a": {
+     "title": "7 commits, the newest: Annotate `strictly_n` and `circular_shifts` as returning iterators (#1349)",
+     "task": "- peekable: avoid caching entire iterable on negative slice with omitted stop (#1322)\n- Speed up interleave_longest() on CPython (#1334)\n- fix: validate the chunk size in chunked_even (#1342)\n- Fix numeric_range equality and hashing above sys.maxsize (#1345)\n- Fix the concurrent_tee and serialize stubs (#1346)\n- Make len() of a sized_iterator reflect the items that remain\n- Annotate `strictly_n` and `circular_shifts` as returning iterators (#1349)"
+    },
+    "b": {
+     "title": "2 commits, the newest: docs: note empty-input behavior in set_partitions docstring",
+     "task": "- Add mark_progress\n- docs: note empty-input behavior in set_partitions docstring"
+    }
+   }
+  },
+  {
+   "project": "more-itertools",
+   "sha": "planted/P01",
+   "kind": "planted",
+   "base": "4aeb4338ae1407d8da9723e86da99efeb446f719",
+   "a": "103dd6295b964ac0db86492288ab597ba354f3c4",
+   "b": "54a4f9e47a35ed95504e2a5ca32d83f907a009cd",
+   "merged_tree": "935beac2f718836a4bb19654fece75d8a8592932",
+   "before": "ebfc4ad684494beadff1fc5a682304cce1d8df02",
+   "real": {
+    "a": "00383df5e6e3059501efee0fec8a51b13031dd4e",
+    "b": "9971bedb2db953e9d682892c1964f2d42cc30c82"
+   },
+   "words": {
+    "a": {
+     "title": "7 commits, the newest: Annotate `strictly_n` and `circular_shifts` as returning iterators (#1349)",
+     "task": "- peekable: avoid caching entire iterable on negative slice with omitted stop (#1322)\n- Speed up interleave_longest() on CPython (#1334)\n- fix: validate the chunk size in chunked_even (#1342)\n- Fix numeric_range equality and hashing above sys.maxsize (#1345)\n- Fix the concurrent_tee and serialize stubs (#1346)\n- Make len() of a sized_iterator reflect the items that remain\n- Annotate `strictly_n` and `circular_shifts` as returning iterators (#1349)"
+    },
+    "b": {
+     "title": "2 commits, the newest: docs: note empty-input behavior in set_partitions docstring",
+     "task": "- Add mark_progress\n- docs: note empty-input behavior in set_partitions docstring"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "sha": "planted/P15",
+   "kind": "planted",
+   "base": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "a": "b131a965a30da4fd8459bde6829afd10fb739842",
+   "b": "72bc905608ff3e274fbd3d60ce951c278cf0030d",
+   "merged_tree": "d20083905a67d6b06122da51713204c87fae5425",
+   "before": "3af47ec685aebfcd4e00342e403874bbea761ddf",
+   "real": {
+    "a": "091b1c72cdc555ae35b6b88e31715afa2ce8d061",
+    "b": "091d6840e105ef5858f631147e6a387013b7139b"
+   },
+   "words": {
+    "a": {
+     "title": "17 commits, the newest: Use the class name as the key of the lexer cache",
+     "task": "- Merge remote-tracking branch 'origin/master'\n- Merge branch 'batch-prs-14'\n- Merge PR #3528: Highlight inverted Bird-style Haskell specification lines\n- Merge PR #3656: Matlab: recognize indented functions and properties after a blank line\n- Merge PR #3644: C#: lex interpolated strings with expression tokens\n- Merge PR #3777: C#: don't read the end of a range as a float\n- Merge PR #3779: PostgreSQL: lex a dot between names as punctuation\n- Merge PR #3778: PHP: support \\u{...} and \\e escapes and floats without a leading digit\n- Merge PR #3776: R: support the \\(x) function syntax and hexadecimal floats\n- Merge PR #3780: LaTeX: use the typewriter font for mono styles\n- Merge PR #3576: Report invalid pygmentize filter options as configuration errors\n- Use the class name as the key of the lexer cache\n- Merge PR #3574: VHDL: highlight character literals beyond the std_logic values\n- Merge PR #3790: Bash: lex `coproc` as a keyword\n- Merge PR #3788: Cypher: support floats, hexadecimal and octal numbers\n- Merge PR #3787: OpenSCAD: support member access and floats without a digit around the dot\n- Merge PR #3786: PostgreSQL: don't read integers and dots as floats, support hex, octal and binary"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add find_lexer_class_for_mimetype",
+     "task": "- SQL: Support numbers with a decimal point or an exponent\n- Add find_lexer_class_for_mimetype"
+    }
+   }
+  },
+  {
+   "project": "more-itertools",
+   "sha": "twin/P04",
+   "kind": "twin",
+   "base": "9ed3dbb0ae527230cd156d91d0af305478558fba",
+   "a": "0fa92e8e547cdf4b3fe9f751ce59c86101c191f9",
+   "b": "2bd2e5e2f93c4df7804f13c6a159836580eb4d4f",
+   "merged_tree": "520832c9142d5d7662005f5f8079141b51e62ee3",
+   "before": "09f0a4e8a7acc5b4187fc39ca7f12ac645d7cadd",
+   "real": {
+    "a": "4ebeea3e569388911a0bec740092f3cf996d79f3",
+    "b": "def2dabea858b6ecb84ee0c52e6e07929f2c409c"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: Add first_together",
+     "task": "- Reuse input iterators in zip_broadcast (#1278)\n- Add first_together"
+    },
+    "b": {
+     "title": "2 commits, the newest: Fix one()/only() dropping a falsy user-supplied exception",
+     "task": "- Return one empty tuple per iterable from sort_together when there is nothing to sort\n- Fix one()/only() dropping a falsy user-supplied exception"
+    }
+   }
+  },
+  {
+   "project": "rich",
+   "base": "c7d6215cfe5a2a32182040539256a21bc6b7fd3b",
+   "a": "8765aa59421e1aabb55ada9394140efff7792295",
+   "b": "5a3ad41f4b4aa15ca3050e2b7751d9776cd44772",
+   "merged_tree": "6ae630921ef840e5aa40b75ce06a1e7e02b28668",
+   "sha": "natural/0bfbec1b63cc",
+   "kind": "natural"
+  },
+  {
+   "project": "more-itertools",
+   "sha": "planted/P04",
+   "kind": "planted",
+   "base": "9ed3dbb0ae527230cd156d91d0af305478558fba",
+   "a": "5d00ce553d4b34e4a0d061b38d08ad35f25f8295",
+   "b": "2bd2e5e2f93c4df7804f13c6a159836580eb4d4f",
+   "merged_tree": "cbedf5ec08bd07742fe4750ed0d25f90df1a13fe",
+   "before": "09f0a4e8a7acc5b4187fc39ca7f12ac645d7cadd",
+   "real": {
+    "a": "4ebeea3e569388911a0bec740092f3cf996d79f3",
+    "b": "def2dabea858b6ecb84ee0c52e6e07929f2c409c"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: Add first_together",
+     "task": "- Reuse input iterators in zip_broadcast (#1278)\n- Add first_together"
+    },
+    "b": {
+     "title": "2 commits, the newest: Fix one()/only() dropping a falsy user-supplied exception",
+     "task": "- Return one empty tuple per iterable from sort_together when there is nothing to sort\n- Fix one()/only() dropping a falsy user-supplied exception"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "4fe514988867c5ba5fcee6c89b06956a33848b21",
+   "b": "ca407cffcf83276e8805e1d4e3ab07f9297fefa9",
+   "merged_tree": "52c361ae931ebcd2ef0ae4b90e0a9586defbe879",
+   "sha": "natural/73537d49f574",
+   "kind": "natural"
+  },
+  {
+   "project": "identify",
+   "sha": "planted/P02",
+   "kind": "planted",
+   "base": "5d96f711ba999d0f5450a7275e5f8c8610455030",
+   "a": "684dc5618a8f4fdd30fd7369729172b5efe5cafd",
+   "b": "e1d6cd2c4309bae2afb15bba841d3e6a4019d90a",
+   "merged_tree": "0783bc23db346a4413ad257eedd27ec4d23c48ea",
+   "before": "cb06115cecb40ae4fbdd795d36787e23b893660b",
+   "real": {
+    "a": "76c2936c6fe026c14f276ea3ca52a0d40fe881e0",
+    "b": "d4663b331d5af6ec352406a9dfb221493c49e54c"
+   },
+   "words": {
+    "a": {
+     "title": "3 commits, the newest: Add `.liquid` extension for Liquid templates (#274)",
+     "task": "- [pre-commit.ci] pre-commit autoupdate (#278)\n- Find the interpreter after variable assignments in env -S shebangs\n- Add `.liquid` extension for Liquid templates (#274)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add shebang_variables_from_file",
+     "task": "- Add `.hbs` extension for Handlebars templates\n- Add shebang_variables_from_file"
+    }
+   }
+  },
+  {
+   "project": "werkzeug",
+   "sha": "planted/P13",
+   "kind": "planted",
+   "base": "86e11c29e44726dae524cd9db11549b3b1ad681d",
+   "a": "bbee5c9fb40eed3b0b2fe2be6420fae7282b4c3f",
+   "b": "726fa0e7b12ddf6ad8cff1cf1aace77a32b35d4e",
+   "merged_tree": "c966eb8388a923c12ce3434edc0ddb43db0c008b",
+   "before": "697bc8c67924147a743befe76fc43917a537111f",
+   "real": {
+    "a": "54bb70e6cf15e7b90eecc8e479261d45a62fe883",
+    "b": "4abfbd553cdeb6d4e6fa693340d52b13c884079f"
+   },
+   "words": {
+    "a": {
+     "title": "31 commits, the newest: refactor `EnvironBuilder` file handling and related code (#3101)",
+     "task": "- start version 3.2.0\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- update uv.lock\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Fix typos discovered by codespell (#3069)\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Merge branch 'stable'\n- Correct 1049dd6b2a363e1ef302b4161c340fb8582f627a\n- `redirect` defaults to 303 (#3092)\n- improve subdomain and host matching (#3006)\n- validate `request.trusted_hosts` in `Map.bind_to_environ` (#3008)\n- don't add interface addresses (#3095)\n- Add FileStorage.save_rows to split off a header row\n- update dev dependencies\n- remove unused ruff rule\n- shorter unix socket path for mac (#3096)\n- Check event type before pattern matching in watchdog reloader (#3091)\n- add change entry\n- drop python 3.9 (#3098)\n- remove previously deprecated code (#3099)\n- upgrade dependency minimum versions (#3100)\n- refactor `EnvironBuilder` file handling and related code (#3101)"
+    },
+    "b": {
+     "title": "2 commits, the newest: rewrite build docstring (#3097)",
+     "task": "- FileStorage.save writes the whole file after a partial read\n- rewrite build docstring (#3097)"
+    }
+   }
+  },
+  {
+   "project": "wrapt",
+   "sha": "planted/P19",
+   "kind": "planted",
+   "base": "cf102c205da815bcdecc0d193b38569f24e7fe2b",
+   "a": "f24bfaf50bc90ab58ed2d5ae52f00fec9c868291",
+   "b": "e791d67c7620448abd8cc926d79ecc7f6e40fe1b",
+   "merged_tree": "1be451861a6d9136ba22ce013d2e18016082168e",
+   "before": "053bd2c659f5567d07bfc472dce25693fd504028",
+   "real": {
+    "a": "0d6c935bac4fe9c4b3ca2a0f696950024b8b07bc",
+    "b": "5158128564f942fbb9400a6d2b47f2743cf255e9"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: Honor the declared pathlike interface in lazy proxies (#360)",
+     "task": "- Raise TargetModuleNotFoundError only if the target module itself is missing\n- Honor the declared pathlike interface in lazy proxies (#360)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add a missing_ok argument to wrap_function_wrapper",
+     "task": "- Honor falsey callable callbacks in WeakFunctionProxy\n- Add a missing_ok argument to wrap_function_wrapper"
+    }
+   }
+  },
+  {
+   "project": "click",
+   "sha": "planted/P17",
+   "kind": "planted",
+   "base": "309ce9178707e1efaf994f191d062edbdffd5ce6",
+   "a": "98475a64ebf4a47cda88727dc58ab5d112e47ef6",
+   "b": "9deda534887b48300e1784c2a22add67931de7bf",
+   "merged_tree": "9c4c9503ee457f1b88251bc22a18afaa88bf4810",
+   "before": "d1ed59d09082175edc5123aaeaae262dac1baa4d",
+   "real": {
+    "a": "413f76f37dcdb2c475a800870d3f8c1c623238d6",
+    "b": "34723d12b1e5abe1459813ce0596535da53b55d8"
+   },
+   "words": {
+    "a": {
+     "title": "6 commits, the newest: Move License and Handling-files doc pages from reST to MyST (#3093)",
+     "task": "- Add ProgressBar.skipped\n- Hide `Sentinel.UNSET` values for defaults processed by `Context.invoke` (#3068)\n- Fix option multiple docs (#3086)\n- Fix default handling to defer `UNSET` normalization (#3079)\n- Convert api.rst to api.md (#3092)\n- Move License and Handling-files doc pages from reST to MyST (#3093)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Fix _pipepager()/_tempfilepage() to work with multi-call binaries",
+     "task": "- Show the full position when a progress bar is finished\n- Fix _pipepager()/_tempfilepage() to work with multi-call binaries"
+    }
+   }
+  },
+  {
+   "project": "pluggy",
+   "sha": "planted/P20",
+   "kind": "planted",
+   "base": "29912d77ba24aa4ddfb3d9ff1e9d8a4a783e56b6",
+   "a": "8837265ffe94a2a0341f3767e999f6e0f7362521",
+   "b": "eb3c5431f983ae61cee4d76cca9b6c2f4e0ab7d9",
+   "merged_tree": "16e6a31fccdb0ee1721166ae2df598cf423f2c54",
+   "before": "95c87bd91947d5fcb11c46b46bdd8fb8086fa108",
+   "real": {
+    "a": "3a28b4d7a6d07ff3b3263ac2909be804323f578c",
+    "b": "13b3661080cd3f6dcae1dedbceac6814b740c6dc"
+   },
+   "words": {
+    "a": {
+     "title": "6 commits, the newest: Warn when old-style hookwrapper raises during teardown (#464)",
+     "task": "- Fix formatting in wrappers docs\n- Add PluginManager.record_hookcalls to see which plugins a hook call asks\n- CHANGELOG: fix errors in 1.0.0 entry\n- Fix `call_extra` call ordering regression in pluggy 1.1.0 (#472)\n- hooks: fix plugins registering other plugins in a hook (#473)\n- Warn when old-style hookwrapper raises during teardown (#464)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add `PluginManager.unblock` method to unblock a name",
+     "task": "- Pass hook implementations to monitoring functions in call order\n- Add `PluginManager.unblock` method to unblock a name"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "d1fef65bc891aef92812f202ea1e04aaf3615032",
+   "b": "07b51710d439ac86f80ae1e86a3af0340a600f8c",
+   "merged_tree": "b5e550a0a55f798447dd709c20a2063ffb3dae87",
+   "sha": "natural/820850b6c841",
+   "kind": "natural"
+  },
+  {
+   "project": "alembic",
+   "sha": "planted/P05",
+   "kind": "planted",
+   "base": "02d72c21d97c0f62b43d4856b60767524f17a00f",
+   "a": "ba2a8266d703fec29b69d98d3b5000a89addee64",
+   "b": "3f12d1cf30aab2b8be72ba0e0d04d79b9abf94ad",
+   "merged_tree": "f88b568195958d4b3fe4652c1868cc76fac89b59",
+   "before": "94371846fdcfa2f939786353d1ec6921195d4706",
+   "real": {
+    "a": "0ab90276fc583d52e31e95d3f59b4b6c00ec39ee",
+    "b": "2ddef1e4bd1b97f091038b782ee1de5fce0b1385"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: docs: fix typos (contraint, funciton, priorty) in docstrings (#1808)",
+     "task": "- Include the existing comment in the remove_table_comment diff\n- docs: fix typos (contraint, funciton, priorty) in docstrings (#1808)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add describe_diffs() to summarize autogenerate diffs",
+     "task": "- Fix rendering of Column objects in dialect kwargs like postgresql_inc\u2026\n- Add describe_diffs() to summarize autogenerate diffs"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "4bd251e2ab60b4cbaba3df5e3aa331a6a16a6cd4",
+   "b": "92eda8234e0efe0015404c715fbca972faeafc04",
+   "merged_tree": "ad479cf4ee48dfbd738c8a6d42e6d6410623897a",
+   "sha": "natural/4fe514988867",
+   "kind": "natural"
+  },
+  {
+   "project": "alembic",
+   "sha": "twin/P05",
+   "kind": "twin",
+   "base": "02d72c21d97c0f62b43d4856b60767524f17a00f",
+   "a": "ba2a8266d703fec29b69d98d3b5000a89addee64",
+   "b": "0f6ac4f04e8e02fb93591aa3b98eae47a5eebe28",
+   "merged_tree": "b5ee24d78cc3f7803ed66c310c3cb68933248af3",
+   "before": "94371846fdcfa2f939786353d1ec6921195d4706",
+   "real": {
+    "a": "0ab90276fc583d52e31e95d3f59b4b6c00ec39ee",
+    "b": "2ddef1e4bd1b97f091038b782ee1de5fce0b1385"
+   },
+   "words": {
+    "a": {
+     "title": "2 commits, the newest: docs: fix typos (contraint, funciton, priorty) in docstrings (#1808)",
+     "task": "- Include the existing comment in the remove_table_comment diff\n- docs: fix typos (contraint, funciton, priorty) in docstrings (#1808)"
+    },
+    "b": {
+     "title": "2 commits, the newest: Add describe_diffs() to summarize autogenerate diffs",
+     "task": "- Fix rendering of Column objects in dialect kwargs like postgresql_inc\u2026\n- Add describe_diffs() to summarize autogenerate diffs"
+    }
+   }
+  },
+  {
+   "project": "pygments",
+   "base": "156d85fdd18d34427fe893527e71da91dcfb0eb5",
+   "a": "381561aa6ace9f669815bfda739a5cb436087a46",
+   "b": "9f02241adc31d758fedb3d7dd866a5b6422374f8",
+   "merged_tree": "653fc214bf827d24015c791f77223928469d9f37",
+   "sha": "natural/8545beee98be",
+   "kind": "natural"
+  }
+ ],
+ "prompts": {
+  "twin/P02": {
+   "material": "82de93a344e9447e",
+   "chars": 25368,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/2fc53ee718e3": {
+   "material": "78c22bfd99ac1fb4",
+   "chars": 87842,
+   "shown": null
+  },
+  "natural/c9389509d612": {
+   "material": "47b1246bc8ab87c7",
+   "chars": 87839,
+   "shown": null
+  },
+  "natural/2d639d543945": {
+   "material": "badfa1e959b0c3a8",
+   "chars": 87843,
+   "shown": null
+  },
+  "twin/P08": {
+   "material": "907968d9260eed32",
+   "chars": 87585,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P16": {
+   "material": "f36bbbcd8da1ef0a",
+   "chars": 87569,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/6966a6add0a2": {
+   "material": "4f8502ec6f4bdd31",
+   "chars": 87685,
+   "shown": null
+  },
+  "natural/90f5fd35f356": {
+   "material": "ba37dc476df0829e",
+   "chars": 87652,
+   "shown": null
+  },
+  "planted/P06": {
+   "material": "f8d37d40f5c811f8",
+   "chars": 87000,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P09": {
+   "material": "c17c7b19f95d68bc",
+   "chars": 87895,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P14": {
+   "material": "fcccccd3a7e07251",
+   "chars": 27686,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P09": {
+   "material": "0b64473a5b90e7e1",
+   "chars": 87937,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P07": {
+   "material": "89184d8e70023051",
+   "chars": 40976,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P10": {
+   "material": "3a8cf39319f1d27b",
+   "chars": 86023,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P03": {
+   "material": "d7141612f2970619",
+   "chars": 87655,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P12": {
+   "material": "c2118517b6a0f34e",
+   "chars": 87081,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/c30628704754": {
+   "material": "c4675bd97831ad34",
+   "chars": 87835,
+   "shown": null
+  },
+  "natural/2fc98a9d0ec7": {
+   "material": "73a1cd686763999a",
+   "chars": 87850,
+   "shown": null
+  },
+  "planted/P07": {
+   "material": "23b479ed936f0694",
+   "chars": 40966,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P06": {
+   "material": "d231e33003f901a8",
+   "chars": 87219,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P10": {
+   "material": "32cac36201054700",
+   "chars": 87028,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P03": {
+   "material": "356de973c0d719f5",
+   "chars": 87642,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P11": {
+   "material": "29ba662c88974d57",
+   "chars": 87089,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P18": {
+   "material": "1933e220e2c458c7",
+   "chars": 25983,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P08": {
+   "material": "555e96bec7a2ca03",
+   "chars": 87573,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P01": {
+   "material": "19f3549512455b05",
+   "chars": 9654,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P01": {
+   "material": "84bb4c6f471071ea",
+   "chars": 9635,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P15": {
+   "material": "284fbbf1950b934e",
+   "chars": 87543,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "twin/P04": {
+   "material": "83146fca926be059",
+   "chars": 7951,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/0bfbec1b63cc": {
+   "material": "802a6dd97445837d",
+   "chars": 87140,
+   "shown": null
+  },
+  "planted/P04": {
+   "material": "e1ea10c20dbde09a",
+   "chars": 7946,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/73537d49f574": {
+   "material": "92c72f899fa930c2",
+   "chars": 87790,
+   "shown": null
+  },
+  "planted/P02": {
+   "material": "d0405400a95cb5da",
+   "chars": 25306,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P13": {
+   "material": "fda53c55532d531c",
+   "chars": 87889,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P19": {
+   "material": "e14ffca3d411875c",
+   "chars": 87835,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P17": {
+   "material": "14585aa1eb919885",
+   "chars": 87437,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "planted/P20": {
+   "material": "4ee62b45488d9c84",
+   "chars": 78094,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/820850b6c841": {
+   "material": "0eb7a0d9531aa780",
+   "chars": 87813,
+   "shown": null
+  },
+  "planted/P05": {
+   "material": "67f182b60c548104",
+   "chars": 87244,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/4fe514988867": {
+   "material": "e291537e70cefaf0",
+   "chars": 87833,
+   "shown": null
+  },
+  "twin/P05": {
+   "material": "8a530bfbec630120",
+   "chars": 87252,
+   "shown": {
+    "a": true,
+    "b": true
+   }
+  },
+  "natural/8545beee98be": {
+   "material": "3c592463026700ce",
+   "chars": 87820,
+   "shown": null
+  }
+ }
+}

@@ -1,0 +1,25 @@
+diff --git a/inflection/__init__.py b/inflection/__init__.py
+index c735701..00ac485 100644
+--- a/inflection/__init__.py
++++ b/inflection/__init__.py
+@@ -147,6 +147,20 @@ def _irregular(singular: str, plural: str) -> None:
+         ))
+ 
+ 
++def add_uncountable(*words: str) -> None:
++    """
++    Declare words that have no separate plural.
++
++    Example::
++
++        >>> add_uncountable('firmware')
++        >>> pluralize('firmware')
++        'firmware'
++
++    """
++    UNCOUNTABLES.update(word.lower() for word in words)
++
++
+ def camelize(string: str, uppercase_first_letter: bool = True) -> str:
+     """
+     Convert strings to CamelCase.

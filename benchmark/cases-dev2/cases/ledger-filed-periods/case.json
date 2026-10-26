@@ -1,0 +1,12 @@
+{
+  "id": "ledger-filed-periods",
+  "repo": "ledgerline",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Protect filed periods",
+  "task_a": "Once a period has been filed its figures must not change. `Book.post` has to refuse entries dated on or before `closed_through` with a `PeriodClosed` error, a kind of LedgerError.",
+  "title_b": "Date reversals like the original",
+  "task_b": "When a wrong entry is reversed in a later month, both months are wrong. Let `Book.reverse` date the reversal like the original entry, so that they cancel out in the same month. `on` is the day the correction was made; mention it in the memo: `reversal of 3, made 2026-02-03`.",
+  "why": "Reversals are dated like the original, which a filed period refuses, so entries of filed periods can no longer be reversed at all."
+}

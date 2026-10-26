@@ -1,0 +1,32 @@
+diff --git a/alembic/util/sqla_compat.py b/alembic/util/sqla_compat.py
+index a427d3c8..b1e9ad62 100644
+--- a/alembic/util/sqla_compat.py
++++ b/alembic/util/sqla_compat.py
+@@ -12,7 +12,6 @@ from typing import Iterable
+ from typing import Iterator
+ from typing import Optional
+ from typing import Protocol
+-from typing import Set
+ from typing import Type
+ from typing import TYPE_CHECKING
+ from typing import TypeVar
+@@ -343,11 +342,15 @@ def _is_type_bound(constraint: Constraint) -> bool:
+ 
+ 
+ def _find_columns(clause):
+-    """locate Column objects within the given expression."""
++    """locate Column objects within the given expression.
+ 
+-    cols: Set[ColumnElement[Any]] = set()
+-    traverse(clause, {}, {"column": cols.add})
+-    return cols
++    Each column is returned once, in the order of its first occurrence.
++
++    """
++
++    cols: Dict[ColumnElement[Any], None] = {}
++    traverse(clause, {}, {"column": cols.setdefault})
++    return list(cols)
+ 
+ 
+ def _remove_column_from_collection(

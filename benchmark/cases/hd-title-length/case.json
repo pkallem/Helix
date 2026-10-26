@@ -1,0 +1,12 @@
+{
+  "id": "hd-title-length",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Shorten long titles",
+  "task_a": "Titles pasted from logs break the layout. In `create_ticket`, cut titles longer than 80 characters (after stripping) to 79 characters plus `\u2026`.",
+  "title_b": "Room checklists",
+  "task_b": "Facilities checks every meeting room each month. Add helpdesk/checklist.py with `open_checklist(conn, title, requester, rooms)`: create one ticket per room with the given title and requester, add a comment by the requester with the room name to each, and return the ticket ids in the order of the rooms. Each room is ticked off separately.",
+  "why": "A changes only very long titles; B still gets one ticket per call."
+}

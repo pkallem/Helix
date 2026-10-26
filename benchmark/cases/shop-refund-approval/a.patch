@@ -1,0 +1,34 @@
+diff --git a/shopkit/refunds.py b/shopkit/refunds.py
+index e3fcb69..b32b370 100644
+--- a/shopkit/refunds.py
++++ b/shopkit/refunds.py
+@@ -4,6 +4,8 @@ from dataclasses import dataclass
+ 
+ from .pricing import order_total
+ 
++APPROVAL_LIMIT = 100.00
++
+ 
+ @dataclass
+ class Refund:
+@@ -14,12 +16,17 @@ class Refund:
+ 
+ 
+ def refund(conn, order_id: int) -> Refund:
+-    """Pay back the full value of an order."""
++    """Pay back the full value of an order. Large refunds wait for approve_refund()."""
+     amount = order_total(conn, order_id)
++    status = "pending" if amount > APPROVAL_LIMIT else "paid"
+     cur = conn.execute(
+-        "INSERT INTO refunds (order_id, amount, status) VALUES (?, ?, 'paid')", (order_id, amount)
++        "INSERT INTO refunds (order_id, amount, status) VALUES (?, ?, ?)", (order_id, amount, status)
+     )
+-    return Refund(cur.lastrowid, order_id, amount, "paid")
++    return Refund(cur.lastrowid, order_id, amount, status)
++
++
++def approve_refund(conn, refund_id: int) -> None:
++    conn.execute("UPDATE refunds SET status = 'paid' WHERE id = ? AND status = 'pending'", (refund_id,))
+ 
+ 
+ def refunded_amount(conn, order_id: int) -> float:

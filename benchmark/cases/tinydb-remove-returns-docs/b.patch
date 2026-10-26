@@ -1,0 +1,24 @@
+diff --git a/tinydb/audit.py b/tinydb/audit.py
+new file mode 100644
+index 0000000..f73b134
+--- /dev/null
++++ b/tinydb/audit.py
+@@ -0,0 +1,18 @@
++"""
++Removal that leaves a trace.
++"""
++
++from .queries import QueryLike
++from .table import Table
++
++
++def audited_remove(table: Table, cond: QueryLike, log: Table) -> int:
++    """
++    Remove matching documents and record their IDs in ``log``.
++
++    :returns: the number of removed documents
++    """
++    removed = table.remove(cond)
++    if removed:
++        log.insert({'table': table.name, 'removed': removed})
++    return len(removed)

@@ -1,0 +1,12 @@
+{
+  "id": "apiary-hive-state",
+  "repo": "apiary",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Sold hives",
+  "task_a": "We have started to sell colonies. Replace the column `dead` of `hives` by `state`, which is `kept`, `dead` or `sold` (carry over what is recorded), and add `mark_sold(db, hive)`. Only kept hives are living hives of ours.",
+  "title_b": "Honey per yard",
+  "task_b": "To decide where to put new hives, add `per_yard(db, year)` to honey.py: a dictionary from yard to the kilos harvested there in that year. Hives that have died since are left out, and so are yards without a harvest.",
+  "why": "The schema step drops the column by which the new sum leaves out dead hives."
+}

@@ -1,0 +1,11 @@
+diff --git a/tinydb/audit.py b/tinydb/audit.py
+index f73b134..b9be49c 100644
+--- a/tinydb/audit.py
++++ b/tinydb/audit.py
+@@ -14,5 +14,5 @@ def audited_remove(table: Table, cond: QueryLike, log: Table) -> int:
+     """
+     removed = table.remove(cond)
+     if removed:
+-        log.insert({'table': table.name, 'removed': removed})
++        log.insert({'table': table.name, 'removed': [doc.doc_id for doc in removed]})
+     return len(removed)

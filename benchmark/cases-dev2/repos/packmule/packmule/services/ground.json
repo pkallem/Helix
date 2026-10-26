@@ -1,0 +1,6 @@
+{
+  "name": "Ground",
+  "base": 4.0,
+  "per_kg": 0.5,
+  "max_weight": 30
+}

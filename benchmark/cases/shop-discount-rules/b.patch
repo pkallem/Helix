@@ -1,0 +1,13 @@
+diff --git a/shopkit/pricing.py b/shopkit/pricing.py
+index 1cea9bf..6a5ed29 100644
+--- a/shopkit/pricing.py
++++ b/shopkit/pricing.py
+@@ -5,6 +5,8 @@ def bulk_discount(quantity: int) -> float:
+     """Fraction taken off a line for buying many of the same product."""
+     if quantity >= 50:
+         return 0.25
++    if quantity >= 25:
++        return 0.20
+     if quantity >= 10:
+         return 0.10
+     return 0.0

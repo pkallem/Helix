@@ -1,0 +1,14 @@
+diff --git a/apiary/sql/steps/0003-treatments.sql b/apiary/sql/steps/0003-treatments.sql
+deleted file mode 100644
+index d625893..0000000
+--- a/apiary/sql/steps/0003-treatments.sql
++++ /dev/null
+@@ -1 +0,0 @@
+-CREATE TABLE treatments (hive INTEGER NOT NULL REFERENCES hives, day TEXT NOT NULL, remedy TEXT NOT NULL);
+diff --git a/apiary/sql/steps/0004-treatments.sql b/apiary/sql/steps/0004-treatments.sql
+new file mode 100644
+index 0000000..d625893
+--- /dev/null
++++ b/apiary/sql/steps/0004-treatments.sql
+@@ -0,0 +1 @@
++CREATE TABLE treatments (hive INTEGER NOT NULL REFERENCES hives, day TEXT NOT NULL, remedy TEXT NOT NULL);

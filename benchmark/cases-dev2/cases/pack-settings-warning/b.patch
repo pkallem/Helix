@@ -1,0 +1,12 @@
+diff --git a/packmule/quotes.py b/packmule/quotes.py
+index 8c9a6b2..1f8485a 100644
+--- a/packmule/quotes.py
++++ b/packmule/quotes.py
+@@ -12,4 +12,7 @@ def quote(parcel, code, settings):
+         raise NotAccepted(f"{service['name']} does not take this parcel")
+     price = service["base"] + service["per_kg"] * parcel.billable_kg(settings["volumetric_divisor"])
+     price *= 1 + settings["fuel_percent"] / 100
++    threshold = settings.get("insurance_threshold")
++    if threshold is not None and parcel.value > threshold:
++        price += parcel.value * 0.01
+     return round(price, 2)

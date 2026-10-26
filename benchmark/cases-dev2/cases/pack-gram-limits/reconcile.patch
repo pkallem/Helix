@@ -1,0 +1,11 @@
+diff --git a/packmule/services/locker.json b/packmule/services/locker.json
+index 03a40a7..c8477de 100644
+--- a/packmule/services/locker.json
++++ b/packmule/services/locker.json
+@@ -2,5 +2,5 @@
+   "name": "Locker",
+   "base": 2.5,
+   "per_kg": 0.4,
+-  "max_weight": 10
++  "max_weight": 10000
+ }

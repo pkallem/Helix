@@ -1,0 +1,23 @@
+diff --git a/identify/identify.py b/identify/identify.py
+index 2bf2125..77c3a47 100644
+--- a/identify/identify.py
++++ b/identify/identify.py
+@@ -17,6 +17,8 @@ from identify.vendor import licenses
+ 
+ printable = frozenset(string.printable)
+ 
++ENV_ASSIGNMENT_RE = re.compile(r'^[A-Za-z_][A-Za-z0-9_]*=')
++
+ DIRECTORY = 'directory'
+ SYMLINK = 'symlink'
+ SOCKET = 'socket'
+@@ -67,6 +69,9 @@ def tags_from_path(path: str) -> set[str]:
+     else:
+         if executable:
+             shebang = parse_shebang_from_file(path)
++            # `env -S A=1 B=2 python`: the interpreter follows the variables
++            while shebang and ENV_ASSIGNMENT_RE.match(shebang[0]):
++                shebang = shebang[1:]
+             if len(shebang) > 0:
+                 tags.update(tags_from_interpreter(shebang[0]))
+ 

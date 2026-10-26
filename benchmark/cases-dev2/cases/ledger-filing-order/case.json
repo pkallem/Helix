@@ -1,0 +1,12 @@
+{
+  "id": "ledger-filing-order",
+  "repo": "ledgerline",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Filing goes forward only",
+  "task_a": "Someone filed January again after February, and the book then said \"filed through January\". `Book.close_through` has to refuse a day before the current `closed_through` with a `PeriodClosed` error, a kind of LedgerError. Filing the same day again is fine.",
+  "title_b": "Date reversals like the original",
+  "task_b": "When a wrong entry is reversed in a later month, both months are wrong. Let `Book.reverse` date the reversal like the original entry, so that they cancel out in the same month. `on` is the day the correction was made; mention it in the memo: `reversal of 3, made 2026-02-03`.",
+  "why": "The rule about filed periods concerns filing only; back-dated postings are still allowed."
+}

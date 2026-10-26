@@ -1,0 +1,38 @@
+diff --git a/authlib/oauth2/rfc7521/client.py b/authlib/oauth2/rfc7521/client.py
+index f7536c25..9c5d6dbc 100644
+--- a/authlib/oauth2/rfc7521/client.py
++++ b/authlib/oauth2/rfc7521/client.py
+@@ -1,4 +1,5 @@
+ from authlib.common.encoding import to_native
++from authlib.common.security import generate_token
+ from authlib.oauth2.base import OAuth2Error
+ from authlib.oauth2.client import _load_token_response
+ 
+@@ -53,6 +54,9 @@ class AssertionClient:
+             self.token_auth = self.token_auth_class(None, token_placement, self)
+         self._kwargs = kwargs
+         self.leeway = leeway
++        #: The ``jti`` of the last assertion that was sent, to find the request
++        #: in the logs of the authorization server.
++        self.assertion_id = None
+ 
+     @property
+     def token(self):
+@@ -69,13 +73,16 @@ class AssertionClient:
+         .. _`Section 4.1`: https://tools.ietf.org/html/rfc7521#section-4.1
+         """
+         generate_assertion = self.ASSERTION_METHODS[self.grant_type]
++        claims = dict(self.claims or {})
++        claims.setdefault("jti", generate_token(36))
+         assertion = generate_assertion(
+             issuer=self.issuer,
+             subject=self.subject,
+             audience=self.audience,
+-            claims=self.claims,
++            claims=claims,
+             **self._kwargs,
+         )
++        self.assertion_id = claims["jti"]
+         data = {
+             "assertion": to_native(assertion),
+             "grant_type": self.grant_type,

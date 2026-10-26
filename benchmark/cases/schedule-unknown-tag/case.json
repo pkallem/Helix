@@ -1,0 +1,12 @@
+{
+  "id": "schedule-unknown-tag",
+  "repo": "schedule",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Unknown tags are an error",
+  "task_a": "Typos in tag names go unnoticed because `get_jobs(\"typo\")` just returns an empty list. Make `Scheduler.get_jobs(tag)` in schedule/__init__.py raise `ScheduleValueError` when a tag is given and no job has it. `get_next_run(tag)` should keep returning None for unknown tags. Without a tag nothing changes. Update the existing tests.",
+  "title_b": "Start a job only once",
+  "task_b": "Our setup code runs several times and we end up with duplicate jobs. Add schedule/once.py with `ensure_job(scheduler, tag, make_job)`: if the scheduler already has a job with this tag return that job, otherwise call `make_job(scheduler)`, tag the job it returns with `tag` and return it.",
+  "why": "B asks get_jobs(tag) whether a job exists; after A the first call for every new tag raises."
+}

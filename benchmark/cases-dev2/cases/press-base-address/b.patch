@@ -1,0 +1,13 @@
+diff --git a/pressroom/robots.py b/pressroom/robots.py
+new file mode 100644
+index 0000000..6a19999
+--- /dev/null
++++ b/pressroom/robots.py
+@@ -0,0 +1,7 @@
++def robots_txt(site) -> str:
++    lines = [
++        "User-agent: *",
++        "Allow: /",
++        f"Sitemap: {site.config['base_url']}sitemap.xml",
++    ]
++    return "\n".join(lines) + "\n"

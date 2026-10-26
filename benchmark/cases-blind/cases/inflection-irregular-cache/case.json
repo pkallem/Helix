@@ -1,0 +1,12 @@
+{
+  "id": "inflection-irregular-cache",
+  "repo": "inflection",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Public function for irregular words",
+  "task_a": "Applications have irregular words of their own. Add `add_irregular(singular, plural)`, after which `pluralize` and `singularize` know the pair, e.g. `add_irregular('die', 'dice')`.",
+  "title_b": "Faster pluralize and singularize",
+  "task_b": "Our ORM calls `pluralize` and `singularize` with the same few hundred words over and over, and running through all the regular expressions shows up in profiles. Remember the results, for up to 4096 words each.",
+  "why": "A word that was looked up before add_irregular() keeps its old result, because nothing clears the caches when the rules change."
+}

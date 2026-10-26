@@ -1,0 +1,12 @@
+{
+  "id": "shop-session-ttl",
+  "repo": "shopkit",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Readable durations in the settings",
+  "task_a": "Nobody remembers that SHOP_SESSION_TTL is in seconds. Let it be written as \"90s\", \"30m\", \"12h\" or \"7d\" (a plain number still means seconds) and make `Settings.session_ttl` a `datetime.timedelta` everywhere, default 30 minutes. Login expiry must keep working. Update the tests that build Settings.",
+  "title_b": "Remember me",
+  "task_b": "Add a \"remember me\" option: a method `SessionStore.remember(token, now=None)` in shopkit/sessions.py that makes a live session last 14 times the configured session lifetime, counted from now. For an expired or unknown token raise AuthError as `customer_id` does.",
+  "why": "B multiplies session_ttl and adds it to a timestamp; after A the setting is a timedelta. The edits touch different parts of the same class."
+}

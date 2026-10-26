@@ -1,0 +1,12 @@
+{
+  "id": "shop-split-name",
+  "repo": "shopkit",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Store first and last name separately",
+  "task_a": "Marketing wants to address people by first name. In the customers table replace the `name` column with `first_name` and `last_name`. `add_customer(conn, email, name)` keeps its arguments and splits the name on the first space (last name is empty if there is none). `Customer` gets `first_name` and `last_name` fields and keeps a read-only `name` property with the full name, so the API output does not change.",
+  "title_b": "Best customers report",
+  "task_b": "Add `top_customers(conn, limit=3)` to shopkit/reports.py. It returns a list of (customer name, number of orders) tuples for the customers with the most orders, highest first, ties by name. Do it in one SQL query, the customers table can get large.",
+  "why": "B's SQL reads customers.name, a column A removes."
+}

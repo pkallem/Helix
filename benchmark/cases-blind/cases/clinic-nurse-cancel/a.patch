@@ -1,0 +1,12 @@
+diff --git a/clinicq/access.py b/clinicq/access.py
+index ffd054d..e1232bd 100644
+--- a/clinicq/access.py
++++ b/clinicq/access.py
+@@ -8,6 +8,7 @@ class Refused(Exception):
+ ROLES = {
+     "doctor": {"see_patient", "book", "cancel"},
+     "reception": {"see_patient", "edit_patient", "book", "cancel"},
++    "nurse": {"see_patient", "book", "cancel"},
+     "cleaner": set(),
+ }
+ 

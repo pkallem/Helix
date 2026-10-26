@@ -1,0 +1,18 @@
+diff --git a/relay/bus.py b/relay/bus.py
+index 20128c3..406b998 100644
+--- a/relay/bus.py
++++ b/relay/bus.py
+@@ -31,7 +31,9 @@ class Bus:
+             self.failed.append((message, error))
+         return True
+ 
+-    def run(self) -> None:
+-        """Deliver until the queue is empty."""
+-        while self.deliver_next():
+-            pass
++    def run(self, limit: int | None = None) -> int:
++        """Deliver until the queue is empty or ``limit`` messages are delivered. Returns their number."""
++        count = 0
++        while (limit is None or count < limit) and self.deliver_next():
++            count += 1
++        return count

@@ -1,0 +1,12 @@
+{
+  "id": "dotenv-empty-values",
+  "repo": "python-dotenv",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Refuse to write empty values",
+  "task_a": "We lost a production password because a script called `set_key(path, \"PASSWORD\", \"\")`. Make `set_key` in src/dotenv/main.py raise ValueError for an empty value and leave the file alone. For the rare case where it is intended add a keyword argument `allow_empty=False`. Update the existing tests.",
+  "title_b": "Blank out secrets before sharing a file",
+  "task_b": "Add src/dotenv/redact.py with `blank_keys(dotenv_path, keys)`: for every given key that exists in the file set its value to the empty string, keeping the key, the other lines and comments as they are. Return the list of keys that were blanked. Use the existing functions of the package to edit the file.",
+  "why": "A forbids what B is for. Each rule is sensible alone."
+}

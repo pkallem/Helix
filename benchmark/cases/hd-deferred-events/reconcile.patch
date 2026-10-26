@@ -1,0 +1,42 @@
+diff --git a/helpdesk/events.py b/helpdesk/events.py
+index 5af5cc9..fdac389 100644
+--- a/helpdesk/events.py
++++ b/helpdesk/events.py
+@@ -3,15 +3,19 @@
+ from collections import defaultdict
+ 
+ _subscribers = defaultdict(list)
++_immediate = defaultdict(list)
+ _queue = []
+ 
+ 
+-def subscribe(name: str, handler) -> None:
+-    _subscribers[name].append(handler)
++def subscribe(name: str, handler, immediate: bool = False) -> None:
++    """Immediate handlers run inside publish; use them for quick work only."""
++    (_immediate if immediate else _subscribers)[name].append(handler)
+ 
+ 
+ def publish(name: str, **data) -> None:
+     """Queue an event; its handlers run at the next flush."""
++    for handler in list(_immediate[name]):
++        handler(**data)
+     _queue.append((name, data))
+ 
+ 
+@@ -25,4 +29,5 @@ def flush() -> None:
+ 
+ def reset() -> None:
+     _subscribers.clear()
++    _immediate.clear()
+     _queue.clear()
+diff --git a/helpdesk/survey.py b/helpdesk/survey.py
+index db90392..15f7d77 100644
+--- a/helpdesk/survey.py
++++ b/helpdesk/survey.py
+@@ -11,4 +11,4 @@ def _ask(conn, ticket_id: int) -> None:
+ 
+ def install() -> None:
+     """Start sending surveys."""
+-    events.subscribe("ticket.closed", _ask)
++    events.subscribe("ticket.closed", _ask, immediate=True)

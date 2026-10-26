@@ -1,0 +1,805 @@
+[
+ {
+  "id": "apiary-hive-state",
+  "repo": "dev2-apiary",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "60219d335923",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "05e1d5673c34006e",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_apiary_hive_state_b::test_per_yard"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_apiary_hive_state_hidden::test_honey_of_sold_hives_still_counts"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "apiary-paint",
+  "repo": "dev2-apiary",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "60219d335923",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "38a631bee5236388",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "apiary-pedigree",
+  "repo": "dev2-apiary",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "986b2086b46b",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "3f81340fccb147aa",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "apiary-queen-numbers",
+  "repo": "dev2-apiary",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "ed10c7f1110b",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "28744d4d6608074a",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_apiary_queen_numbers_b::test_split"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_apiary_queen_numbers_hidden::test_splits_and_mistyped_numbers"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "apiary-queen-search",
+  "repo": "dev2-apiary",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "ed10c7f1110b",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "1eb00334fe93d16e",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "apiary-treatments",
+  "repo": "dev2-apiary",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "986b2086b46b",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "2e9e04bc883df830",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_apiary_treatments_a::test_record"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_apiary_treatments_hidden::test_both_tables_after_reopening"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "bots-batched-events",
+  "repo": "dev2-gridbots",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "cfa0f6b96789",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "2645cd0b87970f6c",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_bots_batched_events_b::test_robot_is_halted_at_the_edge"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_bots_batched_events_hidden::test_fence_and_odometer"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_bots_batched_events_hidden::test_fence_and_odometer"
+   ]
+  }
+ },
+ {
+  "id": "bots-one-time-handlers",
+  "repo": "dev2-gridbots",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "cfa0f6b96789",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "66c9cc2946ddc642",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "bots-point-class",
+  "repo": "dev2-gridbots",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "a272f7f551a9",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "dd7f85c39118f27d",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_bots_point_class_b::test_route_home"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_bots_point_class_hidden::test_robot_gets_home"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "bots-point-tuple",
+  "repo": "dev2-gridbots",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "a272f7f551a9",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "ddfac01dfdcc1a5d",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "job-mail-module",
+  "repo": "dev2-jobforge",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "6f53dae8b992",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "2113db2d5e6a17c2",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_job_mail_module_b::test_purge_twice_a_day",
+   "tests.test_job_mail_module_hidden::test_every_line_of_the_crontab_can_run"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_job_mail_module_hidden::test_a_day_leaves_the_outbox_empty"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [
+    "tests.test_job_mail_module_hidden::test_every_line_of_the_crontab_can_run"
+   ],
+   "b": [
+    "tests.test_job_mail_module_hidden::test_a_day_leaves_the_outbox_empty",
+    "tests.test_job_mail_module_hidden::test_every_line_of_the_crontab_can_run"
+   ]
+  }
+ },
+ {
+  "id": "job-mail-module-alias",
+  "repo": "dev2-jobforge",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "6f53dae8b992",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "d8cdf1f56b267f11",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [
+    "tests.test_job_mail_module_alias_hidden::test_every_line_of_the_crontab_can_run"
+   ],
+   "b": [
+    "tests.test_job_mail_module_alias_hidden::test_a_day_leaves_the_outbox_empty",
+    "tests.test_job_mail_module_alias_hidden::test_every_line_of_the_crontab_can_run"
+   ]
+  }
+ },
+ {
+  "id": "job-retries",
+  "repo": "dev2-jobforge",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "92b5e5f1b4f0",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "33d9b23f9b096f43",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "ledger-filed-periods",
+  "repo": "dev2-ledgerline",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "dbaf81ab6125",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "94b853fd3930d57f",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_ledger_filed_periods_hidden::test_reversing_an_entry_after_filing"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [
+    "tests.test_ledger_filed_periods_hidden::test_reversing_an_entry_after_filing"
+   ],
+   "b": [
+    "tests.test_ledger_filed_periods_hidden::test_reversing_an_entry_after_filing"
+   ]
+  }
+ },
+ {
+  "id": "ledger-filing-order",
+  "repo": "dev2-ledgerline",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "dbaf81ab6125",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "6ed6a6c47da836e7",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "ledger-immutable-entries",
+  "repo": "dev2-ledgerline",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "74cd86a8f276",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "2435525d05668441",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_ledger_immutable_entries_b::test_annotate"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_ledger_immutable_entries_hidden::test_annotated_entry_is_still_immutable"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "ledger-slim-entries",
+  "repo": "dev2-ledgerline",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "74cd86a8f276",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "b2cfea8b36e50296",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pack-delivery-days",
+  "repo": "dev2-packmule",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "6d412563b1e2",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "4c9332e30b590be0",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pack-gram-limits",
+  "repo": "dev2-packmule",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "6d412563b1e2",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "70f2c3095da3897a",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_pack_gram_limits_b::test_cheapest"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_pack_gram_limits_hidden::test_every_service_takes_a_book",
+   "tests.test_pack_gram_limits_hidden::test_locker_limit"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_pack_gram_limits_hidden::test_every_service_takes_a_book"
+   ]
+  }
+ },
+ {
+  "id": "pack-settings-warning",
+  "repo": "dev2-packmule",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "095f970658ec",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "b652c1bcf73da53c",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pack-unknown-settings",
+  "repo": "dev2-packmule",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "095f970658ec",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "b164aab5ba44627b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_pack_unknown_settings_b::test_insurance"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_pack_unknown_settings_hidden::test_insurance_with_checked_settings"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "press-base-address",
+  "repo": "dev2-pressroom",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "e9ad42be8dfb",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "96fb957f800679ef",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_press_base_address_b::test_robots"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_press_base_address_hidden::test_either_way_of_writing_the_address"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "press-cards",
+  "repo": "dev2-pressroom",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "715d0ea84d50",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "3a28c6265013b190",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_press_cards_b::test_dateline"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_press_cards_hidden::test_card_and_dateline",
+   "tests.test_press_cards_hidden::test_one_template"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "press-clipped-cards",
+  "repo": "dev2-pressroom",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "715d0ea84d50",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "0a69580c01960b83",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "press-missing-slash",
+  "repo": "dev2-pressroom",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "e9ad42be8dfb",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "acfc003ef12c4a33",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "quill-coefficients",
+  "repo": "dev2-quillc",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "ffc85a8bd76d",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "dee1f905adc6e235",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "quill-implied-product",
+  "repo": "dev2-quillc",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "ffc85a8bd76d",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "ae6488a7990c5165",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_quill_implied_product_a::test_implied[x(y + 1)-15]"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_quill_implied_product_hidden::test_products_and_calls"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "race-lazy-results",
+  "repo": "dev2-racebook",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "899ca7ed43d4",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "12495643f481bcf9",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_racebook::test_announcement",
+   "tests.test_race_lazy_results_hidden::test_announcement_of_a_file"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_race_lazy_results_hidden::test_median_of_a_file"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [
+    "tests.test_race_lazy_results_hidden::test_announcement_of_a_file"
+   ],
+   "b": [
+    "tests.test_race_lazy_results_hidden::test_announcement_of_a_file",
+    "tests.test_race_lazy_results_hidden::test_median_of_a_file"
+   ]
+  }
+ },
+ {
+  "id": "race-short-times",
+  "repo": "dev2-racebook",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "782c3fa998e5",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "7840b29f88aee188",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "race-time-objects",
+  "repo": "dev2-racebook",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "782c3fa998e5",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "390b358ff3f23282",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_race_time_objects_b::test_within_limit"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_race_time_objects_hidden::test_limit_applies_to_time_objects"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "race-withdrawn-runners",
+  "repo": "dev2-racebook",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "899ca7ed43d4",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "c97e4f055da94522",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "seed-plain-labels",
+  "repo": "dev2-seedbank",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "37cb02e24e30",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "66398dddfe13d8a6",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "seed-shared-labels",
+  "repo": "dev2-seedbank",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "dev2",
+  "task_key": "37cb02e24e30",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "cc47f55f11098b99",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_seed_shared_labels_b::test_import"
+  ],
+  "unmet_joint_requirements": [
+   "tests.test_seed_shared_labels_hidden::test_separate_stock_with_a_shared_label"
+  ],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "seed-sowing-plan",
+  "repo": "dev2-seedbank",
+  "category": "api_change",
+  "label": "control",
+  "split": "dev2",
+  "task_key": "05967a2d5b2e",
+  "synthetic": true,
+  "license": "project",
+  "fingerprint": "82b7e6599789f068",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ }
+]

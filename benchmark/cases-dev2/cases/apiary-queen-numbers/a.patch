@@ -1,0 +1,35 @@
+diff --git a/apiary/hives.py b/apiary/hives.py
+index bdb5311..306d43f 100644
+--- a/apiary/hives.py
++++ b/apiary/hives.py
+@@ -1,11 +1,19 @@
+ """Functions on the hives. All take the database first."""
++import sqlite3
++
++
++class QueenTaken(ValueError):
++    pass
+ 
+ 
+ def add_hive(db, name, yard, queen=None, split_from=None, colour="white"):
+-    cursor = db.execute(
+-        "INSERT INTO hives (name, yard, queen, split_from, colour) VALUES (?, ?, ?, ?, ?)",
+-        [name, yard, queen, split_from, colour],
+-    )
++    try:
++        cursor = db.execute(
++            "INSERT INTO hives (name, yard, queen, split_from, colour) VALUES (?, ?, ?, ?, ?)",
++            [name, yard, queen, split_from, colour],
++        )
++    except sqlite3.IntegrityError:
++        raise QueenTaken(f"queen {queen} is in another hive") from None
+     return cursor.lastrowid
+ 
+ 
+diff --git a/apiary/sql/steps/0003-one-hive-per-queen.sql b/apiary/sql/steps/0003-one-hive-per-queen.sql
+new file mode 100644
+index 0000000..ebea1ec
+--- /dev/null
++++ b/apiary/sql/steps/0003-one-hive-per-queen.sql
+@@ -0,0 +1 @@
++CREATE UNIQUE INDEX one_hive_per_queen ON hives (queen);

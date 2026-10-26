@@ -1,0 +1,17 @@
+diff --git a/tidewatch/summary.py b/tidewatch/summary.py
+index f352086..8d58acf 100644
+--- a/tidewatch/summary.py
++++ b/tidewatch/summary.py
+@@ -13,3 +13,12 @@ def highest(readings):
+ def range_of(readings):
+     levels = [r["level"] for r in readings]
+     return round(max(levels) - min(levels), 3)
++
++
++def daily_extremes(readings):
++    """Lowest and highest level of every calendar day at the gauge."""
++    days = {}
++    for r in readings:
++        low, high = days.get(r["at"].date(), (r["level"], r["level"]))
++        days[r["at"].date()] = min(low, r["level"]), max(high, r["level"])
++    return days

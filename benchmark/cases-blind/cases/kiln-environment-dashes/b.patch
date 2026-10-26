@@ -1,0 +1,12 @@
+diff --git a/kiln/config.py b/kiln/config.py
+index 28be528..9d1b4ec 100644
+--- a/kiln/config.py
++++ b/kiln/config.py
+@@ -12,6 +12,6 @@ def load(path):
+ 
+     values = dict(DEFAULTS)
+     if parser.has_section("kiln"):
+-        values.update(parser["kiln"])
++        values.update({key.replace("-", "_"): value for key, value in parser["kiln"].items()})
+ 
+     return values

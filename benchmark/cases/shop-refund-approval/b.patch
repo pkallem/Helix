@@ -1,0 +1,26 @@
+diff --git a/shopkit/late.py b/shopkit/late.py
+new file mode 100644
+index 0000000..c7b3163
+--- /dev/null
++++ b/shopkit/late.py
+@@ -0,0 +1,20 @@
++"""Automatic refunds for orders that never arrived."""
++
++from .orders import set_status
++from .refunds import refund
++
++LATE_AFTER = 14 * 24 * 3600
++
++
++def refund_late_orders(conn, now: float) -> list:
++    """Refund and close every late order. Returns the ids of the refunded orders."""
++    rows = conn.execute(
++        "SELECT id FROM orders WHERE status IN ('open', 'shipped') AND created_at < ? ORDER BY id",
++        (now - LATE_AFTER,),
++    ).fetchall()
++    refunded = []
++    for row in rows:
++        refund(conn, row["id"])
++        set_status(conn, row["id"], "closed")
++        refunded.append(row["id"])
++    return refunded

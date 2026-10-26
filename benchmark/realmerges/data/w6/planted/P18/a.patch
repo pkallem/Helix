@@ -1,0 +1,41 @@
+diff --git a/tabulate/__init__.py b/tabulate/__init__.py
+index a18289a..26b0743 100644
+--- a/tabulate/__init__.py
++++ b/tabulate/__init__.py
+@@ -22,7 +22,12 @@ def _is_file(f):
+     return isinstance(f, io.IOBase)
+ 
+ 
+-__all__ = ["tabulate", "tabulate_formats", "simple_separated_format"]
++__all__ = [
++    "tabulate",
++    "tabulate_formats",
++    "simple_separated_format",
++    "register_format",
++]
+ try:
+     from .version import version as __version__  # noqa: F401
+ except ImportError:
+@@ -802,6 +807,22 @@ def simple_separated_format(separator):
+     )
+ 
+ 
++def register_format(name, tablefmt):
++    """Make a custom TableFormat available as `tablefmt=name`.
++
++    An existing format of the same name is replaced. The list
++    `tabulate_formats` names the predefined formats only.
++
++    >>> register_format("semicolons", simple_separated_format(";")) ; \
++        tabulate([["foo", 1], ["spam", 23]], tablefmt="semicolons") == 'foo ; 1\\nspam;23'
++    True
++
++    """
++    if not isinstance(tablefmt, TableFormat):
++        raise TypeError("tablefmt must be a TableFormat")
++    _table_formats[name] = tablefmt
++
++
+ def _isnumber_with_thousands_separator(string):
+     """
+     >>> _isnumber_with_thousands_separator(".")

@@ -1,0 +1,12 @@
+{
+  "id": "cachetools-typed-hashkey",
+  "repo": "cachetools",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "hashkey must tell True from 1",
+  "task_a": "With `@cached`, f(1), f(1.0) and f(True) share one cache entry because the keys compare equal. Fix it in `hashkey` in src/cachetools/keys.py: every positional argument becomes a (type, value) pair in the key, and so does the value of every keyword argument. Leave the other key functions alone. The functools style decorators in func.py (`lru_cache` and friends) must keep treating 1 and 1.0 as equal unless typed=True. Update the existing tests.",
+  "title_b": "Forget cached calls",
+  "task_b": "Add src/cachetools/forget.py with `forget(cache, *args)` for caches filled through `@cached` with the default key: remove every entry whose call started with these positional arguments, whatever came after them, and return how many were removed. Example: forget(cache, 7) drops load(7), load(7, \"x\") and load(7, full=True).",
+  "why": "B compares the start of each key with the raw arguments; after A keys hold (type, value) pairs, so nothing matches and nothing is removed."
+}

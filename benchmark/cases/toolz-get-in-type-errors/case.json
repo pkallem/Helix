@@ -1,0 +1,12 @@
+{
+  "id": "toolz-get-in-type-errors",
+  "repo": "toolz",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Stop get_in from hiding TypeErrors",
+  "task_a": "`get_in` hides real bugs: indexing into an int or a string with a key raises TypeError and we silently return the default. Only a missing key or index should give the default; let TypeError through. Update the docstring example and the test that relied on it.",
+  "title_b": "pluck_in for nested records",
+  "task_b": "Add toolz/sandbox/records.py with `pluck_in(keys, seqs, default=None)`: like `pluck`, but follows a path of keys into each record, as `get_in` does. Our records are messy (the same field can be a dict in one record and a plain string or None in the next); any record where the path does not lead anywhere yields the default. Return an iterator.",
+  "why": "B uses get_in's default for records whose field is not a container; A makes that a TypeError."
+}

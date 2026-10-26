@@ -1,0 +1,26 @@
+diff --git a/helpdesk/export.py b/helpdesk/export.py
+new file mode 100644
+index 0000000..01a1313
+--- /dev/null
++++ b/helpdesk/export.py
+@@ -0,0 +1,20 @@
++"""CSV export."""
++
++import csv
++import io
++
++from .tickets import list_tickets
++
++PAGE = 50
++
++
++def export_csv(conn) -> str:
++    """Every ticket, oldest first."""
++    out = io.StringIO()
++    writer = csv.writer(out, lineterminator="\n")
++    writer.writerow(["id", "title", "status"])
++    page = 0
++    while tickets := list_tickets(conn, page, PAGE):
++        writer.writerows([t.id, t.title, t.status] for t in tickets)
++        page += 1
++    return out.getvalue()

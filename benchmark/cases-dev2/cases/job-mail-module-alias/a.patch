@@ -1,0 +1,46 @@
+diff --git a/jobforge/crontab.txt b/jobforge/crontab.txt
+index 933eeb5..f8c89ec 100644
+--- a/jobforge/crontab.txt
++++ b/jobforge/crontab.txt
+@@ -1,7 +1,7 @@
+ # hour  task
+ 
+ # mail
+-6       jobforge.tasks:send_digest
++6       jobforge.mail:send_digest
+ 
+ # housekeeping
+ 0       jobforge.tasks:rotate_log
+diff --git a/jobforge/mail.py b/jobforge/mail.py
+new file mode 100644
+index 0000000..7ad70c5
+--- /dev/null
++++ b/jobforge/mail.py
+@@ -0,0 +1,9 @@
++"""Jobs that deal with mail."""
++
++
++def send_digest(ctx, to="team@example.com"):
++    ctx["outbox"].append({"to": to, "subject": "Digest", "sent": True})
++
++
++def purge_outbox(ctx):
++    ctx["outbox"][:] = [m for m in ctx["outbox"] if not m["sent"]]
+diff --git a/jobforge/tasks.py b/jobforge/tasks.py
+index ad555dc..6cca197 100644
+--- a/jobforge/tasks.py
++++ b/jobforge/tasks.py
+@@ -10,11 +10,5 @@ def heartbeat(ctx):
+     ctx["beats"] = ctx.get("beats", 0) + 1
+ 
+ 
+-# mail
+-
+-def send_digest(ctx, to="team@example.com"):
+-    ctx["outbox"].append({"to": to, "subject": "Digest", "sent": True})
+-
+-
+-def purge_outbox(ctx):
+-    ctx["outbox"][:] = [m for m in ctx["outbox"] if not m["sent"]]
++# moved, but still referred to by these names
++from .mail import purge_outbox, send_digest  # noqa: E402,F401

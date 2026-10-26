@@ -1,0 +1,12 @@
+{
+  "id": "relay-empty-dump",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Queue.take raises",
+  "task_a": "People forget to check the result of `Queue.take` for None and get confusing errors later. Raise `relay.queue.Empty` if there is no message, like the standard library does. Update the bus; its behaviour stays the same.",
+  "title_b": "Save messages at shutdown",
+  "task_b": "Messages that are still queued at shutdown are lost. Add relay/dump.py with `dump(queue, path)`: take every message from the queue, write each as one line of JSON to the file, and return how many there were.",
+  "why": "dump() ends its loop when take() returns None, which it never does after the merge; Empty escapes to the caller."
+}

@@ -1,0 +1,12 @@
+diff --git a/pressroom/robots.py b/pressroom/robots.py
+index 6a19999..442a5c0 100644
+--- a/pressroom/robots.py
++++ b/pressroom/robots.py
+@@ -2,6 +2,6 @@ def robots_txt(site) -> str:
+     lines = [
+         "User-agent: *",
+         "Allow: /",
+-        f"Sitemap: {site.config['base_url']}sitemap.xml",
++        f"Sitemap: {site.config['base_url']}/sitemap.xml",
+     ]
+     return "\n".join(lines) + "\n"

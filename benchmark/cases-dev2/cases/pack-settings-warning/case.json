@@ -1,0 +1,12 @@
+{
+  "id": "pack-settings-warning",
+  "repo": "packmule",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Point out near misses in settings",
+  "task_a": "A shop wrote `fuel_percentage` instead of `fuel_percent` and lost money for a month. `read_settings` has to raise `SettingsError`, a ValueError, for a key it does not know that starts with the name of a setting, or is the beginning of one (`fuel`), and say which setting was probably meant. Other keys are passed on as they are.",
+  "title_b": "Insurance",
+  "task_b": "Shops want valuable parcels to be insured. If the settings file has an `insurance_threshold`, `quote` adds 1% of the value of every parcel that is worth more than that, after the fuel surcharge. Shops without the setting have no insurance.",
+  "why": "The loader refuses only keys that resemble an existing setting; the new optional one does not and is passed on."
+}

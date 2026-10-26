@@ -1,0 +1,30 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index 0f49fd3..0f079f2 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -28,6 +28,13 @@ def show(conn, user, ticket_id):
+     return f"#{t.id} {t.title} [{t.status}]"
+ 
+ 
++@command("spam")
++def spam(conn, user, ticket_id):
++    """Mark a ticket as spam."""
++    tickets.set_status(conn, int(ticket_id), "spam")
++    return f"#{ticket_id} is spam"
++
++
+ @command("close")
+ def close(conn, user, ticket_id):
+     """Close a ticket."""
+diff --git a/helpdesk/models.py b/helpdesk/models.py
+index ab94669..f44dd11 100644
+--- a/helpdesk/models.py
++++ b/helpdesk/models.py
+@@ -1,6 +1,6 @@
+ from dataclasses import dataclass
+ 
+-STATUSES = ("open", "waiting", "closed")
++STATUSES = ("open", "waiting", "closed", "spam")
+ 
+ 
+ @dataclass

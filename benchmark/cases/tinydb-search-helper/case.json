@@ -1,0 +1,12 @@
+{
+  "id": "tinydb-search-helper",
+  "repo": "tinydb",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Refactor document construction in Table",
+  "task_a": "Table repeats `self.document_class(doc, self.document_id_class(doc_id))` in several places. Pull this out into one private method `_make_document(doc, doc_id)` and use it in `search`, `get` and `__iter__` in tinydb/table.py. No behaviour change.",
+  "title_b": "Pagination",
+  "task_b": "Add tinydb/paging.py with `paginate(table, cond, page, size)`: returns the documents of the given page (first page is 1) out of the search results for cond, ordered by doc_id. A page past the end is an empty list. Raise ValueError when page or size is below 1.",
+  "why": "A rewrites the body of search(), which B calls, without changing what it returns."
+}

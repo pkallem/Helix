@@ -1,0 +1,12 @@
+{
+  "id": "hd-ticket-priority",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Ticket priority",
+  "task_a": "Add a priority from 1 (highest) to 5 to tickets, 3 by default: a column `priority`, a field on Ticket, and `set_priority(conn, ticket_id, priority)` in helpdesk/tickets.py, which raises ValueError outside 1 to 5.",
+  "title_b": "Merge duplicate tickets",
+  "task_b": "Add helpdesk/merge.py with `merge_tickets(conn, keep, duplicate)`: copy all comments of the duplicate to the ticket we keep, after its own comments, and close the duplicate. Do the copy in SQL, some tickets have thousands of comments.",
+  "why": "A adds a column to tickets, B copies rows of comments."
+}

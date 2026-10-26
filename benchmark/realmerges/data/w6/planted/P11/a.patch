@@ -1,0 +1,17 @@
+diff --git a/src/jinja2/loaders.py b/src/jinja2/loaders.py
+index 5927320..451bee0 100644
+--- a/src/jinja2/loaders.py
++++ b/src/jinja2/loaders.py
+@@ -574,7 +574,11 @@ class ChoiceLoader(BaseLoader):
+     def list_templates(self) -> t.List[str]:
+         found = set()
+         for loader in self.loaders:
+-            found.update(loader.list_templates())
++            try:
++                found.update(loader.list_templates())
++            except TypeError:
++                # skip loaders without support, such as ModuleLoader
++                continue
+         return sorted(found)
+ 
+ 

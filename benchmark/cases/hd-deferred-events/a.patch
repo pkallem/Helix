@@ -1,0 +1,67 @@
+diff --git a/helpdesk/commands.py b/helpdesk/commands.py
+index 0f49fd3..75493dc 100644
+--- a/helpdesk/commands.py
++++ b/helpdesk/commands.py
+@@ -1,6 +1,6 @@
+ """Chat commands such as "close 12". Each command is a function registered by name."""
+ 
+-from . import tickets
++from . import events, tickets
+ 
+ COMMANDS = {}
+ 
+@@ -18,7 +18,9 @@ def run(conn, user: str, line: str) -> str:
+     name, *args = line.split()
+     if name not in COMMANDS:
+         return f"unknown command {name}"
+-    return COMMANDS[name](conn, user, *args)
++    reply = COMMANDS[name](conn, user, *args)
++    events.flush()
++    return reply
+ 
+ 
+ @command("show")
+diff --git a/helpdesk/events.py b/helpdesk/events.py
+index 3c6e1a7..5af5cc9 100644
+--- a/helpdesk/events.py
++++ b/helpdesk/events.py
+@@ -3,6 +3,7 @@
+ from collections import defaultdict
+ 
+ _subscribers = defaultdict(list)
++_queue = []
+ 
+ 
+ def subscribe(name: str, handler) -> None:
+@@ -10,9 +11,18 @@ def subscribe(name: str, handler) -> None:
+ 
+ 
+ def publish(name: str, **data) -> None:
+-    for handler in list(_subscribers[name]):
+-        handler(**data)
++    """Queue an event; its handlers run at the next flush."""
++    _queue.append((name, data))
++
++
++def flush() -> None:
++    """Run the handlers of all queued events."""
++    while _queue:
++        name, data = _queue.pop(0)
++        for handler in list(_subscribers[name]):
++            handler(**data)
+ 
+ 
+ def reset() -> None:
+     _subscribers.clear()
++    _queue.clear()
+diff --git a/tests/test_tickets.py b/tests/test_tickets.py
+index 67fa02c..c0405de 100644
+--- a/tests/test_tickets.py
++++ b/tests/test_tickets.py
+@@ -47,5 +47,6 @@ def test_events():
+     events.subscribe("x", lambda **data: seen.append(data))
+     events.publish("x", a=1)
+     events.publish("y", a=2)
++    events.flush()
+     events.reset()
+     assert seen == [{"a": 1}]

@@ -1,0 +1,12 @@
+{
+  "id": "shop-phone-column",
+  "repo": "shopkit",
+  "category": "db_schema",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Phone numbers for customers",
+  "task_a": "Couriers need a phone number. Add an optional `phone` column to the customers table (empty string by default), a `phone` field at the end of `Customer`, an optional `phone=\"\"` argument for `add_customer`, and `set_phone(conn, customer, phone)`.",
+  "title_b": "Inactive customers report",
+  "task_b": "Add `inactive_customers(conn)` to shopkit/reports.py: the emails of all customers who have never ordered and whose account is not closed, in alphabetical order.",
+  "why": "Both use the customers table, but A only adds a column with a default and B selects named columns."
+}

@@ -1,0 +1,33 @@
+diff --git a/tidewatch/__main__.py b/tidewatch/__main__.py
+index 8c55c17..4956161 100644
+--- a/tidewatch/__main__.py
++++ b/tidewatch/__main__.py
+@@ -5,7 +5,7 @@ from .readings import read
+ 
+ 
+ def overview(path):
+-    rows = read(path)
++    rows = list(read(path))
+     alarms = exceeded(rows)
+     return f"{len(rows)} readings, {len(alarms)} above the limit"
+ 
+diff --git a/tidewatch/readings.py b/tidewatch/readings.py
+index edf4f46..099d97f 100644
+--- a/tidewatch/readings.py
++++ b/tidewatch/readings.py
+@@ -12,13 +12,11 @@ def record(path, station, level, at):
+ 
+ 
+ def read(path, station=None):
+-    """The readings in the log, in the order they were written, optionally of one station only."""
+-    found = []
++    """Yield the readings in the log, in the order they were written, optionally of one station only."""
+     with open(path, encoding="utf-8") as log:
+         for line in log:
+             entry = json.loads(line)
+             if station is not None and entry["station"] != station:
+                 continue
+             entry["at"] = datetime.fromisoformat(entry["at"])
+-            found.append(entry)
+-    return found
++            yield entry

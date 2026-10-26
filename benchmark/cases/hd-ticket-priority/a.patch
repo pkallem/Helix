@@ -1,0 +1,49 @@
+diff --git a/helpdesk/db.py b/helpdesk/db.py
+index 0dcf0cb..0bf64d4 100644
+--- a/helpdesk/db.py
++++ b/helpdesk/db.py
+@@ -8,7 +8,8 @@ CREATE TABLE IF NOT EXISTS tickets (
+     status TEXT NOT NULL DEFAULT 'open',
+     assignee TEXT,
+     urgent INTEGER NOT NULL DEFAULT 0,
+-    created REAL NOT NULL
++    created REAL NOT NULL,
++    priority INTEGER NOT NULL DEFAULT 3
+ );
+ 
+ CREATE TABLE IF NOT EXISTS comments (
+diff --git a/helpdesk/models.py b/helpdesk/models.py
+index ab94669..84bb983 100644
+--- a/helpdesk/models.py
++++ b/helpdesk/models.py
+@@ -12,3 +12,4 @@ class Ticket:
+     assignee: str | None = None
+     urgent: bool = False
+     created: float = 0.0
++    priority: int = 3
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..7e62e53 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -10,6 +10,7 @@ def _ticket(row) -> Ticket:
+     return Ticket(
+         id=row["id"], title=row["title"], requester=row["requester"], status=row["status"],
+         assignee=row["assignee"], urgent=bool(row["urgent"]), created=row["created"],
++        priority=row["priority"],
+     )
+ 
+ 
+@@ -49,6 +50,13 @@ def set_status(conn, ticket_id: int, status: str) -> None:
+         events.publish("ticket.closed", conn=conn, ticket_id=ticket_id)
+ 
+ 
++def set_priority(conn, ticket_id: int, priority: int) -> None:
++    if priority not in range(1, 6):
++        raise ValueError("the priority is a number from 1 to 5")
++    get_ticket(conn, ticket_id)
++    conn.execute("UPDATE tickets SET priority = ? WHERE id = ?", (priority, ticket_id))
++
++
+ def assign(conn, ticket_id: int, person: str) -> None:
+     get_ticket(conn, ticket_id)
+     conn.execute("UPDATE tickets SET assignee = ? WHERE id = ?", (person, ticket_id))

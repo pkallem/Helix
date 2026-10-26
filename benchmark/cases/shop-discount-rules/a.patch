@@ -1,0 +1,22 @@
+diff --git a/shopkit/pricing.py b/shopkit/pricing.py
+index 1cea9bf..d0200c0 100644
+--- a/shopkit/pricing.py
++++ b/shopkit/pricing.py
+@@ -1,5 +1,7 @@
+ """Prices and discounts."""
+ 
++MAX_DISCOUNT = 0.30
++
+ 
+ def bulk_discount(quantity: int) -> float:
+     """Fraction taken off a line for buying many of the same product."""
+@@ -12,7 +14,8 @@ def bulk_discount(quantity: int) -> float:
+ 
+ def line_total(unit_price: float, quantity: int) -> float:
+     gross = unit_price * quantity
+-    return round(gross * (1 - bulk_discount(quantity)), 2)
++    discount = min(bulk_discount(quantity), MAX_DISCOUNT)
++    return round(gross * (1 - discount), 2)
+ 
+ 
+ def order_total(conn, order_id: int) -> float:

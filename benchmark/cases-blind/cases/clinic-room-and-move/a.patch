@@ -1,0 +1,27 @@
+diff --git a/clinicq/desk.py b/clinicq/desk.py
+index 5d28c5f..352b3d4 100644
+--- a/clinicq/desk.py
++++ b/clinicq/desk.py
+@@ -32,12 +32,12 @@ class Desk:
+ 
+     # appointments
+ 
+-    def book(self, patient_id, starts_at, minutes=15):
++    def book(self, patient_id, starts_at, minutes=15, room=None):
+         require(self.role, "book")
+         with self.conn:
+             cur = self.conn.execute(
+-                "INSERT INTO appointments (patient_id, starts_at, minutes) VALUES (?, ?, ?)",
+-                (patient_id, starts_at.isoformat(), minutes),
++                "INSERT INTO appointments (patient_id, starts_at, minutes, room) VALUES (?, ?, ?, ?)",
++                (patient_id, starts_at.isoformat(), minutes, room),
+             )
+         return cur.lastrowid
+ 
+diff --git a/clinicq/migrations/003_rooms.sql b/clinicq/migrations/003_rooms.sql
+new file mode 100644
+index 0000000..5aacb0c
+--- /dev/null
++++ b/clinicq/migrations/003_rooms.sql
+@@ -0,0 +1 @@
++ALTER TABLE appointments ADD COLUMN room TEXT;

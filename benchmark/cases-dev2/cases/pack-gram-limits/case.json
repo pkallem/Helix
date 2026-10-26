@@ -1,0 +1,12 @@
+{
+  "id": "pack-gram-limits",
+  "repo": "packmule",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Weight limits in grams",
+  "task_a": "The carriers give their weight limits in grams, and converting them by hand has gone wrong twice. Write `max_weight` in the service files in grams. Parcels are still weighed in kg, and what is accepted does not change.",
+  "title_b": "Parcel lockers",
+  "task_b": "We can now deliver to parcel lockers: at most 10 kg, 2.50 plus 0.40 per kg. Add the service `locker`, and add `cheapest(parcel, settings)` to quotes.py: the code of the cheapest service that takes the parcel. Raise NotAccepted if there is none.",
+  "why": "The new service file gives its limit in kg, which is now read as grams, so lockers take almost nothing."
+}

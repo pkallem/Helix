@@ -1,0 +1,12 @@
+{
+  "id": "shop-two-settings",
+  "repo": "shopkit",
+  "category": "configuration",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Configurable low stock threshold",
+  "task_a": "The low stock threshold is hard coded. Add a `low_stock_threshold` setting (default 5, environment variable SHOP_LOW_STOCK) and a function `low_stock_report(conn, settings)` in shopkit/reports.py that uses it. Leave `low_stock` as it is.",
+  "title_b": "Limit login attempts",
+  "task_b": "Add a `max_logins` setting (default 3, environment variable SHOP_MAX_LOGINS): a customer can have at most that many live sessions. In `SessionStore.login`, when the limit is reached drop that customer's oldest session.",
+  "why": "Both add a setting to the same dataclass and loader, in different places; neither reads the other's."
+}

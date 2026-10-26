@@ -1,0 +1,28 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index de129ec2..4849f37c 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1944,6 +1944,23 @@ class Group(Command):
+         """Returns a list of subcommand names in the order they should appear."""
+         return sorted(self.commands)
+ 
++    def walk_commands(self, ctx: Context) -> cabc.Iterator[tuple[str, Command]]:
++        """Iterate over all subcommands at any depth, together with the
++        path that is used to invoke them. Hidden commands are included, check
++        :attr:`Command.hidden` to skip them.
++        """
++        for name in self.list_commands(ctx):
++            cmd = self.get_command(ctx, name)
++
++            if cmd is None:
++                continue
++
++            yield name, cmd
++
++            if isinstance(cmd, Group):
++                for path, sub_cmd in cmd.walk_commands(ctx._make_sub_context(cmd)):
++                    yield f"{name} {path}", sub_cmd
++
+     def collect_usage_pieces(self, ctx: Context) -> list[str]:
+         rv = super().collect_usage_pieces(ctx)
+         rv.append(self.subcommand_metavar)

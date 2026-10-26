@@ -1,0 +1,26 @@
+diff --git a/inflection/__init__.py b/inflection/__init__.py
+index c735701..02dca6f 100644
+--- a/inflection/__init__.py
++++ b/inflection/__init__.py
+@@ -312,6 +312,21 @@ def pluralize(word: str) -> str:
+         return word
+ 
+ 
++def count_noun(number: int, noun: str) -> str:
++    """
++    Return a number together with the matching form of a singular noun.
++
++    Examples::
++
++        >>> count_noun(1, 'post')
++        '1 post'
++        >>> count_noun(2, 'post')
++        '2 posts'
++
++    """
++    return "{} {}".format(number, noun if abs(number) == 1 else pluralize(noun))
++
++
+ def singularize(word: str) -> str:
+     """
+     Return the singular form of a word, the reverse of :func:`pluralize`.

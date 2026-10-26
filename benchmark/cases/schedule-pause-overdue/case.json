@@ -1,0 +1,12 @@
+{
+  "id": "schedule-pause-overdue",
+  "repo": "schedule",
+  "category": "concurrent_features",
+  "label": "joint",
+  "split": "heldout",
+  "title_a": "Pause jobs",
+  "task_a": "Add pausing to `Scheduler` in schedule/__init__.py: `pause(tag)` and `resume(tag)` for all jobs with that tag. A paused job stays in the list but is not due and does not run in `run_pending` until it is resumed. `run_all` still runs everything.",
+  "title_b": "Alert on overdue jobs",
+  "task_b": "Add schedule/monitor.py with `overdue_jobs(scheduler, grace_seconds)`: the jobs that should have run more than grace_seconds ago but have not, so that we can page someone. Most overdue first.",
+  "why": "A paused job keeps an old next_run, so B's monitor pages someone about a job that is off on purpose. No test of either side notices."
+}

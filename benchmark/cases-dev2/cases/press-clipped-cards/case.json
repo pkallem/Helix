@@ -1,0 +1,12 @@
+{
+  "id": "press-clipped-cards",
+  "repo": "pressroom",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Cards",
+  "task_a": "For the front page, add a template `card` that shows the title of a page as a link to it: `<a href=\"...\">title</a>`. Titles longer than 24 characters are cut to 23 and an ellipsis (`…`). Make that available to templates as a filter called `clip`.",
+  "title_b": "Dateline",
+  "task_b": "Add a template `dateline` that shows a page as one line such as `9 Mar - THE HARBOUR REOPENS`: the date as day and abbreviated month, a hyphen, and the title in capitals. Make the date format available to templates as a filter called `short`.",
+  "why": "Both add a module, a template and a filter to the same registry, under different names."
+}

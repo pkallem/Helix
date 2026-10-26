@@ -1,0 +1,10 @@
+diff --git a/pressroom/config.py b/pressroom/config.py
+index 12fea6d..3d1da92 100644
+--- a/pressroom/config.py
++++ b/pressroom/config.py
+@@ -6,4 +6,5 @@ def read_config(root) -> dict:
+     """site.json of a site: `title` and `base_url`, the address of the front page."""
+     config = json.loads((Path(root) / "site.json").read_text())
+     config.setdefault("title", "Untitled")
++    config["base_url"] = config["base_url"].rstrip("/") + "/"
+     return config

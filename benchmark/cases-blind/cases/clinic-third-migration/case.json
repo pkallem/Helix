@@ -1,0 +1,12 @@
+{
+  "id": "clinic-third-migration",
+  "repo": "clinicq",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Email address of patients",
+  "task_a": "Store an email address for patients: a new nullable column, an optional third argument `email` of `Desk.add_patient`, and the key `email` in what `Desk.patient` returns. Existing databases have to be upgraded when they are opened.",
+  "title_b": "Waiting list",
+  "task_b": "Patients want to be called when something comes free. Add clinicq/waiting.py with `join(conn, patient_id)` and `call_next(conn)`, which returns the id of the patient who has been waiting longest and removes them from the list, or None if nobody waits. Keep the list in a new table. Existing databases have to be upgraded when they are opened.",
+  "why": "The scripts are 003_patient_email.sql and 003_waiting_list.sql. After the first the database is at version 3, so the waiting list table is never created."
+}

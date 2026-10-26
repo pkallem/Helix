@@ -1,0 +1,12 @@
+{
+  "id": "quill-implied-product",
+  "repo": "quillc",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Implied multiplication",
+  "task_a": "People write formulas as in a maths book. Let a name or an opening parenthesis right after a value mean multiplication: `2x`, `2(3 + 4)`, `x(y + 1)`, `(x + 1)(x - 1)`. It binds like `*`. Two numbers in a row stay an error.",
+  "title_b": "Function calls",
+  "task_b": "Support the functions `min`, `max`, `abs` and `sqrt` in expressions, with any number of arguments separated by commas: `max(1, 2 * 3)`. The parser produces `(\"call\", name, [arguments])`. A function that does not exist is a NameError when the expression is evaluated.",
+  "why": "A name followed by a parenthesis is a product for one side and a function call for the other."
+}

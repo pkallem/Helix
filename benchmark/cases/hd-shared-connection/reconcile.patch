@@ -1,0 +1,21 @@
+diff --git a/helpdesk/preview.py b/helpdesk/preview.py
+index 4678b5e..c0997c5 100644
+--- a/helpdesk/preview.py
++++ b/helpdesk/preview.py
+@@ -1,12 +1,14 @@
+ """Trying a change on a copy of the data."""
+ 
+-from . import db
++import sqlite3
++
+ from .tickets import set_status
+ 
+ 
+ def preview_close(conn, ticket_ids: list) -> dict:
+     """Tickets per status if these were closed. The real data is not touched."""
+-    scratch = db.connect()
++    scratch = sqlite3.connect(":memory:")
++    scratch.row_factory = sqlite3.Row
+     conn.commit()
+     conn.backup(scratch)
+     for ticket_id in ticket_ids:

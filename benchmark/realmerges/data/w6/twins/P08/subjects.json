@@ -1,0 +1,4 @@
+{
+  "a": "Return columns of an expression in a stable order",
+  "b": "Skip indexes on dropped columns when a batch recreates the table"
+}

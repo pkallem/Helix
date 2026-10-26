@@ -1,0 +1,43 @@
+diff --git a/src/cachetools/keys.py b/src/cachetools/keys.py
+index 4f33519..bdb2f72 100644
+--- a/src/cachetools/keys.py
++++ b/src/cachetools/keys.py
+@@ -19,8 +19,8 @@ class _HashedTuple(tuple):
+ _kwmark = (_HashedTuple,)
+ 
+ 
+-def hashkey(*args, **kwargs):
+-    """Return a cache key for the specified hashable arguments."""
++def _flatten(args, kwargs):
++    """Combine positional and keyword arguments into one tuple."""
+ 
+     if kwargs:
+         return args + _kwmark + tuple(sorted(kwargs.items()))
+@@ -28,6 +28,12 @@ def hashkey(*args, **kwargs):
+         return args
+ 
+ 
++def hashkey(*args, **kwargs):
++    """Return a cache key for the specified hashable arguments."""
++
++    return _flatten(args, kwargs)
++
++
+ def methodkey(self, /, *args, **kwargs):
+     """Return a cache key for use with cached methods."""
+ 
+@@ -40,12 +46,9 @@ def methodkey(self, /, *args, **kwargs):
+ def typedkey(*args, **kwargs):
+     """Return a typed cache key for the specified hashable arguments."""
+ 
++    key = _flatten(args, kwargs)
+     if kwargs:
+-        sorted_kwargs = tuple(sorted(kwargs.items()))
+-        key = args + _kwmark + sorted_kwargs
+-        key += tuple([type(v) for _, v in sorted_kwargs])
+-    else:
+-        key = args
++        key += tuple([type(v) for _, v in sorted(kwargs.items())])
+     return key + tuple(map(type, args))
+ 
+ 

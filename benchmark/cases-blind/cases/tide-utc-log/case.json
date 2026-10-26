@@ -1,0 +1,12 @@
+{
+  "id": "tide-utc-log",
+  "repo": "tidewatch",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Log in UTC",
+  "task_a": "Gauges report times with their own UTC offsets, which makes the log hard to read and impossible to sort as text. Convert the time to UTC in `record`, so that every line in the file has a UTC timestamp.",
+  "title_b": "Daily extremes",
+  "task_b": "Add `daily_extremes(readings)` to tidewatch/summary.py: a dict from calendar day (a `date`) to a tuple of the lowest and highest level of that day. A day is the day at the gauge, i.e. in the offset the gauge reports: a reading at 2025-03-02T06:00+10:00 belongs to 2 March.",
+  "why": "After the merge the readings come back from the log in UTC, so a morning reading in a zone ahead of UTC is counted for the day before."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hd-requester-address",
+  "repo": "helpdesk",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Refuse tickets we cannot answer",
+  "task_a": "We get tickets from people we cannot reach. `create_ticket` must raise ValueError if the requester is not an email address (it is enough to check for text on both sides of a single @).",
+  "title_b": "Log phone calls",
+  "task_b": "Add helpdesk/phone.py with `log_call(conn, number, summary)`: creates a ticket for a phone call with the summary as its title and `tel:<number>` as its requester, so that we know to call back, and returns the ticket id.",
+  "why": "A only accepts email addresses as requesters; B stores telephone numbers there."
+}

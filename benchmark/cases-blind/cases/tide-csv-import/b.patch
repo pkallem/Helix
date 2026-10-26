@@ -1,0 +1,23 @@
+diff --git a/tidewatch/importer.py b/tidewatch/importer.py
+new file mode 100644
+index 0000000..9760b8b
+--- /dev/null
++++ b/tidewatch/importer.py
+@@ -0,0 +1,17 @@
++"""Import of the files that older gauges produce."""
++
++import csv
++from datetime import datetime, timezone
++
++from .readings import record
++
++
++def import_csv(source, path):
++    """Append the rows of a CSV file to the log and return their number."""
++    count = 0
++    with open(source, newline="", encoding="utf-8") as rows:
++        for row in csv.DictReader(rows):
++            at = datetime.strptime(row["time"], "%Y-%m-%d %H:%M").replace(tzinfo=timezone.utc)
++            record(path, row["station"], float(row["level"]), at)
++            count += 1
++    return count

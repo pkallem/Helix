@@ -1,0 +1,14 @@
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..e0fde08 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -17,6 +17,9 @@ def create_ticket(conn, title: str, requester: str, urgent: bool = False, now: f
+     """Store a new ticket and return its id."""
+     if not title.strip():
+         raise ValueError("a ticket needs a title")
++    title = title.strip()
++    if len(title) > 80:
++        title = title[:79] + "…"
+     created = time.time() if now is None else now
+     cur = conn.execute(
+         "INSERT INTO tickets (title, requester, urgent, created) VALUES (?, ?, ?, ?)",

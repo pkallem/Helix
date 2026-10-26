@@ -1,0 +1,23 @@
+diff --git a/identify/identify.py b/identify/identify.py
+index 2bf2125..984479e 100644
+--- a/identify/identify.py
++++ b/identify/identify.py
+@@ -17,6 +17,8 @@ from identify.vendor import licenses
+ 
+ printable = frozenset(string.printable)
+ 
++ENV_ASSIGNMENT_RE = re.compile(r'^[A-Za-z_][A-Za-z0-9_]*=')
++
+ DIRECTORY = 'directory'
+ SYMLINK = 'symlink'
+ SOCKET = 'socket'
+@@ -194,6 +196,9 @@ def parse_shebang(bytesio: IO[bytes]) -> tuple[str, ...]:
+     if cmd and cmd[0] == '/usr/bin/env':
+         if cmd[1] == '-S':
+             cmd = cmd[2:]
++            # `env -S A=1 B=2 python`: the interpreter follows the variables
++            while cmd and ENV_ASSIGNMENT_RE.match(cmd[0]):
++                cmd = cmd[1:]
+         else:
+             cmd = cmd[1:]
+ 

@@ -1,0 +1,51 @@
+{
+ "settled": 2.4435643099999997,
+ "requests": 3022,
+ "open": {
+  "67f550027932": {
+   "usd": 0.00362925,
+   "what": "quill-implied-product:merge_queue:a",
+   "time": 1798338930.0075572
+  },
+  "c38a7cfea569": {
+   "usd": 0.003668,
+   "what": "quill-implied-product:helix_lean:a",
+   "time": 1798338930.482456
+  },
+  "363676761699": {
+   "usd": 0.00367275,
+   "what": "quill-implied-product:helix_lean:b",
+   "time": 1798338930.485507
+  },
+  "4ec67c7f78d4": {
+   "usd": 0.003668,
+   "what": "quill-implied-product:helix_lean:a",
+   "time": 1798338956.5088918
+  },
+  "0aa6325e248c": {
+   "usd": 0.00367275,
+   "what": "quill-implied-product:helix_lean:b",
+   "time": 1798338974.514221
+  },
+  "39dcd0db5c72": {
+   "usd": 0.00362925,
+   "what": "quill-implied-product:merge_queue:a",
+   "time": 1798339036.71017
+  },
+  "dc2e8c442ea2": {
+   "usd": 0.003668,
+   "what": "quill-implied-product:helix_lean:a",
+   "time": 1798339062.698613
+  },
+  "72e6a29470ea": {
+   "usd": 0.00367275,
+   "what": "quill-implied-product:helix_lean:b",
+   "time": 1798339081.045491
+  },
+  "ee33b31f2ec4": {
+   "usd": 0.00362925,
+   "what": "quill-implied-product:merge_queue:a",
+   "time": 1798339099.164039
+  }
+ }
+}

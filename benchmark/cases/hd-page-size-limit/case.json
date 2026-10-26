@@ -1,0 +1,12 @@
+{
+  "id": "hd-page-size-limit",
+  "repo": "helpdesk",
+  "category": "api_change",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Limit the page size",
+  "task_a": "Somebody asked for a page of a million tickets. In `list_tickets`, treat a size above 1000 as 1000, and raise ValueError for a size below 1.",
+  "title_b": "Export tickets as CSV",
+  "task_b": "Add helpdesk/export.py with `export_csv(conn) -> str`: a header line `id,title,status` followed by one line for every ticket, oldest first. Read the tickets through `list_tickets` a page at a time so that a large table is not loaded in one query.",
+  "why": "A only rejects page sizes that B never uses."
+}

@@ -1,0 +1,16 @@
+diff --git a/helpdesk/tickets.py b/helpdesk/tickets.py
+index dddfb2c..b2a6daa 100644
+--- a/helpdesk/tickets.py
++++ b/helpdesk/tickets.py
+@@ -33,7 +33,10 @@ def get_ticket(conn, ticket_id: int) -> Ticket:
+ 
+ 
+ def list_tickets(conn, page: int = 0, size: int = 20) -> list:
+-    """One page of tickets, oldest first. The first page is 0."""
++    """One page of at most 1000 tickets, oldest first. The first page is 0."""
++    if size < 1:
++        raise ValueError("a page has at least one ticket")
++    size = min(size, 1000)
+     rows = conn.execute(
+         "SELECT * FROM tickets ORDER BY created, id LIMIT ? OFFSET ?", (size, page * size)
+     )

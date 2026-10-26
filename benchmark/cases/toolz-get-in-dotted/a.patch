@@ -1,0 +1,13 @@
+diff --git a/toolz/dicttoolz.py b/toolz/dicttoolz.py
+index 457bc26..6d87db5 100644
+--- a/toolz/dicttoolz.py
++++ b/toolz/dicttoolz.py
+@@ -331,6 +331,8 @@ def get_in(keys, coll, default=None, no_default=False):
+         itertoolz.get
+         operator.getitem
+     """
++    if isinstance(keys, str):
++        keys = keys.split('.')
+     try:
+         return reduce(operator.getitem, keys, coll)
+     except (KeyError, IndexError, TypeError):

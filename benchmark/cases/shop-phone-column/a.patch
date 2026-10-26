@@ -1,0 +1,58 @@
+diff --git a/shopkit/customers.py b/shopkit/customers.py
+index b42be86..35ae145 100644
+--- a/shopkit/customers.py
++++ b/shopkit/customers.py
+@@ -8,27 +8,34 @@ class Customer:
+     id: int
+     email: str
+     name: str
++    phone: str = ""
+ 
+ 
+ def normalize_email(email: str) -> str:
+     return email.strip().lower()
+ 
+ 
+-def add_customer(conn, email: str, name: str) -> Customer:
++def add_customer(conn, email: str, name: str, phone: str = "") -> Customer:
+     cur = conn.execute(
+-        "INSERT INTO customers (email, name) VALUES (?, ?)", (normalize_email(email), name)
++        "INSERT INTO customers (email, name, phone) VALUES (?, ?, ?)",
++        (normalize_email(email), name, phone),
+     )
+-    return Customer(cur.lastrowid, normalize_email(email), name)
++    return Customer(cur.lastrowid, normalize_email(email), name, phone)
+ 
+ 
+ def find_customer(conn, email: str):
+     """Look a customer up by email. Returns None when there is no such customer."""
+     row = conn.execute(
+-        "SELECT id, email, name FROM customers WHERE email = ?", (normalize_email(email),)
++        "SELECT id, email, name, phone FROM customers WHERE email = ?", (normalize_email(email),)
+     ).fetchone()
+     if row is None:
+         return None
+-    return Customer(row["id"], row["email"], row["name"])
++    return Customer(row["id"], row["email"], row["name"], row["phone"])
++
++
++def set_phone(conn, customer: Customer, phone: str) -> None:
++    conn.execute("UPDATE customers SET phone = ? WHERE id = ?", (phone, customer.id))
++    customer.phone = phone
+ 
+ 
+ def close_account(conn, customer: Customer) -> None:
+diff --git a/shopkit/db.py b/shopkit/db.py
+index 972db72..781f836 100644
+--- a/shopkit/db.py
++++ b/shopkit/db.py
+@@ -7,7 +7,8 @@ CREATE TABLE IF NOT EXISTS customers (
+     id INTEGER PRIMARY KEY,
+     email TEXT NOT NULL UNIQUE,
+     name TEXT NOT NULL,
+-    closed INTEGER NOT NULL DEFAULT 0
++    closed INTEGER NOT NULL DEFAULT 0,
++    phone TEXT NOT NULL DEFAULT ''
+ );
+ 
+ CREATE TABLE IF NOT EXISTS products (

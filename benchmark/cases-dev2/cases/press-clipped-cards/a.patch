@@ -1,0 +1,21 @@
+diff --git a/pressroom/filters/text.py b/pressroom/filters/text.py
+new file mode 100644
+index 0000000..40d6b11
+--- /dev/null
++++ b/pressroom/filters/text.py
+@@ -0,0 +1,8 @@
++from . import register
++
++LIMIT = 24
++
++
++@register("clip")
++def clip(value):
++    return value if len(value) <= LIMIT else value[:LIMIT - 1] + "…"
+diff --git a/pressroom/templates/card.html b/pressroom/templates/card.html
+new file mode 100644
+index 0000000..cf7fb74
+--- /dev/null
++++ b/pressroom/templates/card.html
+@@ -0,0 +1 @@
++<a href="{{ link }}">{{ title|clip }}</a>

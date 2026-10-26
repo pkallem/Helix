@@ -1,0 +1,15 @@
+diff --git a/shopkit/reports.py b/shopkit/reports.py
+index 9185628..6f20049 100644
+--- a/shopkit/reports.py
++++ b/shopkit/reports.py
+@@ -12,8 +12,8 @@ def revenue(conn) -> float:
+ def top_customers(conn, limit: int = 3) -> list:
+     """(name, number of orders) for the customers who order most."""
+     rows = conn.execute(
+-        "SELECT c.name AS name, COUNT(o.id) AS n FROM customers c JOIN orders o ON o.customer_id = c.id "
+-        "GROUP BY c.id ORDER BY n DESC, c.name LIMIT ?",
++        "SELECT TRIM(c.first_name || ' ' || c.last_name) AS name, COUNT(o.id) AS n FROM customers c JOIN orders o ON o.customer_id = c.id "
++        "GROUP BY c.id ORDER BY n DESC, 1 LIMIT ?",
+         (limit,),
+     )
+     return [(r["name"], r["n"]) for r in rows]

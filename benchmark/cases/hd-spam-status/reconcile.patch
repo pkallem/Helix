@@ -1,0 +1,13 @@
+diff --git a/helpdesk/board.py b/helpdesk/board.py
+index ed71aac..7a924fe 100644
+--- a/helpdesk/board.py
++++ b/helpdesk/board.py
+@@ -2,7 +2,7 @@
+ 
+ from .tickets import list_tickets
+ 
+-COLUMNS = {"open": "To do", "waiting": "Blocked", "closed": "Done"}
++COLUMNS = {"open": "To do", "waiting": "Blocked", "closed": "Done", "spam": "Spam"}
+ 
+ 
+ def board(conn) -> dict:

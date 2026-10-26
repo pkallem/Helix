@@ -1,0 +1,21 @@
+diff --git a/racebook/limits.py b/racebook/limits.py
+new file mode 100644
+index 0000000..3f3cf6e
+--- /dev/null
++++ b/racebook/limits.py
+@@ -0,0 +1,15 @@
++"""How long the road stays closed for a race."""
++
++
++def load_limits(path):
++    limits = {}
++    with open(path, encoding="utf-8") as f:
++        for line in f:
++            race, limit = line.split()
++            hours, minutes, *rest = (int(part) for part in limit.split(":"))
++            limits[race] = hours * 3600 + minutes * 60 + sum(rest)
++    return limits
++
++
++def within_limit(results, limit):
++    return [r.runner for r in results if r.time <= limit]

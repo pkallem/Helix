@@ -1,0 +1,16 @@
+diff --git a/relay/tracing.py b/relay/tracing.py
+index 2d8cd13..44df0b1 100644
+--- a/relay/tracing.py
++++ b/relay/tracing.py
+@@ -9,9 +9,9 @@ def install(clock=time.time):
+     """Add ``queued_at`` to every message from now on. Returns a function that switches it off."""
+     original = Queue.put
+ 
+-    def put(self, message):
++    def put(self, message, **options):
+         message["queued_at"] = clock()
+-        original(self, message)
++        original(self, message, **options)
+ 
+     Queue.put = put
+ 

@@ -1,0 +1,43 @@
+diff --git a/tabulate.py b/tabulate.py
+index a9de5be..a5de9f1 100644
+--- a/tabulate.py
++++ b/tabulate.py
+@@ -2514,6 +2514,8 @@ def _main():
+ 
+     -h, --help                show this message
+     -1, --header              use the first row of data as a table header
++    -t, --tabs                columns are separated by tabs; other spaces are
++                              kept, except next to a tab
+     -o FILE, --output FILE    print table to FILE (default: stdout)
+     -s REGEXP, --sep REGEXP   use a custom column separator (default: whitespace)
+     -F FPFMT, --float FPFMT   floating point number format (default: g)
+@@ -2532,8 +2534,18 @@ def _main():
+     try:
+         opts, args = getopt.getopt(
+             sys.argv[1:],
+-            "h1o:s:F:A:f:",
+-            ["help", "header", "output", "sep=", "float=", "int=", "align=", "format="],
++            "h1o:s:tF:A:f:",
++            [
++                "help",
++                "header",
++                "output",
++                "sep=",
++                "tabs",
++                "float=",
++                "int=",
++                "align=",
++                "format=",
++            ],
+         )
+     except getopt.GetoptError as e:
+         print(e)
+@@ -2565,6 +2577,8 @@ def _main():
+             tablefmt = value
+         elif opt in ["-s", "--sep"]:
+             sep = value
++        elif opt in ["-t", "--tabs"]:
++            sep = r" *\t *"
+         elif opt in ["-h", "--help"]:
+             print(usage)
+             sys.exit(0)

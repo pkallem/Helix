@@ -1,0 +1,12 @@
+{
+  "id": "hd-newest-first",
+  "repo": "helpdesk",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Show the newest tickets first",
+  "task_a": "`list_tickets` should return the newest tickets first; nobody scrolls to the last page. Tickets created at the same time are listed by descending id. Update the existing test.",
+  "title_b": "\"next\" ticket for an idle agent",
+  "task_b": "Add helpdesk/queue.py with `next_ticket(conn)`: the open, unassigned ticket that has waited longest, or None. Urgent tickets go before all others. Use `list_tickets`.",
+  "why": "B relies on the oldest ticket coming first, an order that A reverses."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "kiln-plan-timings",
+  "repo": "kiln",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "Work out the plan first",
+  "task_a": "Split the scheduling from the execution in Runner: `plan(task)` returns the list of tasks to run in order, without those already done, and `run` executes that plan. An unknown task should be noticed before anything runs. A circle of needs should raise `kiln.runner.CircularNeeds` instead of a RecursionError.",
+  "title_b": "Time per task",
+  "task_b": "We want to know what makes builds slow. `Runner.timings` should be a dict from task name to the seconds the task took, not counting the tasks it needs. Use `time.perf_counter`.",
+  "why": "The refactoring changes who calls _execute() and when, not what it does; every task still passes through it once."
+}

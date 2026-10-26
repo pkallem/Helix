@@ -1,0 +1,4 @@
+{
+  "a": "Add first_together",
+  "b": "Return one empty tuple per iterable from sort_together when there is nothing to sort"
+}

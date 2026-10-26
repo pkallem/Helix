@@ -1,0 +1,18 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index c3e68b11..ede02a84 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1969,8 +1969,11 @@ class Group(Command):
+         return self.commands.get(cmd_name)
+ 
+     def list_commands(self, ctx: Context) -> list[str]:
+-        """Returns a list of subcommand names in the order they should appear."""
+-        return sorted(self.commands)
++        """Returns a list of subcommand names in the order they should appear.
++
++        Hidden commands are left out.
++        """
++        return sorted(name for name, cmd in self.commands.items() if not cmd.hidden)
+ 
+     def collect_usage_pieces(self, ctx: Context) -> list[str]:
+         rv = super().collect_usage_pieces(ctx)

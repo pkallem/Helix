@@ -1,0 +1,10 @@
+diff --git a/src/dotenv/project.py b/src/dotenv/project.py
+index 37ff592..d609511 100644
+--- a/src/dotenv/project.py
++++ b/src/dotenv/project.py
+@@ -7,4 +7,4 @@ from .main import find_dotenv
+ 
+ def project_root(filename: str = ".env") -> str:
+     """Directory of the nearest file with this name, or an empty string."""
+-    return os.path.dirname(find_dotenv(filename, usecwd=True))
++    return os.path.dirname(find_dotenv(filename, usecwd=True) or "")

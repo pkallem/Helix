@@ -1,0 +1,22 @@
+diff --git a/quillc/parser.py b/quillc/parser.py
+index 2ca1eb2..0d5e613 100644
+--- a/quillc/parser.py
++++ b/quillc/parser.py
+@@ -42,11 +42,15 @@ class Parser:
+ 
+     def product(self):
+         node = self.unary()
+-        while self.at("*", "/"):
+-            op = self.advance()[1]
++        while self.at("*", "/") or self.implied():
++            op = self.advance()[1] if self.at("*", "/") else "*"
+             node = ("bin", op, node, self.unary())
+         return node
+ 
++    def implied(self):
++        """Is this the start of a factor without a sign in front?"""
++        return self.token[0] == "name" or self.at("(")
++
+     def unary(self):
+         if self.at("-"):
+             self.advance()

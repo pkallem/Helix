@@ -1,0 +1,12 @@
+{
+  "id": "hd-internal-comments",
+  "repo": "helpdesk",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Internal comments",
+  "task_a": "Add internal comments that requesters do not see: a column `internal` on the comments table, `add_comment(..., internal=False)`, and `comments(conn, ticket_id, include_internal=False)`, which leaves them out unless asked.",
+  "title_b": "Merge duplicate tickets",
+  "task_b": "Add helpdesk/merge.py with `merge_tickets(conn, keep, duplicate)`: copy all comments of the duplicate to the ticket we keep, after its own comments, and close the duplicate. Do the copy in SQL, some tickets have thousands of comments.",
+  "why": "B copies rows with an INSERT that lists no columns; A adds a column to the table."
+}

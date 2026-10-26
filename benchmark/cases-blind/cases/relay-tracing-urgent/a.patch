@@ -1,0 +1,42 @@
+diff --git a/relay/bus.py b/relay/bus.py
+index 20128c3..df5e98d 100644
+--- a/relay/bus.py
++++ b/relay/bus.py
+@@ -5,8 +5,9 @@ from .queue import Queue
+ 
+ 
+ class Bus:
+-    def __init__(self, queue: Queue | None = None):
++    def __init__(self, queue: Queue | None = None, urgent=()):
+         self.queue = Queue() if queue is None else queue
++        self.urgent = frozenset(urgent)  # topics that go to the front of the queue
+         self.handlers = defaultdict(list)
+         self.failed = []  # (message, error) of the messages a handler could not deal with
+ 
+@@ -16,7 +17,7 @@ class Bus:
+     def publish(self, topic: str, body: dict, id: str | None = None) -> str:
+         """Queue a message and return its id."""
+         message = {"id": id or uuid.uuid4().hex, "topic": topic, "body": body}
+-        self.queue.put(message)
++        self.queue.put(message, urgent=topic in self.urgent)
+         return message["id"]
+ 
+     def deliver_next(self) -> bool:
+diff --git a/relay/queue.py b/relay/queue.py
+index 15b8f1a..a1150a0 100644
+--- a/relay/queue.py
++++ b/relay/queue.py
+@@ -7,8 +7,11 @@ class Queue:
+     def __init__(self):
+         self._messages = deque()
+ 
+-    def put(self, message: dict) -> None:
+-        self._messages.append(message)
++    def put(self, message: dict, urgent: bool = False) -> None:
++        if urgent:
++            self._messages.appendleft(message)
++        else:
++            self._messages.append(message)
+ 
+     def take(self) -> dict | None:
+         """Remove and return the next message, or None if there is none."""

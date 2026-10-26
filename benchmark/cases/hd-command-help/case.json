@@ -1,0 +1,12 @@
+{
+  "id": "hd-command-help",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "\"help\" chat command",
+  "task_a": "Add a chat command `help` that lists every command, sorted by name, one per line as `name: what it does`. Keep the descriptions together in a HELP dict in helpdesk/commands.py so that they can be translated.",
+  "title_b": "\"assign\" chat command",
+  "task_b": "Add a chat command `assign <ticket id> <person>` in helpdesk/commands.py that assigns the ticket and replies `#<id> is now with <person>`.",
+  "why": "A needs a description for every registered command; B registers one without it."
+}

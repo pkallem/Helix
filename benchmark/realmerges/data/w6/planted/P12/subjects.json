@@ -1,0 +1,4 @@
+{
+  "a": "Store the interval of a Spinner in seconds",
+  "b": "Refresh Status once per spinner frame by default"
+}

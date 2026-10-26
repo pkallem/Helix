@@ -1,0 +1,52 @@
+diff --git a/alembic/autogenerate/__init__.py b/alembic/autogenerate/__init__.py
+index 445ddb25..007b96cb 100644
+--- a/alembic/autogenerate/__init__.py
++++ b/alembic/autogenerate/__init__.py
+@@ -1,5 +1,6 @@
+ from .api import _render_migration_diffs as _render_migration_diffs
+ from .api import compare_metadata as compare_metadata
++from .api import describe_diffs as describe_diffs
+ from .api import produce_migrations as produce_migrations
+ from .api import render_python_code as render_python_code
+ from .api import RevisionContext as RevisionContext
+diff --git a/alembic/autogenerate/api.py b/alembic/autogenerate/api.py
+index b2e3faef..eb641727 100644
+--- a/alembic/autogenerate/api.py
++++ b/alembic/autogenerate/api.py
+@@ -173,6 +173,36 @@ def compare_metadata(context: MigrationContext, metadata: MetaData) -> Any:
+     return migration_script.upgrade_ops.as_diffs()
+ 
+ 
++def describe_diffs(diffs: Sequence[Any]) -> List[str]:
++    """Return a one-line description for each of the "diff" directives
++    returned by :func:`.compare_metadata`, such as
++    ``"add_column: account.name"``.
++
++    """
++    lines = []
++    for diff in diffs:
++        if isinstance(diff, list):
++            for directive, schema, tname, cname, *_ in diff:
++                name = ".".join(filter(None, (schema, tname, cname)))
++                lines.append(f"{directive}: {name}")
++            continue
++
++        directive = diff[0]
++        if directive in ("add_column", "remove_column"):
++            _, schema, tname, column = diff
++            name = ".".join(filter(None, (schema, tname, column.name)))
++        elif directive == "add_table_comment":
++            _, table, existing_comment = diff
++            name = f"{table.fullname} (was {existing_comment!r})"
++        elif directive in ("add_table", "remove_table"):
++            name = diff[1].fullname
++        else:
++            _, item = diff
++            name = str(item.name)
++        lines.append(f"{directive}: {name}")
++    return lines
++
++
+ def produce_migrations(
+     context: MigrationContext, metadata: MetaData
+ ) -> MigrationScript:

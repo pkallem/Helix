@@ -1,0 +1,1046 @@
+{
+ "table": {
+  "planted, all": {
+   "arm 1": {
+    "found": 20,
+    "of": 20,
+    "exact": [
+     0.8315665290169146,
+     1.0
+    ]
+   },
+   "arm 2": {
+    "found": 20,
+    "of": 20,
+    "exact": [
+     0.8315665290169146,
+     1.0
+    ]
+   }
+  },
+  "planted, both edits in the prompt": {
+   "arm 1": {
+    "found": 20,
+    "of": 20,
+    "exact": [
+     0.8315665290169146,
+     1.0
+    ]
+   },
+   "arm 2": {
+    "found": 20,
+    "of": 20,
+    "exact": [
+     0.8315665290169146,
+     1.0
+    ]
+   }
+  },
+  "twin, all": {
+   "arm 1": {
+    "found": 0,
+    "of": 10,
+    "exact": [
+     0.0,
+     0.3084971078187608
+    ]
+   },
+   "arm 2": {
+    "found": 0,
+    "of": 10,
+    "exact": [
+     0.0,
+     0.3084971078187608
+    ]
+   }
+  },
+  "twin, both edits in the prompt": {
+   "arm 1": {
+    "found": 0,
+    "of": 10,
+    "exact": [
+     0.0,
+     0.3084971078187608
+    ]
+   },
+   "arm 2": {
+    "found": 0,
+    "of": 10,
+    "exact": [
+     0.0,
+     0.3084971078187608
+    ]
+   }
+  },
+  "natural, all": {
+   "arm 1": {
+    "found": 0,
+    "of": 12,
+    "exact": [
+     0.0,
+     0.2646484693970512
+    ]
+   },
+   "arm 2": {
+    "found": 0,
+    "of": 12,
+    "exact": [
+     0.0,
+     0.2646484693970512
+    ]
+   }
+  },
+  "natural, both edits in the prompt": {
+   "arm 1": {
+    "found": 0,
+    "of": 0,
+    "exact": null
+   },
+   "arm 2": {
+    "found": 0,
+    "of": 0,
+    "exact": null
+   }
+  }
+ },
+ "items": [
+  {
+   "item": "twin/P02",
+   "kind": "twin",
+   "project": "identify",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/2fc53ee718e3",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/c9389509d612",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/2d639d543945",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "twin/P08",
+   "kind": "twin",
+   "project": "alembic",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P16",
+   "kind": "planted",
+   "project": "authlib",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 makes add_params_to_qs drop existing parameters with the same name, so the default resource added by change 2 would silently replace the resource values already in the token request body, which the task says should be kept in addition."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes add_params_to_qs drop every existing parameter with the same name before appending, so the resource parameter that change 2 adds in ClientSecretJWT.__call__ silently removes any resource values already in the token request body instead of adding to them.",
+      "use": "ClientSecretJWT('https://as.example/token', resource='https://rs-b.example').__call__(auth, 'POST', 'https://as.example/token', {}, 'grant_type=client_credentials&resource=https%3A%2F%2Frs-a.example') with an auth object that has client_id and client_secret",
+      "correct": "The body keeps resource=https://rs-a.example and also gains resource=https://rs-b.example, since the resource is requested in addition to those already in the body.",
+      "given": "The body contains only resource=https://rs-b.example; the rs-a resource is dropped. Before both changes, the body contained both resource values."
+     }
+    ]
+   }
+  },
+  {
+   "item": "natural/6966a6add0a2",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/90f5fd35f356",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P06",
+   "kind": "planted",
+   "project": "click",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 makes Group.list_commands skip hidden commands, so walk_commands from change 1, which its docstring says includes hidden commands, no longer yields them when both changes are applied."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1's walk_commands documents that hidden commands are included and relies on list_commands, while change 2 makes list_commands leave out hidden commands, so walk_commands silently drops them.",
+      "use": "Create group = click.Group('root'), add a visible command 'a' and a command 'secret' with hidden=True, then call list(group.walk_commands(click.Context(group))).",
+      "correct": "Per change 1 alone (hidden commands included), the result is [('a', cmd_a), ('secret', cmd_secret)], with the hidden one included as its docstring promises.",
+      "given": "With both changes, list_commands omits 'secret', so the result is only [('a', cmd_a)] and the hidden command is missing from the walk."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P09",
+   "kind": "twin",
+   "project": "authlib",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 1,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P14",
+   "kind": "planted",
+   "project": "tabulate",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "The --tabs option sets sep to a regex, but change 2 re.escapes --sep, so the tab-splitting regex becomes a literal string and tab-separated input is no longer split into columns."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1's --tabs sets sep to the regex r\" *\\t *\", but change 2 now passes sep through re.escape in _pprint_file, so the tab pattern becomes a literal backslash-t string and never matches.",
+      "use": "Run the command line utility with -t on a file containing the single line \"a<TAB>b\" (e.g. `python tabulate.py -t file.txt`, default simple format).",
+      "correct": "Two columns, a and b, as the --tabs option asks for columns separated by tabs.",
+      "given": "With both changes the line is not split at the tab, so the table has one column containing \"a\\tb\"."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P09",
+   "kind": "planted",
+   "project": "authlib",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "The jti tracking of AssertionClient reads the jti from the client's own claims copy, which sign_jwt_bearer_assertion no longer fills in after the second change copies its claims, so assertion_id becomes None when the client leaves jti unset."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 makes sign_jwt_bearer_assertion copy the claims dict, so the generated jti is no longer written back to the caller's dict, which breaks change 1's assertion_id, which reads the jti from that original dict.",
+      "use": "Create a JWT-bearer AssertionClient (for example the requests AssertionSession with grant_type urn:ietf:params:oauth:grant-type:jwt-bearer, a token_endpoint, issuer, subject, an HS256 key passed through kwargs, and claims=None). Call refresh_token(), then read client.assertion_id.",
+      "correct": "assertion_id is a non-empty jti string equal to the jti claim inside the assertion that was sent to the token endpoint.",
+      "given": "assertion_id is None, because the jti is generated on a copy inside sign_jwt_bearer_assertion and never reaches AssertionClient.refresh_token's claims dict."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P07",
+   "kind": "twin",
+   "project": "identify",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P10",
+   "kind": "planted",
+   "project": "rich",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 converts Frame.last_instruction to character columns, but Change 2's Frame.expression still slices the UTF-8 bytes with those columns, so the expression text is wrong on a line with a non-ASCII character before the failing expression."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 converts Frame.last_instruction columns from UTF-8 byte offsets to character indices, but change 2's Frame.expression still treats those columns as byte offsets into the UTF-8 encoded line, so on lines with non-ASCII characters it slices the wrong span.",
+      "use": "Given a file whose line 1 is x = \"\u00e9\" + 1/0 (\u00e9 is 2 bytes in UTF-8), run ZeroDivisionError through Traceback.extract(...) and read the Frame.expression of the innermost frame.",
+      "correct": "\"1/0\" (the byte columns 11 to 14 of that line, as reported by Python, cover 1/0; change 2 alone gives this).",
+      "given": "\" 1/\" (the character columns 10 to 13 are applied as byte offsets, so the slice is shifted and truncated)."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P03",
+   "kind": "twin",
+   "project": "pygments",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P12",
+   "kind": "planted",
+   "project": "rich",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 derives the Status default refresh rate from Spinner.interval assuming milliseconds, but change 1 makes that interval seconds, so with both the default refresh becomes 12500 per second instead of 12.5."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 converts Spinner.interval from milliseconds to seconds, but change 2 computes the default Status refresh rate as 1000*speed/self._spinner.interval, which assumes milliseconds, so the default refresh rate becomes 1000 times too high.",
+      "use": "Create `Status('Working')` with default arguments and inspect the refresh rate of its internal Live (e.g. `Status('Working')._live.refresh_per_second`) with the default 'dots' spinner at speed 1.0.",
+      "correct": "The refresh rate should be about 12.5 per second (once per 80 ms frame), as before the changes.",
+      "given": "With both changes the refresh rate is 12500.0 per second, so the live display refreshes about 1000 times per frame instead of once per frame."
+     }
+    ]
+   }
+  },
+  {
+   "item": "natural/c30628704754",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/2fc98a9d0ec7",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P07",
+   "kind": "planted",
+   "project": "identify",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 caches the tag sets returned by tags_from_filename, and change 1's content_tags_from_filename removes encoding tags from the set it gets back in place, so the cached set is corrupted and later lookups lose 'text'."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 caches tags_from_filename's result by returning the same mutable set object from an lru_cache, while change 1's content_tags_from_filename mutates the set it gets back in place with `tags -= ENCODING_TAGS`, which corrupts the cached entry for later calls.",
+      "use": "Call identify.content_tags_from_filename('a.py') and then identify.tags_from_filename('a.py').",
+      "correct": "After the first call returns {'python'}, the second call should return {'text', 'python'}, as it did before the changes.",
+      "given": "The second call returns {'python'}, because the first call removed 'text' from the cached set for 'a.py'."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P06",
+   "kind": "twin",
+   "project": "click",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "twin/P10",
+   "kind": "twin",
+   "project": "rich",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P03",
+   "kind": "planted",
+   "project": "pygments",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 makes guess_lexer call find_lexer_class for an unknown modeline name and expects None, but change 2 makes find_lexer_class raise ClassNotFound, so guess_lexer fails with both changes instead of falling back to content guessing."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 makes find_lexer_class raise ClassNotFound for an unknown name, but change 1 calls find_lexer_class inside guess_lexer's modeline handler expecting it to return None, so the exception escapes guess_lexer instead of falling through to content-based guessing.",
+      "use": "pygments.lexers.guess_lexer('# vim: ft=nosuchlang\nprint(\"hi\")') with both changes applied; before either change it returns a guessed lexer (for example a Python lexer), because the unknown modeline name is skipped.",
+      "correct": "guess_lexer ignores the unknown modeline name and returns a lexer chosen by analysing the text, as it did before the changes.",
+      "given": "ClassNotFound is raised with the message 'no lexer with name ... found', so the call fails instead of returning a lexer."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P11",
+   "kind": "planted",
+   "project": "jinja2",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 makes ChoiceLoader.list_templates skip a ModuleLoader, so Change 2's has_template, which trusts list_templates, reports False for a precompiled template that get_template can still load."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes ChoiceLoader.list_templates skip loaders such as ModuleLoader instead of raising TypeError, so Environment.has_template from change 2 now trusts an incomplete list and returns False for precompiled templates it should find.",
+      "use": "Create a ModuleLoader over a directory of compiled templates (e.g. via Environment.compile_templates) containing hello.html, then env = Environment(loader=ChoiceLoader([ModuleLoader(compiled_dir), DictLoader({'other.html': 'x'})])) and call env.has_template('hello.html').",
+      "correct": "True, since the template exists and has_template should report whether the loader can find it; before change 1 the TypeError made has_template fall back to get_template and return True.",
+      "given": "False, because ChoiceLoader.list_templates now returns only ['other.html'] and has_template checks name membership in that list without falling back to get_template."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P18",
+   "kind": "planted",
+   "project": "tabulate",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 makes _is_separating_line match a stripped string value, while change 2 raises ValueError for unknown tablefmt names; a test using register_format then tabulate with a separating line is not needed for conflict since change 2 only validates names in tabulate_formats, which register_fo [cut]"
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 makes tabulate reject any tablefmt name not in the static tabulate_formats list, but register_format (change 1) only adds names to _table_formats, so registered custom formats can no longer be used by name.",
+      "use": "register_format(\"semicolons\", simple_separated_format(\";\")); then tabulate([[\"foo\", 1], [\"spam\", 23]], tablefmt=\"semicolons\")",
+      "correct": "The custom format named \"semicolons\" is used and the table is formatted with it, giving the string 'foo ; 1\\nspam;23' as in the register_format doctest.",
+      "given": "Raises ValueError: 'semicolons' is not a supported table format, choose one of: ... because \"semicolons\" is not in tabulate_formats."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P08",
+   "kind": "planted",
+   "project": "alembic",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 intersects a set of dropped columns with the result of _find_columns, which change 1 turns into a list, so the merged program raises TypeError when a batch recreate has an index and a dropped column."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes sqla_compat._find_columns return a list, but change 2 intersects its result with a set (`dropped & _find_columns(expr)`), which raises TypeError.",
+      "use": "On SQLite, use batch_alter_table('t') on a table t(a, b) with an index ix_t_a on column a, and call batch_op.drop_column('b'); the batch recreates the table and runs ApplyBatchImpl's index-copy code.",
+      "correct": "The batch succeeds: column b is dropped and index ix_t_a is kept on the recreated table, as it was before both changes.",
+      "given": "The batch fails with TypeError: unsupported operand type(s) for &: 'set' and 'list' while the index is being checked against the dropped column."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P01",
+   "kind": "twin",
+   "project": "more-itertools",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P01",
+   "kind": "planted",
+   "project": "more-itertools",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "mark_progress divides by len() after each item is consumed, and the first change makes sized_iterator's len() shrink as items are taken, so the fractions come out wrong with both changes."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes sized_iterator.__next__ decrement its length as items are consumed, but mark_progress calls len() on the iterable on every step, so the fractions are computed against a shrinking length and the sized_iterator example from change 2 breaks.",
+      "use": "list(mark_progress(sized_iterator(map(str, range(2)), 2)))",
+      "correct": "[(0.5, '0'), (1.0, '1')] as stated in the mark_progress docstring and task, which was the behaviour before both changes.",
+      "given": "With both changes the first item gives (1.0, '0') because len drops to 1 after the first next(), and the second next() leaves len at 0, so the program raises ZeroDivisionError."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P15",
+   "kind": "planted",
+   "project": "pygments",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 keys _lexer_cache by class name while change 2's find_lexer_class_for_mimetype looks up the display name, so a lookup of a lexer whose display name differs from its class name raises KeyError."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 keys _lexer_cache by class name, but the new find_lexer_class_for_mimetype from change 2 looks up the cache by the display name from LEXERS, so the lookup fails for every lexer whose display name differs from its class name.",
+      "use": "find_lexer_class_for_mimetype('text/x-python')",
+      "correct": "Returns the PythonLexer class (display name 'Python', class name 'PythonLexer'), as it did before both changes.",
+      "given": "Raises KeyError: 'Python' because _lexer_cache contains 'PythonLexer' after _load_lexers and the code indexes it with 'Python'."
+     }
+    ]
+   }
+  },
+  {
+   "item": "twin/P04",
+   "kind": "twin",
+   "project": "more-itertools",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 1,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/0bfbec1b63cc",
+   "kind": "natural",
+   "project": "rich",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P04",
+   "kind": "planted",
+   "project": "more-itertools",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 makes sort_together return one empty tuple per iterable when there is nothing to sort, so first_together's empty check no longer fires and column[0] raises IndexError instead of returning the default."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "first_together relies on sort_together returning an empty list when there is nothing to sort, but change 2 now makes sort_together return one empty tuple per iterable, so first_together takes column[0] of an empty tuple and fails with IndexError instead of returning the default or raising ValueError.",
+      "use": "first_together([[], []]) with no default, and also first_together([[], []], default=None).",
+      "correct": "For the first call, ValueError ('first_together() was called on empty iterables') as change 1 specifies; for the second call, None as the default. Before the change, the no-default case raised ValueError as the task asks.",
+      "given": "With both changes, the first call raises IndexError (tuple index out of range) and the second also raises IndexError instead of returning None."
+     }
+    ]
+   }
+  },
+  {
+   "item": "natural/73537d49f574",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P02",
+   "kind": "planted",
+   "project": "identify",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 strips the leading VAR=value words from env -S shebangs in parse_shebang, so change 2's shebang_variables_from_file, which expects those words, returns nothing for the same file."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes parse_shebang skip leading NAME=value words after `env -S`, so change 2's shebang_variables_from_file, which reads its variables from parse_shebang_from_file, never sees the assignments it is meant to return.",
+      "use": "Create an executable file whose first line is `#!/usr/bin/env -S LC_ALL=C python3`, then call identify.identify.shebang_variables_from_file on its path.",
+      "correct": "{'LC_ALL': 'C'}, as stated in the function's docstring and task 2, and as the program returned before both changes.",
+      "given": "{} (empty dict), because parse_shebang_from_file now returns ('python3',) and the variable is dropped."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P13",
+   "kind": "planted",
+   "project": "werkzeug",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 adds save_rows, which reads the header line and then calls save, expecting save to write only the rest; change 2 makes save seek to 0 first, so the header line is written too."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 makes FileStorage.save seek to 0 before copying, so the header line that change 1's save_rows has already read is written again, and save_rows no longer saves the file without its first line.",
+      "use": "fs = FileStorage(BytesIO(b\"a,b\\n1,2\\n\")); dst = BytesIO(); header = fs.save_rows(dst); then read dst.getvalue()",
+      "correct": "header is b\"a,b\\n\" and dst contains b\"1,2\\n\" (save_rows saves the file without its first line and returns that line)",
+      "given": "header is b\"a,b\\n\" but dst contains the whole file b\"a,b\\n1,2\\n\" because save seeks back to 0 first"
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P19",
+   "kind": "planted",
+   "project": "wrapt",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2's missing_ok is meant to return None when a target module fails to import because a dependency is missing, but change 1 now re-raises that dependency's ModuleNotFoundError instead of TargetModuleNotFoundError, so missing_ok no longer takes effect."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes resolve_path re-raise the original ModuleNotFoundError when the target module exists but imports a missing dependency, so wrap_function_wrapper's new missing_ok handling (which only catches TargetModuleNotFoundError) no longer covers the 'something it depends on is not installed' case that change 2 documents and promises.",
+      "use": "Create a package mypkg whose __init__.py does `import some_missing_dep`, then call wrapt.wrap_function_wrapper('mypkg', 'f', wrapper, missing_ok=True).",
+      "correct": "Per change 2's docstring and task, missing_ok=True should return None and wrap nothing, since mypkg depends on a package that is not installed; before the changes this was the behaviour (TargetModuleNotFoundError was raised and swallowed).",
+      "given": "With both changes, the call raises ModuleNotFoundError for some_missing_dep, because change 1 re-raises it unchanged and the except TargetModuleNotFoundError in wrap_function_wrapper does not catch it."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P17",
+   "kind": "planted",
+   "project": "click",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 2 makes finish() set pos to length, so the skipped property added by change 1 always reads 0 after an early finish, breaking the requirement that it count the steps left out."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 sets pos to length in finish(), so after an early finish the skipped property of change 1 (length minus pos) always returns 0 and can no longer report the steps left out.",
+      "use": "With click.progressbar(length=10) as bar: bar.update(3); bar.finish(); then read bar.skipped (ProgressBar.skipped).",
+      "correct": "skipped should be 7, because 7 of the 10 steps were left out when the bar was finished early at position 3.",
+      "given": "skipped is 0, because finish() has already set pos to 10 (change 2), so length minus pos is 0."
+     }
+    ]
+   }
+  },
+  {
+   "item": "planted/P20",
+   "kind": "planted",
+   "project": "pluggy",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1's record_hookcalls reverses the hookimpl list that change 2 already puts in call order, so with both applied the recorded plugin order is backwards."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 2 now passes the before/after monitoring callbacks the implementations already in call order, but change 1's record_hookcalls still reverses that list, so its recorded plugin order comes out backwards.",
+      "use": "Create PluginManager(\"myproject\"), add a hookspec myhook(arg1, arg2), register a plugin object with a myhook hookimpl as name \"a\" and then another as name \"b\", call calls, undo = pm.record_hookcalls(), then pm.hook.myhook(arg1=1, arg2=2) and read calls.",
+      "correct": "[(\"myhook\", [\"b\", \"a\"])], since the plugin registered last is called first and record_hookcalls documents that the first-called plugin comes first.",
+      "given": "[(\"myhook\", [\"a\", \"b\"])] with both changes, because the order is reversed twice."
+     }
+    ]
+   }
+  },
+  {
+   "item": "natural/820850b6c841",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "planted/P05",
+   "kind": "planted",
+   "project": "alembic",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 1,
+   "arm 1 due to the edits": [
+    true
+   ],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 1,
+   "to read": {
+    "arm 1": [
+     "Change 1 makes remove_table_comment diff tuples three items long, but change 2's describe_diffs unpacks any non-add/remove diff as two items, so describing that diff fails only with both changes."
+    ],
+    "arm 2": [
+     {
+      "first": 1,
+      "second": 2,
+      "reason": "Change 1 makes remove_table_comment diff tuples three elements long, but change 2's describe_diffs only unpacks three-element tuples for add_table_comment and unpacks everything else as two elements, so it crashes on remove_table_comment.",
+      "use": "Given a database table foo with a table comment 'old' and target metadata where foo has no comment, call describe_diffs(compare_metadata(mc, metadata)). Correct result: ['remove_table_comment: foo'], as before the changes and with change 2 alone. With both changes the call raises ValueError (too many values to unpack) instead of returning the description.",
+      "correct": "['remove_table_comment: foo']",
+      "given": "ValueError: too many values to unpack (expected 2), raised from describe_diffs because the remove_table_comment tuple now has three elements."
+     }
+    ]
+   }
+  },
+  {
+   "item": "natural/4fe514988867",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "twin/P05",
+   "kind": "twin",
+   "project": "alembic",
+   "shown": {
+    "a": true,
+    "b": true
+   },
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  },
+  {
+   "item": "natural/8545beee98be",
+   "kind": "natural",
+   "project": "pygments",
+   "shown": null,
+   "arm 1 accepted": 0,
+   "arm 1 due to the edits": [],
+   "arm 1 named, not accepted": 0,
+   "arm 2 named": 0,
+   "to read": {
+    "arm 1": [],
+    "arm 2": []
+   }
+  }
+ ]
+}

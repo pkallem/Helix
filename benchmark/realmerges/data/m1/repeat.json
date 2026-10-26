@@ -1,0 +1,20 @@
+{
+ "window": [
+  "2026-12-27 13:34:00",
+  "2026-12-27 14:40:19"
+ ],
+ "chosen": "every merge whose measurement overlaps the window, by time only; the last one was in progress when the list was made",
+ "merges": [
+  "c18f7eb2bd34719f358cc9e1e243b28338a52adf",
+  "a10b6da895bcde34afbe4c31a14c39b8daac01ca",
+  "a914c9dc342497576e0abcbf0f4e9a92465a7cbe",
+  "66ba1a0d2b1547ecc676f6314996cf7a6b576406",
+  "723d9c2cc83b77b071db967faf49640295b6f15a",
+  "2fabefd5dcd9a4ae13caa5a933dac604ec8a3e68",
+  "9c654117a3dafbdc6b5bdc2284f8fd70edce6b9e",
+  "a7c26f4a0784bf0a8c578cbe958428116bc6ef78",
+  "0e2b9999635de05c99d5d215af9f329a97720787",
+  "26b22b8ec7ef16cc1c2ec3e24ce14594d033e599",
+  "650996fb0b3fc39c7b44f0cbbc17b2d2a444f61e"
+ ]
+}

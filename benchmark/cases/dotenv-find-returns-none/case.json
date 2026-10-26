@@ -1,0 +1,12 @@
+{
+  "id": "dotenv-find-returns-none",
+  "repo": "python-dotenv",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "find_dotenv should return None when there is no file",
+  "task_a": "`find_dotenv` returns an empty string when nothing is found, which is easily mistaken for a path (it even means the current directory to some functions). Return None instead. Loading must behave as before. Update the tests.",
+  "title_b": "project_root helper",
+  "task_b": "Add src/dotenv/project.py with `project_root(filename=\".env\") -> str`: the directory that contains the nearest file with that name, searching upwards from the current directory, or an empty string if there is none. Build it on `find_dotenv`.",
+  "why": "B takes the directory of the returned path; with None that raises TypeError."
+}

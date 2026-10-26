@@ -1,0 +1,12 @@
+{
+  "id": "hd-shared-connection",
+  "repo": "helpdesk",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "heldout",
+  "title_a": "Reuse database connections",
+  "task_a": "We open far too many connections. Make `db.connect(path)` return the connection that is already open for that path, and add `db.close_all()`, which closes and forgets all of them. Use it in tests/conftest.py instead of closing the connection directly.",
+  "title_b": "Preview of a bulk close",
+  "task_b": "Before closing many tickets at once people want to see the effect. Add helpdesk/preview.py with `preview_close(conn, ticket_ids)`: copy the database into a scratch in-memory database, close the tickets there, and return the number of tickets per status in the copy. The real database must not change.",
+  "why": "B asks connect() for a separate scratch database; after A it gets the one that is already open."
+}

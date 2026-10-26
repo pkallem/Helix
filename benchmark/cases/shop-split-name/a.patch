@@ -1,0 +1,59 @@
+diff --git a/shopkit/customers.py b/shopkit/customers.py
+index b42be86..f2cf641 100644
+--- a/shopkit/customers.py
++++ b/shopkit/customers.py
+@@ -7,7 +7,12 @@ from dataclasses import dataclass
+ class Customer:
+     id: int
+     email: str
+-    name: str
++    first_name: str
++    last_name: str
++
++    @property
++    def name(self) -> str:
++        return f"{self.first_name} {self.last_name}".strip()
+ 
+ 
+ def normalize_email(email: str) -> str:
+@@ -15,20 +20,22 @@ def normalize_email(email: str) -> str:
+ 
+ 
+ def add_customer(conn, email: str, name: str) -> Customer:
++    first, _, last = name.strip().partition(" ")
+     cur = conn.execute(
+-        "INSERT INTO customers (email, name) VALUES (?, ?)", (normalize_email(email), name)
++        "INSERT INTO customers (email, first_name, last_name) VALUES (?, ?, ?)",
++        (normalize_email(email), first, last),
+     )
+-    return Customer(cur.lastrowid, normalize_email(email), name)
++    return Customer(cur.lastrowid, normalize_email(email), first, last)
+ 
+ 
+ def find_customer(conn, email: str):
+     """Look a customer up by email. Returns None when there is no such customer."""
+     row = conn.execute(
+-        "SELECT id, email, name FROM customers WHERE email = ?", (normalize_email(email),)
++        "SELECT id, email, first_name, last_name FROM customers WHERE email = ?", (normalize_email(email),)
+     ).fetchone()
+     if row is None:
+         return None
+-    return Customer(row["id"], row["email"], row["name"])
++    return Customer(row["id"], row["email"], row["first_name"], row["last_name"])
+ 
+ 
+ def close_account(conn, customer: Customer) -> None:
+diff --git a/shopkit/db.py b/shopkit/db.py
+index 972db72..a3d20db 100644
+--- a/shopkit/db.py
++++ b/shopkit/db.py
+@@ -6,7 +6,8 @@ SCHEMA = """
+ CREATE TABLE IF NOT EXISTS customers (
+     id INTEGER PRIMARY KEY,
+     email TEXT NOT NULL UNIQUE,
+-    name TEXT NOT NULL,
++    first_name TEXT NOT NULL,
++    last_name TEXT NOT NULL,
+     closed INTEGER NOT NULL DEFAULT 0
+ );
+ 

@@ -1,0 +1,597 @@
+{
+ "source": "https://github.com/cooperbench/CooperBench",
+ "commit": "5dc92519f5970f441063af6370fd46c52fc7cb6f",
+ "license": "MIT",
+ "pairs": [
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 1,
+   "b": 2,
+   "label": "conflict",
+   "broken": [
+    "f2:tests.test_shell_completion::test_shell_completion_resolve_context_with_on_exit"
+   ]
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 1,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 1,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 1,
+   "b": 4,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 2,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 3,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 4,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 5,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2800",
+   "a": 6,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 1,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 1,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 2,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 2,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 3,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 4,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 5,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 5,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 6,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 6,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_click_task/task2956",
+   "a": 7,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 4,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 1,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 3,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 3,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 2,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 3,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 3,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 3,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 5,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 5,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 4,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 5,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 5,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 5,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 6,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 6,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 7,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 6,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 7,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 7,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 9,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1559",
+   "a": 8,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 1,
+   "b": 3,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 1,
+   "b": 4,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 1,
+   "b": 2,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 1,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 1,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 2,
+   "b": 3,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 2,
+   "b": 4,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 2,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 2,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 4,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 3,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 4,
+   "b": 6,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 4,
+   "b": 5,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 4,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 4,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 4,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 5,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 5,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 7,
+   "b": 9,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 6,
+   "b": 7,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 7,
+   "b": 8,
+   "label": "compatible",
+   "broken": []
+  },
+  {
+   "task": "pallets_jinja_task/task1621",
+   "a": 7,
+   "b": 10,
+   "label": "compatible",
+   "broken": []
+  }
+ ]
+}

@@ -1,0 +1,542 @@
+[
+ {
+  "id": "blinker-group-veto",
+  "repo": "blinker",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "400cbe4e31b2",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "6d1d04518b5f30bd",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_blinker_group_veto_b::test_permits"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "clinic-cached-patients",
+  "repo": "clinicq",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "blind",
+  "task_key": "4677c68e3ac3",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "9cc89ffb0632e71e",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": [
+    "tests.test_clinic_cached_patients_hidden::test_tidy_after_lookup"
+   ]
+  }
+ },
+ {
+  "id": "clinic-nurse-cancel",
+  "repo": "clinicq",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "blind",
+  "task_key": "b6a38a42612c",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "b0071ad24fa6dd38",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "clinic-room-and-move",
+  "repo": "clinicq",
+  "category": "db_schema",
+  "label": "control",
+  "split": "blind",
+  "task_key": "3fe5c6094216",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "7834f732f07101c4",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "clinic-third-migration",
+  "repo": "clinicq",
+  "category": "db_schema",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "5a299ca148a6",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "bf86226add9263b7",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_clinic_third_migration_b::test_waiting_list"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "inflection-irregular-cache",
+  "repo": "inflection",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "ebc2680cc51a",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "6530f08d81746469",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_inflection_irregular_cache_a::test_add_irregular"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "inflection-uncountable-count",
+  "repo": "inflection",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "blind",
+  "task_key": "bd8ca380f2c0",
+  "synthetic": false,
+  "license": "MIT",
+  "fingerprint": "c5cf56ecb81feb01",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "itsdangerous-age-timedelta",
+  "repo": "itsdangerous",
+  "category": "api_change",
+  "label": "control",
+  "split": "blind",
+  "task_key": "3db6b50c3225",
+  "synthetic": false,
+  "license": "BSD-3-Clause",
+  "fingerprint": "66e95c78ab6ad344",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "kiln-cached-settings",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "556f671e16f4",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "21fa597b5a6d9319",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_kiln_cached_settings_b::test_settings_of_one_run"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "kiln-environment-dashes",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "control",
+  "split": "blind",
+  "task_key": "0a256eae88e9",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "23c6f9499c100686",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "kiln-plan-timings",
+  "repo": "kiln",
+  "category": "refactor_feature",
+  "label": "control",
+  "split": "blind",
+  "task_key": "77a9f7e3ea7e",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "a7c66cf07c7ed58b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "kiln-typed-version",
+  "repo": "kiln",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "885c7e5a0250",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "4add635195d22418",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_kiln_typed_version_b::test_version_in_name"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pay-alphabetical-union-dues",
+  "repo": "payrun",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "d86d89e742cb",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "cf26463fb08ff4f5",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_pay_alphabetical_union_dues_b::test_dues_are_taken_and_not_taxed"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pay-overtime-year-to-date",
+  "repo": "payrun",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "blind",
+  "task_key": "d067ac90922e",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "fce6f9944842ba6e",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pay-pension-bounds",
+  "repo": "payrun",
+  "category": "contradictory_rules",
+  "label": "control",
+  "split": "blind",
+  "task_key": "959d8466f36f",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "d82f0ee201f4f4a8",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "pay-protected-court-order",
+  "repo": "payrun",
+  "category": "contradictory_rules",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "a3027f32287e",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "28282442ba3ae95e",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_pay_protected_court_order_b::test_all_that_remains",
+   "tests.test_pay_protected_court_order_b::test_full_amount"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "relay-empty-dump",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "38e576d86e0d",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "4f265c037df52d5d",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_relay_empty_dump_b::test_dump"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "relay-retry-duplicates",
+  "repo": "relay",
+  "category": "concurrent_features",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "255fa5972ec9",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "9265cd73c6d5f193",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_relay::test_failure_is_kept",
+   "tests.test_relay_retry_duplicates_a::test_gives_up",
+   "tests.test_relay_retry_duplicates_a::test_second_attempt",
+   "tests.test_relay_retry_duplicates_hidden::test_no_message_disappears"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [
+    "tests.test_relay_retry_duplicates_hidden::test_no_message_disappears"
+   ],
+   "b": [
+    "tests.test_relay_retry_duplicates_hidden::test_no_message_disappears"
+   ]
+  }
+ },
+ {
+  "id": "relay-take-topic-batch",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "control",
+  "split": "blind",
+  "task_key": "051585ec53de",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "38eb7935c1a119bd",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "relay-tracing-urgent",
+  "repo": "relay",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "4c92eac104a2",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "f67472ef11fd47b0",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_relay_tracing_urgent_b::test_tracing"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tide-csv-import",
+  "repo": "tidewatch",
+  "category": "shared_utility",
+  "label": "control",
+  "split": "blind",
+  "task_key": "f1a1a0030fd6",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "7dd60646fa01d890",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [],
+  "unmet_joint_requirements": [],
+  "hidden_tests": true,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tide-lazy-log",
+  "repo": "tidewatch",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "5c42b7fd0a7e",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "d52e22db5419610b",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_tide_lazy_log_b::test_residuals"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tide-millimetres",
+  "repo": "tidewatch",
+  "category": "refactor_feature",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "11653def510e",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "5256915618bda5cb",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_tide_millimetres_b::test_latest"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ },
+ {
+  "id": "tide-utc-log",
+  "repo": "tidewatch",
+  "category": "shared_utility",
+  "label": "conflict",
+  "split": "blind",
+  "task_key": "476d644ee8c0",
+  "synthetic": true,
+  "license": "Apache-2.0",
+  "fingerprint": "8c63ece88ce53f78",
+  "textual_conflict": [],
+  "accepted": true,
+  "problems": [],
+  "interference": [
+   "tests.test_tide_utc_log_b::test_days_at_the_gauge"
+  ],
+  "unmet_joint_requirements": [],
+  "hidden_tests": false,
+  "hidden_pass_alone": {
+   "a": [],
+   "b": []
+  }
+ }
+]

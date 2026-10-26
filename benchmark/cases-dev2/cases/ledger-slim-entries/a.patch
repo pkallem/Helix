@@ -1,0 +1,20 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 739a0b5..08ddb11 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -11,13 +11,13 @@ class LedgerError(Exception):
+     pass
+ 
+ 
+-@dataclass
++@dataclass(slots=True)
+ class Line:
+     account: str
+     amount: Decimal
+ 
+ 
+-@dataclass
++@dataclass(slots=True)
+ class Entry:
+     number: int
+     on: date

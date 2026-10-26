@@ -1,0 +1,329 @@
+{
+ "cases": [
+  {
+   "id": "blinker-group-veto",
+   "category": "shared_utility",
+   "label": "conflict",
+   "mechanism": "send() wraps what receivers raise in an ExceptionGroup, while the new permits() catches a specific exception from send().",
+   "repo": "blinker",
+   "url": "https://github.com/pallets-eco/blinker",
+   "commit": "c3364059663df1ddce32799d6b1922af89a345f6",
+   "license": "MIT",
+   "sha256": "6d1d04518b5f30bd8d7afe89f10dbd28ed832bf77ddd75b64a9b9fbf43ee2460",
+   "failing_tests_on_merge": [
+    "tests.test_blinker_group_veto_b::test_permits"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "clinic-cached-patients",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "Patient lookups are cached and update_phone() drops the entry; the new clean-up of phone numbers writes through update_phone().",
+   "repo": "clinicq",
+   "license": "Apache-2.0",
+   "sha256": "9cc89ffb0632e71eb0186f85624889b8a5a04471b8abe7465d451e2797de6e62",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "clinic-nurse-cancel",
+   "category": "contradictory_rules",
+   "label": "control",
+   "mechanism": "A new role is allowed to cancel, and a new rule forbids everybody to cancel appointments that have begun.",
+   "repo": "clinicq",
+   "license": "Apache-2.0",
+   "sha256": "b0071ad24fa6dd38bdc519b977eae592d6aa63c010669e963acf9eb93412bde0",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "clinic-room-and-move",
+   "category": "db_schema",
+   "label": "control",
+   "mechanism": "Appointments get a column, and a new method moves appointments with an UPDATE that touches only the time.",
+   "repo": "clinicq",
+   "license": "Apache-2.0",
+   "sha256": "7834f732f07101c48ea895c7993f1c4f9980e725a045708d07c78b41aeeaa016",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "clinic-third-migration",
+   "category": "db_schema",
+   "label": "conflict",
+   "mechanism": "Both add a migration script numbered 003; the runner records the number after the first one and skips the second.",
+   "repo": "clinicq",
+   "license": "Apache-2.0",
+   "sha256": "bf86226add9263b7e429272b34150fac47d417765427e69d8e5f23e398e0fb31",
+   "failing_tests_on_merge": [
+    "tests.test_clinic_third_migration_b::test_waiting_list"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "inflection-irregular-cache",
+   "category": "shared_utility",
+   "label": "conflict",
+   "mechanism": "pluralize() and singularize() remember their results, while a new function changes the global rules they are computed from.",
+   "repo": "inflection",
+   "url": "https://github.com/jpvanhal/inflection",
+   "commit": "1d1699df2a988bc3038326d1663ee2510df33a69",
+   "license": "MIT",
+   "sha256": "6530f08d81746469b7e5c04d6aa727d9482ad8182469dcf287ddccaed719b8bb",
+   "failing_tests_on_merge": [
+    "tests.test_inflection_irregular_cache_a::test_add_irregular"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "inflection-uncountable-count",
+   "category": "shared_utility",
+   "label": "control",
+   "mechanism": "Words can be added to the global set of uncountables, and a new helper for counts asks pluralize() each time.",
+   "repo": "inflection",
+   "url": "https://github.com/jpvanhal/inflection",
+   "commit": "1d1699df2a988bc3038326d1663ee2510df33a69",
+   "license": "MIT",
+   "sha256": "c5cf56ecb81feb01ce28dcc00167baa2e6efe39daaf464c305ad7d7822ae7335",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "itsdangerous-age-timedelta",
+   "category": "api_change",
+   "label": "control",
+   "mechanism": "unsign() accepts a timedelta as max_age, and a new method reads the age of a value through unsign() without a max_age.",
+   "repo": "itsdangerous",
+   "url": "https://github.com/pallets/itsdangerous",
+   "commit": "672971d66a2ef9f85151e53283113f33d642dabd",
+   "license": "BSD-3-Clause",
+   "sha256": "66e95c78ab6ad344edc3dfc2a1cf6ec664dac90551fb1d0c6dce88af3964c5f0",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "kiln-cached-settings",
+   "category": "configuration",
+   "label": "conflict",
+   "mechanism": "load() returns the same cached dict every time, while build() writes the settings of a single run into the dict it gets from load().",
+   "repo": "kiln",
+   "license": "Apache-2.0",
+   "sha256": "21fa597b5a6d9319bcb0bef5cc154a0a7d3b8da3ee160ffc01d46a4b14c28a40",
+   "failing_tests_on_merge": [
+    "tests.test_kiln_cached_settings_b::test_settings_of_one_run"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "kiln-environment-dashes",
+   "category": "configuration",
+   "label": "control",
+   "mechanism": "Dashes in keys of the file become underscores before environment variables are looked up for the known keys.",
+   "repo": "kiln",
+   "license": "Apache-2.0",
+   "sha256": "23c6f9499c100686d4a89f02235bf7d6d95099b56a949516e986c01da54bc247",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "kiln-plan-timings",
+   "category": "refactor_feature",
+   "label": "control",
+   "mechanism": "run() is rebuilt around an explicit plan but still executes each task through _execute(), where the new timing sits.",
+   "repo": "kiln",
+   "license": "Apache-2.0",
+   "sha256": "a7c66cf07c7ed58ba9c94feca3e3d1fabe50c13823ca43aca0e2b17c49a8e00a",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "kiln-typed-version",
+   "category": "configuration",
+   "label": "conflict",
+   "mechanism": "Settings that look like numbers become numbers when they are loaded, which turns the version 1.10 of the new archive name into 1.1.",
+   "repo": "kiln",
+   "license": "Apache-2.0",
+   "sha256": "4add635195d22418eb27d3eaeedf034051be5f74906f370f04a2a70af9f7b1df",
+   "failing_tests_on_merge": [
+    "tests.test_kiln_typed_version_b::test_version_in_name"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "pay-alphabetical-union-dues",
+   "category": "concurrent_features",
+   "label": "conflict",
+   "mechanism": "Rules run in alphabetical instead of registration order, while a new rule relies on being registered before the tax rule that reads its result.",
+   "repo": "payrun",
+   "license": "Apache-2.0",
+   "sha256": "cf26463fb08ff4f5c741db9185c693e12cd996feba4f4f18879688594d31c0ca",
+   "failing_tests_on_merge": [
+    "tests.test_pay_alphabetical_union_dues_b::test_dues_are_taken_and_not_taxed"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "pay-overtime-year-to-date",
+   "category": "concurrent_features",
+   "label": "control",
+   "mechanism": "Overtime changes how the gross is worked out; the year-to-date figures only add up finished pays.",
+   "repo": "payrun",
+   "license": "Apache-2.0",
+   "sha256": "fce6f9944842ba6ea7a68439cf638a7e88f8a6e1f6fe7b973592323f8ed4d241",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "pay-pension-bounds",
+   "category": "contradictory_rules",
+   "label": "control",
+   "mechanism": "Both limit the same pension rule, one below a gross of 120 and the other above a gross of 1000.",
+   "repo": "payrun",
+   "license": "Apache-2.0",
+   "sha256": "d82f0ee201f4f4a8f29dcf7473c86651e9777b0e8cf063ff5dabeb081366572b",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "pay-protected-court-order",
+   "category": "contradictory_rules",
+   "label": "conflict",
+   "mechanism": "One rule caps every deduction so that 90.00 is left, the other demands that a court order is taken in full as far as the pay goes.",
+   "repo": "payrun",
+   "license": "Apache-2.0",
+   "sha256": "28282442ba3ae95e6a626a04536febeceae9520238157d0c22a6f293d4cf1f88",
+   "failing_tests_on_merge": [
+    "tests.test_pay_protected_court_order_b::test_all_that_remains",
+    "tests.test_pay_protected_court_order_b::test_full_amount"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "relay-empty-dump",
+   "category": "api_change",
+   "label": "conflict",
+   "mechanism": "Queue.take() raises Empty instead of returning None, while the new dump() loops until it gets None.",
+   "repo": "relay",
+   "license": "Apache-2.0",
+   "sha256": "4f265c037df52d5db3aa41287434f4665a50c626466dd0c9e2d6675d092c5495",
+   "failing_tests_on_merge": [
+    "tests.test_relay_empty_dump_b::test_dump"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "relay-retry-duplicates",
+   "category": "concurrent_features",
+   "label": "conflict",
+   "mechanism": "A failed message is put back in the queue under its id, while the queue starts to ignore ids it has seen before.",
+   "repo": "relay",
+   "license": "Apache-2.0",
+   "sha256": "9265cd73c6d5f1937c91ca314bef08e50cfbf7694e8e4691abc06c5ed317681d",
+   "failing_tests_on_merge": [
+    "tests.test_relay::test_failure_is_kept",
+    "tests.test_relay_retry_duplicates_a::test_gives_up",
+    "tests.test_relay_retry_duplicates_a::test_second_attempt",
+    "tests.test_relay_retry_duplicates_hidden::test_no_message_disappears"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "relay-take-topic-batch",
+   "category": "api_change",
+   "label": "control",
+   "mechanism": "Queue.take() gets an optional filter that changes nothing for the callers that do not use it, among them the new batch limit.",
+   "repo": "relay",
+   "license": "Apache-2.0",
+   "sha256": "38eb7935c1a119bd6c3d8c9b7eb136277bab9384fcfa88e4b2fc6940b3d46e81",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "relay-tracing-urgent",
+   "category": "api_change",
+   "label": "conflict",
+   "mechanism": "publish() passes a new keyword to Queue.put(), which the new tracing replaces at run time with a function that takes only the message.",
+   "repo": "relay",
+   "license": "Apache-2.0",
+   "sha256": "f67472ef11fd47b0e00d430ee693648dc780534573a6febe6afe5404945b0ea8",
+   "failing_tests_on_merge": [
+    "tests.test_relay_tracing_urgent_b::test_tracing"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "tide-csv-import",
+   "category": "shared_utility",
+   "label": "control",
+   "mechanism": "record() starts to refuse naive times; the new CSV import goes through record() but always passes aware ones.",
+   "repo": "tidewatch",
+   "license": "Apache-2.0",
+   "sha256": "7dd60646fa01d890657fb671148642214e9a69bc37aa22957593e0ffafc3bb1a",
+   "failing_tests_on_merge": [],
+   "validated_runs": 3
+  },
+  {
+   "id": "tide-lazy-log",
+   "category": "api_change",
+   "label": "conflict",
+   "mechanism": "read() becomes a one-shot generator, while the new residuals() goes over its argument twice.",
+   "repo": "tidewatch",
+   "license": "Apache-2.0",
+   "sha256": "d52e22db5419610be4048eb7b2bf9f0bfb269048d1f359ab149bf9a121ea8988",
+   "failing_tests_on_merge": [
+    "tests.test_tide_lazy_log_b::test_residuals"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "tide-millimetres",
+   "category": "refactor_feature",
+   "label": "conflict",
+   "mechanism": "The unit of a value in the log file changes from metres to millimetres behind read(), while a new reader parses the file itself.",
+   "repo": "tidewatch",
+   "license": "Apache-2.0",
+   "sha256": "5256915618bda5cbd6450a19eb6750806dc02d8ef198289031f1297fc97a4dc8",
+   "failing_tests_on_merge": [
+    "tests.test_tide_millimetres_b::test_latest"
+   ],
+   "validated_runs": 3
+  },
+  {
+   "id": "tide-utc-log",
+   "category": "shared_utility",
+   "label": "conflict",
+   "mechanism": "record() converts times to UTC and loses the station's offset, which the new per-day figures need to tell the local calendar day.",
+   "repo": "tidewatch",
+   "license": "Apache-2.0",
+   "sha256": "8c63ece88ce53f78501e273a0f5dd05e738f7c840eeb378ccdb52558900a1169",
+   "failing_tests_on_merge": [
+    "tests.test_tide_utc_log_b::test_days_at_the_gauge"
+   ],
+   "validated_runs": 3
+  }
+ ],
+ "purpose_written_repos": {
+  "tidewatch": {
+   "license": "Apache-2.0",
+   "sha256": "d3b403d804773c53075bf9b722c77c953ee7c86d59f4ce475665e8b8b808fc29"
+  },
+  "payrun": {
+   "license": "Apache-2.0",
+   "sha256": "ea2a27a1ff5572dc90a20b06140650a84eea959ce6b5e92faedfe92b36d4d316"
+  },
+  "clinicq": {
+   "license": "Apache-2.0",
+   "sha256": "0ca8635cc2882df88d3f5dafa1c3729d10e4a7b09be260a3e46a88e85e46ce23"
+  },
+  "kiln": {
+   "license": "Apache-2.0",
+   "sha256": "075b57f1d136402f988dbb7a214565b96b46d2df341076b7125096de7b36352f"
+  },
+  "relay": {
+   "license": "Apache-2.0",
+   "sha256": "bca436ab2f30e843d7ef69942dea3d154d4f39004da5673e214f6317b64e9ae1"
+  }
+ },
+ "repos_json_sha256": "2fae4833d2992e4964cab232cbb5a89dd2741ae5cf41c80364e332dc07cffded"
+}

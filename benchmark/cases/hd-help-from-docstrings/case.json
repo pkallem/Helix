@@ -1,0 +1,12 @@
+{
+  "id": "hd-help-from-docstrings",
+  "repo": "helpdesk",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "heldout",
+  "title_a": "\"help\" chat command",
+  "task_a": "Add a chat command `help` that lists every command, sorted by name, one per line as `name: what it does`. Take the description from the docstring of the command's function.",
+  "title_b": "\"assign\" chat command",
+  "task_b": "Add a chat command `assign <ticket id> <person>` in helpdesk/commands.py that assigns the ticket and replies `#<id> is now with <person>`.",
+  "why": "A describes commands from their docstrings, and B's command has one."
+}

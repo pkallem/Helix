@@ -1,0 +1,15 @@
+diff --git a/ledgerline/book.py b/ledgerline/book.py
+index 739a0b5..6dbc0fa 100644
+--- a/ledgerline/book.py
++++ b/ledgerline/book.py
+@@ -48,6 +48,10 @@ class Book:
+             raise LedgerError(f"no entry {number}")
+         return self.entries[number - 1]
+ 
++    def annotate(self, number: int, memo: str) -> None:
++        entry = self.entry(number)
++        entry.memo = f"{entry.memo}; {memo}" if entry.memo else memo
++
+     def reverse(self, number: int, on: date) -> Entry:
+         """Cancel an entry by posting its opposite."""
+         original = self.entry(number)

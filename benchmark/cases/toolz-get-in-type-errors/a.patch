@@ -1,0 +1,42 @@
+diff --git a/toolz/dicttoolz.py b/toolz/dicttoolz.py
+index 457bc26..dae6d23 100644
+--- a/toolz/dicttoolz.py
++++ b/toolz/dicttoolz.py
+@@ -305,6 +305,7 @@ def get_in(keys, coll, default=None, no_default=False):
+ 
+     If coll[i0][i1]...[iX] cannot be found, returns ``default``, unless
+     ``no_default`` is specified, then it raises KeyError or IndexError.
++    A key that does not fit the type of its container raises TypeError.
+ 
+     ``get_in`` is a generalization of ``operator.getitem`` for nested data
+     structures such as dictionaries and lists.
+@@ -318,7 +319,6 @@ def get_in(keys, coll, default=None, no_default=False):
+     >>> get_in(['name'], transaction)
+     'Alice'
+     >>> get_in(['purchase', 'total'], transaction)
+-    >>> get_in(['purchase', 'items', 'apple'], transaction)
+     >>> get_in(['purchase', 'items', 10], transaction)
+     >>> get_in(['purchase', 'total'], transaction, 0)
+     0
+@@ -333,7 +333,7 @@ def get_in(keys, coll, default=None, no_default=False):
+     """
+     try:
+         return reduce(operator.getitem, keys, coll)
+-    except (KeyError, IndexError, TypeError):
++    except (KeyError, IndexError):
+         if no_default:
+             raise
+         return default
+diff --git a/toolz/tests/test_dicttoolz.py b/toolz/tests/test_dicttoolz.py
+index 3188b4f..24b2516 100644
+--- a/toolz/tests/test_dicttoolz.py
++++ b/toolz/tests/test_dicttoolz.py
+@@ -283,7 +283,7 @@ def test_get_in_returns_default_for_a_missing_path():
+     assert get_in(["a", "b"], {"a": {"b": 7}}) == 7
+     assert get_in(["a", "z"], {"a": {"b": 7}}) is None
+     assert get_in(["a", "z"], {"a": {"b": 7}}, default=-1) == -1
+-    assert get_in(["a", "b", "c"], {"a": {"b": 7}}, default=-1) == -1
++    assert raises(TypeError, lambda: get_in(["a", "b", "c"], {"a": {"b": 7}}, default=-1))
+ 
+ 
+ def test_get_in_raises_when_no_default_is_set():

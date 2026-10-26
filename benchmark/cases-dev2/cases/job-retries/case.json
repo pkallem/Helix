@@ -1,0 +1,12 @@
+{
+  "id": "job-retries",
+  "repo": "jobforge",
+  "category": "concurrent_features",
+  "label": "control",
+  "split": "dev",
+  "title_a": "Retry failed jobs",
+  "task_a": "Many jobs fail for a moment only. Let the worker try a job up to `max_tries` times (an argument of `Worker`, default 3) before it goes to `failed`. A job that failed goes to the end of the queue.",
+  "title_b": "Jobs with a deadline",
+  "task_b": "Some jobs are pointless when they come too late. Add `Worker.put_until(deadline, task, **args)`: when it is the turn of such a job and `clock()` is past the deadline, it is dropped without being run, and its task is added to the list `Worker.dropped`.",
+  "why": "Both change run_once, one what happens before a job and one what happens after it failed. A retried job keeps its deadline."
+}

@@ -1,0 +1,21 @@
+diff --git a/apiary/breeding.py b/apiary/breeding.py
+new file mode 100644
+index 0000000..d3c82ff
+--- /dev/null
++++ b/apiary/breeding.py
+@@ -0,0 +1,6 @@
++def ancestors(db, name):
++    found = []
++    while row := db.execute("SELECT parent FROM pedigree WHERE hive = ?", [name]).fetchone():
++        name = row[0]
++        found.append(name)
++    return found
+diff --git a/apiary/sql/derived/0003-pedigree.sql b/apiary/sql/derived/0003-pedigree.sql
+new file mode 100644
+index 0000000..3b5e804
+--- /dev/null
++++ b/apiary/sql/derived/0003-pedigree.sql
+@@ -0,0 +1,3 @@
++DROP VIEW IF EXISTS pedigree;
++CREATE VIEW pedigree AS
++SELECT h.name AS hive, p.name AS parent FROM hives h JOIN hives p ON p.id = h.split_from;

@@ -1,0 +1,7 @@
+diff --git a/apiary/sql/steps/0003-one-hive-per-queen.sql b/apiary/sql/steps/0003-one-hive-per-queen.sql
+index ebea1ec..d4fbb91 100644
+--- a/apiary/sql/steps/0003-one-hive-per-queen.sql
++++ b/apiary/sql/steps/0003-one-hive-per-queen.sql
+@@ -1 +1 @@
+-CREATE UNIQUE INDEX one_hive_per_queen ON hives (queen);
++CREATE UNIQUE INDEX one_hive_per_queen ON hives (queen) WHERE split_from IS NULL;

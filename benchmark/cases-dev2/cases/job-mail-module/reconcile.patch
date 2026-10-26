@@ -1,0 +1,10 @@
+diff --git a/jobforge/crontab.txt b/jobforge/crontab.txt
+index 8bb25b6..cc6b8cb 100644
+--- a/jobforge/crontab.txt
++++ b/jobforge/crontab.txt
+@@ -10,4 +10,4 @@
+ 12      jobforge.tasks:heartbeat
+ 
+ # cleaning
+-11,23   jobforge.tasks:purge_outbox
++11,23   jobforge.mail:purge_outbox

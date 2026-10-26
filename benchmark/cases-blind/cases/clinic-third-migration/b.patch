@@ -1,0 +1,32 @@
+diff --git a/clinicq/migrations/003_waiting_list.sql b/clinicq/migrations/003_waiting_list.sql
+new file mode 100644
+index 0000000..98cfdad
+--- /dev/null
++++ b/clinicq/migrations/003_waiting_list.sql
+@@ -0,0 +1,4 @@
++CREATE TABLE waiting (
++    id INTEGER PRIMARY KEY,
++    patient_id INTEGER NOT NULL UNIQUE REFERENCES patients(id)
++);
+diff --git a/clinicq/waiting.py b/clinicq/waiting.py
+new file mode 100644
+index 0000000..70d876a
+--- /dev/null
++++ b/clinicq/waiting.py
+@@ -0,0 +1,16 @@
++"""Patients who want to be called when an appointment comes free."""
++
++
++def join(conn, patient_id):
++    """Put a patient at the end of the list. Somebody already on it keeps their place."""
++    with conn:
++        conn.execute("INSERT OR IGNORE INTO waiting (patient_id) VALUES (?)", (patient_id,))
++
++
++def call_next(conn):
++    row = conn.execute("SELECT id, patient_id FROM waiting ORDER BY id").fetchone()
++    if row is None:
++        return None
++    with conn:
++        conn.execute("DELETE FROM waiting WHERE id = ?", (row["id"],))
++    return row["patient_id"]

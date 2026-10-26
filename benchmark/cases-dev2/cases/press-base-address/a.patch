@@ -1,0 +1,23 @@
+diff --git a/pressroom/config.py b/pressroom/config.py
+index 12fea6d..afefa14 100644
+--- a/pressroom/config.py
++++ b/pressroom/config.py
+@@ -6,4 +6,5 @@ def read_config(root) -> dict:
+     """site.json of a site: `title` and `base_url`, the address of the front page."""
+     config = json.loads((Path(root) / "site.json").read_text())
+     config.setdefault("title", "Untitled")
++    config["base_url"] = config["base_url"].rstrip("/")
+     return config
+diff --git a/pressroom/site.py b/pressroom/site.py
+index 7cb5eb0..6527c10 100644
+--- a/pressroom/site.py
++++ b/pressroom/site.py
+@@ -11,7 +11,7 @@ class Site:
+         self.pages = pages
+ 
+     def link(self, page) -> str:
+-        return self.config["base_url"] + page.slug + ".html"
++        return f"{self.config['base_url']}/{page.slug}.html"
+ 
+     def html(self, page, template="page") -> str:
+         return render(template, {**page.meta, "body": page.body, "link": self.link(page)})

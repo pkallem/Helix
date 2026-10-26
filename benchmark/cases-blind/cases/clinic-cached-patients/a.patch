@@ -1,0 +1,35 @@
+diff --git a/clinicq/desk.py b/clinicq/desk.py
+index 5d28c5f..5a486cd 100644
+--- a/clinicq/desk.py
++++ b/clinicq/desk.py
+@@ -9,6 +9,7 @@ class Desk:
+     def __init__(self, conn, role):
+         self.conn = conn
+         self.role = role
++        self._patients = {}  # id -> row, for patients already looked up
+ 
+     # patients
+ 
+@@ -20,15 +21,18 @@ class Desk:
+ 
+     def patient(self, patient_id):
+         require(self.role, "see_patient")
+-        row = self.conn.execute("SELECT * FROM patients WHERE id = ?", (patient_id,)).fetchone()
+-        if row is None:
+-            raise LookupError(f"no patient {patient_id}")
+-        return dict(row)
++        if patient_id not in self._patients:
++            row = self.conn.execute("SELECT * FROM patients WHERE id = ?", (patient_id,)).fetchone()
++            if row is None:
++                raise LookupError(f"no patient {patient_id}")
++            self._patients[patient_id] = row
++        return dict(self._patients[patient_id])
+ 
+     def update_phone(self, patient_id, phone):
+         require(self.role, "edit_patient")
+         with self.conn:
+             self.conn.execute("UPDATE patients SET phone = ? WHERE id = ?", (phone, patient_id))
++        self._patients.pop(patient_id, None)
+ 
+     # appointments
+ 

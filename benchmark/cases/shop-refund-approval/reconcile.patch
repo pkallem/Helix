@@ -1,0 +1,17 @@
+diff --git a/shopkit/late.py b/shopkit/late.py
+index c7b3163..72f602a 100644
+--- a/shopkit/late.py
++++ b/shopkit/late.py
+@@ -14,7 +14,11 @@ def refund_late_orders(conn, now: float) -> list:
+     ).fetchall()
+     refunded = []
+     for row in rows:
+-        refund(conn, row["id"])
++        pending = conn.execute(
++            "SELECT 1 FROM refunds WHERE order_id = ? AND status = 'pending'", (row["id"],)
++        ).fetchone()
++        if pending or refund(conn, row["id"]).status != "paid":
++            continue  # waiting for approval; the customer does not have the money yet
+         set_status(conn, row["id"], "closed")
+         refunded.append(row["id"])
+     return refunded

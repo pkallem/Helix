@@ -1,0 +1,12 @@
+{
+  "id": "shop-customer-lookup",
+  "repo": "shopkit",
+  "category": "api_change",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Raise CustomerNotFound from find_customer",
+  "task_a": "`find_customer` in shopkit/customers.py returns None when the email is unknown, and we keep forgetting to check for it. Make it raise a new `CustomerNotFound` error (put it in shopkit/errors.py, as a ShopError) instead of returning None. Outside behaviour must stay the same: the API still answers 404 and login still raises AuthError. Update the existing tests that expect None.",
+  "title_b": "Guest checkout",
+  "task_b": "Add guest checkout. Create shopkit/checkout.py with `checkout_guest(conn, email, name, items)`: if we already have a customer with that email use that account, otherwise create one with the given name, then place the order and return the order id.",
+  "why": "B tests the result of find_customer for None; after A the call raises for exactly the guests B exists to serve."
+}

@@ -1,0 +1,44 @@
+diff --git a/src/blinker/base.py b/src/blinker/base.py
+index d051b94..4ff30d8 100644
+--- a/src/blinker/base.py
++++ b/src/blinker/base.py
+@@ -220,9 +220,8 @@ class Signal:
+         The order receivers are called is undefined, but can be influenced by
+         setting :attr:`set_class`.
+ 
+-        If a receiver raises an exception, that exception will propagate up.
+-        This makes debugging straightforward, with an assumption that correctly
+-        implemented receivers will not raise.
++        If receivers raise exceptions, the other receivers are still called.
++        Afterwards an :exc:`ExceptionGroup` with all the exceptions is raised.
+ 
+         :param sender: Call receivers connected to this sender, in addition to
+             those connected to :data:`ANY`.
+@@ -238,17 +237,24 @@ class Signal:
+             return []
+ 
+         results = []
++        errors = []
+ 
+         for receiver in self.receivers_for(sender):
+             if iscoroutinefunction(receiver):
+                 if _async_wrapper is None:
+                     raise RuntimeError("Cannot send to a coroutine function.")
+ 
+-                result = _async_wrapper(receiver)(sender, **kwargs)
++                call = _async_wrapper(receiver)
+             else:
+-                result = receiver(sender, **kwargs)
++                call = receiver
+ 
+-            results.append((receiver, result))
++            try:
++                results.append((receiver, call(sender, **kwargs)))
++            except Exception as error:
++                errors.append(error)
++
++        if errors:
++            raise ExceptionGroup("receivers failed", errors)
+ 
+         return results
+ 

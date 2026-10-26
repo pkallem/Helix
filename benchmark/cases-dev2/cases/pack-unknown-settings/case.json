@@ -1,0 +1,12 @@
+{
+  "id": "pack-unknown-settings",
+  "repo": "packmule",
+  "category": "configuration",
+  "label": "conflict",
+  "split": "dev",
+  "title_a": "Refuse unknown settings",
+  "task_a": "A shop wrote `fuel_percentage` instead of `fuel_percent` and lost money for a month. `read_settings` has to raise `SettingsError`, a ValueError, that names the keys in the file it does not know.",
+  "title_b": "Insurance",
+  "task_b": "Shops want valuable parcels to be insured. If the settings file has an `insurance_threshold`, `quote` adds 1% of the value of every parcel that is worth more than that, after the fuel surcharge. Shops without the setting have no insurance.",
+  "why": "The new optional setting has no default, so the strict loader takes it for a misspelt one."
+}

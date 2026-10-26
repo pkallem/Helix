@@ -1,0 +1,25 @@
+{
+ "W01.1": {
+  "project": "wrapt",
+  "sha": "e9d491c7c8b31747e9dc280f48783d69d9ac2904",
+  "arm": "witness",
+  "kind": "withdrawn",
+  "test": "",
+  "why": "sent back once: it is not a Python file with functions test_1, test_2, ...",
+  "reason": "Change 1 adds __fspath__ to LazyObjectProxy and change 2 only touches WeakFunctionProxy callback construction, so they touch disjoint code paths and do not interact."
+ },
+ "W02.1": {
+  "project": "tabulate",
+  "sha": "34dec68b54e36bfb61708acf58e15f7cffc0bbd3",
+  "arm": "asked",
+  "kind": "claim",
+  "claim": {
+   "first": 1,
+   "second": 2,
+   "reason": "Change 1 wraps headers through _wrap_text_to_colwidths via the new maxheadercolwidths parameter, and change 2 now casts every wrapped cell with _type(cell, numparse)(cell), which turns a header like \"True\" into bool True, so textwrap crashes on a non-string.",
+   "use": "tabulate([[1]], headers=[\"True\"], maxheadercolwidths=2)",
+   "correct": "The header is wrapped to two lines, \"Tr\" and \"ue\", and the table is printed (the behaviour before the changes and with change 1 alone).",
+   "given": "With both changes an AttributeError is raised because the wrapper receives the bool True instead of the string \"True\" (change 2's cast breaks it)."
+  }
+ }
+}

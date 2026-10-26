@@ -1,0 +1,20 @@
+diff --git a/tinydb/table.py b/tinydb/table.py
+index 83169b1..8537282 100644
+--- a/tinydb/table.py
++++ b/tinydb/table.py
+@@ -247,6 +247,15 @@ class Table:
+ 
+         return list(iter(self))
+ 
++    def first(self, cond: Optional[QueryLike] = None) -> Optional[Document]:
++        """
++        Get the matching document with the lowest document ID.
++
++        :param cond: the condition to check against, or ``None`` for any document
++        """
++        docs = self.all() if cond is None else self.search(cond)
++        return min(docs, key=lambda doc: doc.doc_id, default=None)
++
+     def search(self, cond: QueryLike) -> list[Document]:
+         """
+         Search for all documents matching a 'where' cond.

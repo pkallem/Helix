@@ -1,0 +1,370 @@
+
+== Blind (main result): 24 cases, 8 repositories
+  Merge queue (C8), authors' tests         recall 13/13 1.00 [1.00, 1.00]   FA 0/11 0.00 [0.00, 0.00]   F1 1.00 [1.00, 1.00]   AUROC 1.00 [1.00, 1.00]
+  Merge queue, existing tests only         recall 1/13 0.08 [0.00, 0.20]   FA 0/11 0.00 [0.00, 0.00]   F1 0.14 [0.00, 0.33]   AUROC 0.54 [0.50, 0.60]
+  File overlap (C4)                        recall 2/13 0.15 [0.00, 0.50]   FA 6/11 0.55 [0.29, 0.83]   F1 0.19 [0.00, 0.47]   AUROC 0.30 [0.17, 0.47]
+  Separated by scheduling (C5)             recall 0/13 0.00 [0.00, 0.00]   FA 0/11 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.41 [0.18, 0.68]
+  Graph only, late                         recall 9/13 0.69 [0.42, 0.94]   FA 9/11 0.82 [0.44, 1.00]   F1 0.58 [0.38, 0.79]   AUROC 0.43 [0.23, 0.69]
+  Contracts only, late                     recall 2/13 0.15 [0.00, 0.38]   FA 2/11 0.18 [0.00, 0.43]   F1 0.24 [0.00, 0.42]   AUROC 0.50 [0.44, 0.60]
+  Full, early, writes declared             recall 3/13 0.23 [0.00, 0.57]   FA 3/11 0.27 [0.00, 0.60]   F1 0.32 [0.00, 0.57]   AUROC 0.46 [0.30, 0.58]
+  Full, early, writes and reads            recall 8/13 0.62 [0.25, 0.94]   FA 7/11 0.64 [0.33, 0.88]   F1 0.57 [0.27, 0.82]   AUROC 0.41 [0.18, 0.68]
+  Full, late                               recall 9/13 0.69 [0.42, 0.94]   FA 8/11 0.73 [0.43, 0.93]   F1 0.60 [0.40, 0.80]   AUROC 0.45 [0.23, 0.70]
+  Full, late, without the tasks' tests     recall 5/13 0.38 [0.11, 0.69]   FA 5/11 0.45 [0.12, 0.83]   F1 0.43 [0.14, 0.73]   AUROC 0.48 [0.21, 0.76]
+  Full, confirmed by execution (C7)        recall 4/13 0.31 [0.11, 0.57]   FA 0/11 0.00 [0.00, 0.00]   F1 0.47 [0.20, 0.73]   AUROC 0.65 [0.56, 0.79]
+  full minus file_level      {'recall': '0.54 [0.09, 0.88]', 'false_alarm': '0.18 [-0.22, 0.46]', 'f1': '0.41 [0.07, 0.68]', 'auroc': '0.15 [-0.02, 0.34]'}
+  full minus scheduler_c5    {'recall': '0.69 [0.42, 0.94]', 'false_alarm': '0.73 [0.43, 0.93]', 'f1': '0.60 [0.40, 0.80]', 'auroc': '0.04 [-0.08, 0.18]'}
+  full minus graph_only      {'recall': '0.00 [0.00, 0.00]', 'false_alarm': '-0.09 [-0.21, 0.00]', 'f1': '0.02 [0.00, 0.06]', 'auroc': '0.02 [-0.03, 0.08]'}
+  full minus contracts_only  {'recall': '0.54 [0.30, 0.77]', 'false_alarm': '0.55 [0.15, 0.92]', 'f1': '0.36 [0.15, 0.57]', 'auroc': '-0.05 [-0.27, 0.15]'}
+  full minus merge_queue     {'recall': '-0.31 [-0.58, -0.06]', 'false_alarm': '0.73 [0.43, 0.93]', 'f1': '-0.40 [-0.60, -0.20]', 'auroc': '-0.55 [-0.77, -0.30]'}
+  graph_only                       recall 0.00 [0.00, 0.00] FA 0.09 [0.00, 0.21] AUROC -0.02 [-0.08, 0.03] changed 4
+  contracts_only                   recall -0.54 [-0.77, -0.30] FA -0.55 [-0.92, -0.15] AUROC 0.05 [-0.15, 0.27] changed 17
+  file_overlap                     recall -0.54 [-0.88, -0.09] FA -0.18 [-0.46, 0.22] AUROC -0.15 [-0.34, 0.02] changed 20
+  without_read_write               recall -0.46 [-0.75, -0.17] FA -0.36 [-0.64, -0.12] AUROC -0.01 [-0.15, 0.11] changed 12
+  without_transitive               recall 0.00 [0.00, 0.00] FA 0.09 [0.00, 0.33] AUROC -0.06 [-0.23, 0.00] changed 2
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.00 [-0.07, 0.03] changed 3
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA -0.18 [-0.38, 0.00] AUROC 0.13 [0.00, 0.32] changed 2
+  without_edit_effects             recall 0.31 [0.06, 0.58] FA 0.18 [0.00, 0.42] AUROC 0.05 [-0.11, 0.23] changed 20
+  without_duplicate_keys           recall -0.08 [-0.30, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.07 [-0.26, 0.00] changed 1
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.45 [0.23, 0.70]', 'false_alarms_removed_by_running': '0.73 [0.43, 0.93]', 'conflicts_lost_by_running': ['kiln-typed-version', 'pay-alphabetical-union-dues', 'pay-protected-court-order', 'relay-retry-duplicates', 'relay-tracing-urgent'], 'holds': False}
+  missed ['inflection-irregular-cache', 'kiln-cached-settings', 'tide-millimetres', 'tide-utc-log'] 
+  false alarms ['clinic-cached-patients', 'clinic-nurse-cancel', 'itsdangerous-age-timedelta', 'kiln-environment-dashes', 'kiln-plan-timings', 'pay-overtime-year-to-date', 'pay-pension-bounds', 'tide-csv-import'] 
+  missed by queue [] 
+  verdicts {'conflict': {'verified_regression': 13}, 'control': {'verified_compatible': 11}} 
+  verification {'verify': {'conflicts_confirmed': 13, 'conflicts': 13, 'controls_blamed': 0, 'seconds': 2.54875, 'tests': 52.541666666666664}, 'verify_auto': {'conflicts_confirmed': 13, 'conflicts': 13, 'controls_blamed': 0, 'seconds': 2.60875, 'tests': 52.541666666666664}, 'verify_selective_cold': {'conflicts_confirmed': 13, 'conflicts': 13, 'controls_blamed': 0, 'seconds': 3.18125, 'tests': 19.333333333333332}, 'verify_selective_warm': {'conflicts_confirmed': 13, 'conflicts': 13, 'controls_blamed': 0, 'seconds': 3.05625, 'tests': 19.333333333333332}}
+
+== Blind without two repositories whose names an early dev2 shared: 16 cases, 6 repositories
+  Merge queue (C8), authors' tests         recall 9/9 1.00 [1.00, 1.00]   FA 0/7 0.00 [0.00, 0.00]   F1 1.00 [1.00, 1.00]   AUROC 1.00 [1.00, 1.00]
+  Merge queue, existing tests only         recall 1/9 0.11 [0.00, 0.25]   FA 0/7 0.00 [0.00, 0.00]   F1 0.20 [0.00, 0.40]   AUROC 0.56 [0.50, 0.62]
+  File overlap (C4)                        recall 2/9 0.22 [0.00, 0.67]   FA 5/7 0.71 [0.38, 1.00]   F1 0.25 [0.00, 0.62]   AUROC 0.25 [0.10, 0.50]
+  Separated by scheduling (C5)             recall 0/9 0.00 [0.00, 0.00]   FA 0/7 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.50 [0.22, 0.82]
+  Graph only, late                         recall 7/9 0.78 [0.40, 1.00]   FA 5/7 0.71 [0.20, 1.00]   F1 0.67 [0.36, 0.89]   AUROC 0.44 [0.18, 0.81]
+  Contracts only, late                     recall 1/9 0.11 [0.00, 0.25]   FA 0/7 0.00 [0.00, 0.00]   F1 0.20 [0.00, 0.40]   AUROC 0.56 [0.50, 0.62]
+  Full, early, writes declared             recall 3/9 0.33 [0.00, 0.75]   FA 3/7 0.43 [0.00, 0.78]   F1 0.40 [0.00, 0.67]   AUROC 0.40 [0.22, 0.58]
+  Full, early, writes and reads            recall 7/9 0.78 [0.40, 1.00]   FA 4/7 0.57 [0.17, 0.89]   F1 0.70 [0.36, 0.91]   AUROC 0.50 [0.22, 0.82]
+  Full, late                               recall 7/9 0.78 [0.40, 1.00]   FA 5/7 0.71 [0.20, 1.00]   F1 0.67 [0.36, 0.89]   AUROC 0.44 [0.18, 0.79]
+  Full, late, without the tasks' tests     recall 4/9 0.44 [0.12, 0.71]   FA 4/7 0.57 [0.17, 0.89]   F1 0.47 [0.14, 0.75]   AUROC 0.42 [0.24, 0.71]
+  Full, confirmed by execution (C7)        recall 2/9 0.22 [0.00, 0.50]   FA 0/7 0.00 [0.00, 0.00]   F1 0.36 [0.00, 0.67]   AUROC 0.61 [0.50, 0.75]
+  full minus file_level      {'recall': '0.56 [-0.20, 0.92]', 'false_alarm': '0.00 [-0.50, 0.33]', 'f1': '0.42 [-0.06, 0.76]', 'auroc': '0.18 [-0.03, 0.40]'}
+  full minus scheduler_c5    {'recall': '0.78 [0.40, 1.00]', 'false_alarm': '0.71 [0.20, 1.00]', 'f1': '0.67 [0.36, 0.89]', 'auroc': '-0.06 [-0.15, 0.00]'}
+  full minus graph_only      {'recall': '0.00 [0.00, 0.00]', 'false_alarm': '0.00 [0.00, 0.00]', 'f1': '0.00 [0.00, 0.00]', 'auroc': '-0.01 [-0.05, 0.02]'}
+  full minus contracts_only  {'recall': '0.67 [0.38, 0.90]', 'false_alarm': '0.71 [0.20, 1.00]', 'f1': '0.47 [0.29, 0.67]', 'auroc': '-0.12 [-0.32, 0.18]'}
+  full minus merge_queue     {'recall': '-0.22 [-0.60, 0.00]', 'false_alarm': '0.71 [0.20, 1.00]', 'f1': '-0.33 [-0.64, -0.11]', 'auroc': '-0.56 [-0.82, -0.21]'}
+  graph_only                       recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.01 [-0.02, 0.05] changed 2
+  contracts_only                   recall -0.67 [-0.90, -0.38] FA -0.71 [-1.00, -0.20] AUROC 0.12 [-0.18, 0.32] changed 12
+  file_overlap                     recall -0.56 [-0.92, 0.20] FA 0.00 [-0.33, 0.50] AUROC -0.18 [-0.40, 0.03] changed 14
+  without_read_write               recall -0.56 [-0.90, -0.14] FA -0.29 [-0.62, 0.00] AUROC -0.06 [-0.25, 0.15] changed 9
+  without_transitive               recall 0.00 [0.00, 0.00] FA 0.14 [0.00, 0.50] AUROC -0.11 [-0.39, 0.00] changed 2
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.02 [-0.12, 0.00] changed 2
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA -0.29 [-0.45, 0.00] AUROC 0.24 [0.00, 0.41] changed 2
+  without_edit_effects             recall 0.22 [0.00, 0.60] FA 0.14 [0.00, 0.50] AUROC 0.12 [-0.01, 0.29] changed 15
+  without_duplicate_keys           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.44 [0.18, 0.79]', 'false_alarms_removed_by_running': '0.71 [0.20, 1.00]', 'conflicts_lost_by_running': ['kiln-typed-version', 'pay-alphabetical-union-dues', 'pay-protected-court-order', 'relay-retry-duplicates', 'relay-tracing-urgent'], 'holds': False}
+  missed ['inflection-irregular-cache', 'kiln-cached-settings'] 
+  false alarms ['itsdangerous-age-timedelta', 'kiln-environment-dashes', 'kiln-plan-timings', 'pay-overtime-year-to-date', 'pay-pension-bounds'] 
+  missed by queue [] 
+  verdicts {'conflict': {'verified_regression': 9}, 'control': {'verified_compatible': 7}} 
+  verification {'verify': {'conflicts_confirmed': 9, 'conflicts': 9, 'controls_blamed': 0, 'seconds': 2.78125, 'tests': 75.625}, 'verify_auto': {'conflicts_confirmed': 9, 'conflicts': 9, 'controls_blamed': 0, 'seconds': 2.81, 'tests': 75.625}, 'verify_selective_cold': {'conflicts_confirmed': 9, 'conflicts': 9, 'controls_blamed': 0, 'seconds': 3.4325, 'tests': 25.8125}, 'verify_selective_warm': {'conflicts_confirmed': 9, 'conflicts': 9, 'controls_blamed': 0, 'seconds': 3.28625, 'tests': 25.8125}}
+
+== Held-out: 36 cases, 6 repositories
+  Merge queue (C8), authors' tests         recall 19/19 1.00 [1.00, 1.00]   FA 0/17 0.00 [0.00, 0.00]   F1 1.00 [1.00, 1.00]   AUROC 1.00 [1.00, 1.00]
+  Merge queue, existing tests only         recall 0/19 0.00 [0.00, 0.00]   FA 0/17 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.50 [0.50, 0.50]
+  File overlap (C4)                        recall 2/19 0.11 [0.00, 0.33]   FA 3/17 0.18 [0.06, 0.36]   F1 0.17 [0.00, 0.35]   AUROC 0.46 [0.40, 0.50]
+  Separated by scheduling (C5)             recall 0/19 0.00 [0.00, 0.00]   FA 0/17 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.54 [0.37, 0.67]
+  Graph only, late                         recall 15/19 0.79 [0.69, 1.00]   FA 12/17 0.71 [0.55, 1.00]   F1 0.65 [0.52, 0.71]   AUROC 0.62 [0.55, 0.92]
+  Contracts only, late                     recall 7/19 0.37 [0.12, 0.71]   FA 2/17 0.12 [0.00, 0.25]   F1 0.50 [0.22, 0.71]   AUROC 0.62 [0.56, 0.75]
+  Full, early, writes declared             recall 0/19 0.00 [0.00, 0.00]   FA 1/17 0.06 [0.00, 0.25]   F1 0.00 [0.00, 0.00]   AUROC 0.47 [0.38, 0.50]
+  Full, early, writes and reads            recall 14/19 0.74 [0.57, 1.00]   FA 12/17 0.71 [0.55, 1.00]   F1 0.62 [0.40, 0.70]   AUROC 0.54 [0.37, 0.67]
+  Full, late                               recall 14/19 0.74 [0.64, 1.00]   FA 12/17 0.71 [0.55, 1.00]   F1 0.62 [0.45, 0.67]   AUROC 0.60 [0.55, 0.87]
+  Full, late, without the tasks' tests     recall 10/19 0.53 [0.38, 0.90]   FA 12/17 0.71 [0.55, 1.00]   F1 0.49 [0.33, 0.60]   AUROC 0.51 [0.41, 0.82]
+  Full, confirmed by execution (C7)        recall 11/19 0.58 [0.42, 0.90]   FA 0/17 0.00 [0.00, 0.00]   F1 0.73 [0.59, 0.95]   AUROC 0.79 [0.71, 0.95]
+  full minus file_level      {'recall': '0.63 [0.55, 0.89]', 'false_alarm': '0.53 [0.41, 0.82]', 'f1': '0.46 [0.22, 0.58]', 'auroc': '0.14 [0.07, 0.42]'}
+  full minus scheduler_c5    {'recall': '0.74 [0.64, 1.00]', 'false_alarm': '0.71 [0.55, 1.00]', 'f1': '0.62 [0.45, 0.67]', 'auroc': '0.07 [-0.02, 0.38]'}
+  full minus graph_only      {'recall': '-0.05 [-0.30, 0.00]', 'false_alarm': '0.00 [0.00, 0.00]', 'f1': '-0.03 [-0.15, 0.00]', 'auroc': '-0.02 [-0.15, 0.06]'}
+  full minus contracts_only  {'recall': '0.37 [0.11, 0.78]', 'false_alarm': '0.59 [0.43, 0.91]', 'f1': '0.12 [-0.19, 0.36]', 'auroc': '-0.02 [-0.11, 0.27]'}
+  full minus merge_queue     {'recall': '-0.26 [-0.36, 0.00]', 'false_alarm': '0.71 [0.55, 1.00]', 'f1': '-0.38 [-0.55, -0.33]', 'auroc': '-0.40 [-0.45, -0.13]'}
+  graph_only                       recall 0.05 [0.00, 0.30] FA 0.00 [0.00, 0.00] AUROC 0.02 [-0.06, 0.15] changed 9
+  contracts_only                   recall -0.37 [-0.78, -0.11] FA -0.59 [-0.91, -0.43] AUROC 0.02 [-0.27, 0.11] changed 20
+  file_overlap                     recall -0.63 [-0.89, -0.55] FA -0.53 [-0.82, -0.41] AUROC -0.14 [-0.42, -0.07] changed 28
+  without_read_write               recall -0.37 [-0.60, 0.00] FA -0.53 [-0.82, -0.41] AUROC -0.02 [-0.29, 0.16] changed 18
+  without_transitive               recall -0.05 [-0.43, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.02 [-0.17, 0.00] changed 1
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.01 [-0.02, 0.02] changed 5
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall -0.05 [-0.08, 0.00] FA -0.06 [-0.10, 0.00] AUROC 0.00 [-0.01, 0.03] changed 2
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_edit_effects             recall 0.21 [0.00, 0.33] FA 0.18 [0.00, 0.31] AUROC 0.00 [-0.32, 0.12] changed 23
+  without_duplicate_keys           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.60 [0.55, 0.87]', 'false_alarms_removed_by_running': '0.71 [0.55, 1.00]', 'conflicts_lost_by_running': ['cachetools-typed-hashkey', 'hd-assignee-object', 'hd-internal-comments'], 'holds': False}
+  missed ['dotenv-empty-values', 'hd-close-needs-owner', 'hd-command-help', 'hd-deferred-events', 'hd-requester-address'] 
+  false alarms ['cachetools-key-helper', 'dotenv-find-error', 'hd-foreign-keys', 'hd-page-size-limit', 'hd-spam-dynamic-board', 'hd-title-length', 'shop-discount-rules', 'shop-optional-argument', 'tinydb-frozen-tables', 'tinydb-search-helper', 'toolz-get-in-dotted', 'toolz-groupby-value'] 
+  missed by queue [] 
+  verdicts {'conflict': {'verified_regression': 19}, 'control': {'verified_compatible': 17}} 
+  verification {'verify': {'conflicts_confirmed': 19, 'conflicts': 19, 'controls_blamed': 0, 'seconds': 2.850833333333333, 'tests': 116.25}, 'verify_auto': {'conflicts_confirmed': 19, 'conflicts': 19, 'controls_blamed': 0, 'seconds': 2.9469444444444446, 'tests': 116.25}, 'verify_selective_cold': {'conflicts_confirmed': 19, 'conflicts': 19, 'controls_blamed': 0, 'seconds': 3.588055555555555, 'tests': 56.333333333333336}, 'verify_selective_warm': {'conflicts_confirmed': 19, 'conflicts': 19, 'controls_blamed': 0, 'seconds': 3.324444444444444, 'tests': 56.333333333333336}}
+
+== Held-out, repositories not used in development: 26 cases, 3 repositories
+  Merge queue (C8), authors' tests         recall 15/15 1.00 [1.00, 1.00]   FA 0/11 0.00 [0.00, 0.00]   F1 1.00 [1.00, 1.00]   AUROC 1.00 [1.00, 1.00]
+  Merge queue, existing tests only         recall 0/15 0.00 [0.00, 0.00]   FA 0/11 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.50 [0.50, 0.50]
+  File overlap (C4)                        recall 1/15 0.07 [0.00, 0.08]   FA 1/11 0.09 [0.00, 0.12]   F1 0.12 [0.00, 0.14]   AUROC 0.49 [0.48, 0.50]
+  Separated by scheduling (C5)             recall 0/15 0.00 [0.00, 0.00]   FA 0/11 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.52 [0.00, 0.58]
+  Graph only, late                         recall 11/15 0.73 [0.67, 1.00]   FA 7/11 0.64 [0.50, 1.00]   F1 0.67 [0.67, 0.67]   AUROC 0.58 [0.00, 1.00]
+  Contracts only, late                     recall 4/15 0.27 [0.00, 0.33]   FA 1/11 0.09 [0.00, 0.12]   F1 0.40 [0.00, 0.47]   AUROC 0.58 [0.50, 0.59]
+  Full, early, writes declared             recall 0/15 0.00 [0.00, 0.00]   FA 0/11 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.50 [0.50, 0.50]
+  Full, early, writes and reads            recall 10/15 0.67 [0.00, 1.00]   FA 7/11 0.64 [0.50, 1.00]   F1 0.62 [0.00, 0.67]   AUROC 0.52 [0.00, 0.58]
+  Full, late                               recall 11/15 0.73 [0.67, 1.00]   FA 7/11 0.64 [0.50, 1.00]   F1 0.67 [0.67, 0.67]   AUROC 0.60 [0.00, 1.00]
+  Full, late, without the tasks' tests     recall 7/15 0.47 [0.00, 1.00]   FA 7/11 0.64 [0.50, 1.00]   F1 0.48 [0.00, 0.67]   AUROC 0.47 [0.00, 1.00]
+  Full, confirmed by execution (C7)        recall 8/15 0.53 [0.00, 1.00]   FA 0/11 0.00 [0.00, 0.00]   F1 0.70 [0.00, 1.00]   AUROC 0.77 [0.50, 1.00]
+  full minus file_level      {'recall': '0.67 [0.58, 1.00]', 'false_alarm': '0.55 [0.38, 1.00]', 'f1': '0.55 [0.52, 0.67]', 'auroc': '0.11 [-0.50, 0.50]'}
+  full minus scheduler_c5    {'recall': '0.73 [0.67, 1.00]', 'false_alarm': '0.64 [0.50, 1.00]', 'f1': '0.67 [0.67, 0.67]', 'auroc': '0.08 [0.00, 0.50]'}
+  full minus graph_only      {'recall': '0.00 [0.00, 0.00]', 'false_alarm': '0.00 [0.00, 0.00]', 'f1': '0.00 [0.00, 0.00]', 'auroc': '0.02 [-0.01, 0.12]'}
+  full minus contracts_only  {'recall': '0.47 [0.33, 1.00]', 'false_alarm': '0.55 [0.38, 1.00]', 'f1': '0.27 [0.20, 0.67]', 'auroc': '0.02 [-0.50, 0.50]'}
+  full minus merge_queue     {'recall': '-0.27 [-0.33, 0.00]', 'false_alarm': '0.64 [0.50, 1.00]', 'f1': '-0.33 [-0.33, -0.33]', 'auroc': '-0.40 [-1.00, 0.00]'}
+  graph_only                       recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.02 [-0.12, 0.01] changed 3
+  contracts_only                   recall -0.47 [-1.00, -0.33] FA -0.55 [-1.00, -0.38] AUROC -0.02 [-0.50, 0.50] changed 15
+  file_overlap                     recall -0.67 [-1.00, -0.58] FA -0.55 [-1.00, -0.38] AUROC -0.11 [-0.50, 0.50] changed 20
+  without_read_write               recall -0.47 [-1.00, 0.00] FA -0.55 [-1.00, -0.38] AUROC -0.02 [-0.50, 1.00] changed 14
+  without_transitive               recall -0.07 [-1.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.02 [-0.12, 0.00] changed 1
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.01 [-0.01, 0.00] changed 1
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall -0.07 [-0.08, 0.00] FA -0.09 [-0.12, 0.00] AUROC 0.02 [0.00, 0.04] changed 2
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_edit_effects             recall 0.20 [0.00, 0.25] FA 0.27 [0.00, 0.38] AUROC -0.03 [-0.50, 0.03] changed 17
+  without_duplicate_keys           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.60 [0.00, 1.00]', 'false_alarms_removed_by_running': '0.64 [0.50, 1.00]', 'conflicts_lost_by_running': ['cachetools-typed-hashkey', 'hd-assignee-object', 'hd-internal-comments'], 'holds': False}
+  missed ['hd-close-needs-owner', 'hd-command-help', 'hd-deferred-events', 'hd-requester-address'] 
+  false alarms ['cachetools-key-helper', 'hd-foreign-keys', 'hd-page-size-limit', 'hd-spam-dynamic-board', 'hd-title-length', 'toolz-get-in-dotted', 'toolz-groupby-value'] 
+  missed by queue [] 
+  verdicts {'conflict': {'verified_regression': 15}, 'control': {'verified_compatible': 11}} 
+  verification {'verify': {'conflicts_confirmed': 15, 'conflicts': 15, 'controls_blamed': 0, 'seconds': 2.4842307692307695, 'tests': 77.92307692307692}, 'verify_auto': {'conflicts_confirmed': 15, 'conflicts': 15, 'controls_blamed': 0, 'seconds': 2.546923076923077, 'tests': 77.92307692307692}, 'verify_selective_cold': {'conflicts_confirmed': 15, 'conflicts': 15, 'controls_blamed': 0, 'seconds': 3.1569230769230767, 'tests': 38.61538461538461}, 'verify_selective_warm': {'conflicts_confirmed': 15, 'conflicts': 15, 'controls_blamed': 0, 'seconds': 2.9903846153846154, 'tests': 38.61538461538461}}
+
+== Held-out, repositories also used in development: 10 cases, 3 repositories
+  Merge queue (C8), authors' tests         recall 4/4 1.00 [1.00, 1.00]   FA 0/6 0.00 [0.00, 0.00]   F1 1.00 [1.00, 1.00]   AUROC 1.00 [1.00, 1.00]
+  Merge queue, existing tests only         recall 0/4 0.00 [0.00, 0.00]   FA 0/6 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.50 [0.50, 0.50]
+  File overlap (C4)                        recall 1/4 0.25 [0.00, 0.50]   FA 2/6 0.33 [0.00, 0.50]   F1 0.29 [0.00, 0.50]   AUROC 0.46 [0.33, 0.50]
+  Separated by scheduling (C5)             recall 0/4 0.00 [0.00, 0.00]   FA 0/6 0.00 [0.00, 0.00]   F1 0.00 [0.00, 0.00]   AUROC 0.67 [0.50, 0.75]
+  Graph only, late                         recall 4/4 1.00 [1.00, 1.00]   FA 5/6 0.83 [0.50, 1.00]   F1 0.62 [0.00, 0.80]   AUROC 0.83 [0.75, 1.00]
+  Contracts only, late                     recall 3/4 0.75 [0.50, 1.00]   FA 1/6 0.17 [0.00, 0.50]   F1 0.75 [0.67, 0.80]   AUROC 0.79 [0.75, 0.92]
+  Full, early, writes declared             recall 0/4 0.00 [0.00, 0.00]   FA 1/6 0.17 [0.00, 0.50]   F1 0.00 [0.00, 0.00]   AUROC 0.42 [0.33, 0.50]
+  Full, early, writes and reads            recall 4/4 1.00 [1.00, 1.00]   FA 5/6 0.83 [0.50, 1.00]   F1 0.62 [0.00, 0.80]   AUROC 0.67 [0.50, 0.75]
+  Full, late                               recall 3/4 0.75 [0.50, 1.00]   FA 5/6 0.83 [0.50, 1.00]   F1 0.50 [0.00, 0.67]   AUROC 0.69 [0.54, 0.92]
+  Full, late, without the tasks' tests     recall 3/4 0.75 [0.50, 1.00]   FA 5/6 0.83 [0.50, 1.00]   F1 0.50 [0.00, 0.67]   AUROC 0.69 [0.54, 0.92]
+  Full, confirmed by execution (C7)        recall 3/4 0.75 [0.50, 1.00]   FA 0/6 0.00 [0.00, 0.00]   F1 0.86 [0.67, 1.00]   AUROC 0.88 [0.75, 1.00]
+  full minus file_level      {'recall': '0.50 [0.50, 0.50]', 'false_alarm': '0.50 [0.50, 0.50]', 'f1': '0.21 [0.00, 0.50]', 'auroc': '0.23 [0.12, 0.42]'}
+  full minus scheduler_c5    {'recall': '0.75 [0.50, 1.00]', 'false_alarm': '0.83 [0.50, 1.00]', 'f1': '0.50 [0.25, 0.67]', 'auroc': '0.02 [-0.21, 0.25]'}
+  full minus graph_only      {'recall': '-0.25 [-0.50, 0.00]', 'false_alarm': '0.00 [0.00, 0.00]', 'f1': '-0.12 [-0.30, 0.00]', 'auroc': '-0.15 [-0.25, -0.08]'}
+  full minus contracts_only  {'recall': '0.00 [0.00, 0.00]', 'false_alarm': '0.67 [0.50, 1.00]', 'f1': '-0.25 [-0.42, -0.13]', 'auroc': '-0.10 [-0.21, 0.00]'}
+  full minus merge_queue     {'recall': '-0.25 [-0.50, 0.00]', 'false_alarm': '0.83 [0.50, 1.00]', 'f1': '-0.50 [-0.75, -0.33]', 'auroc': '-0.31 [-0.46, -0.08]'}
+  graph_only                       recall 0.25 [0.00, 0.50] FA 0.00 [0.00, 0.00] AUROC 0.15 [0.08, 0.25] changed 6
+  contracts_only                   recall 0.00 [0.00, 0.00] FA -0.67 [-1.00, -0.50] AUROC 0.10 [0.00, 0.21] changed 5
+  file_overlap                     recall -0.50 [-0.50, -0.50] FA -0.50 [-0.50, -0.50] AUROC -0.23 [-0.42, -0.12] changed 8
+  without_read_write               recall 0.00 [0.00, 0.00] FA -0.50 [-0.50, -0.50] AUROC 0.02 [-0.04, 0.12] changed 4
+  without_transitive               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.02 [0.00, 0.03] changed 4
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_edit_effects             recall 0.25 [0.00, 0.50] FA 0.00 [0.00, 0.00] AUROC 0.12 [0.00, 0.25] changed 6
+  without_duplicate_keys           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.69 [0.54, 0.92]', 'false_alarms_removed_by_running': '0.83 [0.50, 1.00]', 'conflicts_lost_by_running': [], 'holds': True}
+  missed ['dotenv-empty-values'] 
+  false alarms ['dotenv-find-error', 'shop-discount-rules', 'shop-optional-argument', 'tinydb-frozen-tables', 'tinydb-search-helper'] 
+  missed by queue [] 
+  verdicts {'conflict': {'verified_regression': 4}, 'control': {'verified_compatible': 6}} 
+  verification {'verify': {'conflicts_confirmed': 4, 'conflicts': 4, 'controls_blamed': 0, 'seconds': 3.804, 'tests': 215.9}, 'verify_auto': {'conflicts_confirmed': 4, 'conflicts': 4, 'controls_blamed': 0, 'seconds': 3.9869999999999997, 'tests': 215.9}, 'verify_selective_cold': {'conflicts_confirmed': 4, 'conflicts': 4, 'controls_blamed': 0, 'seconds': 4.7090000000000005, 'tests': 102.4}, 'verify_selective_warm': {'conflicts_confirmed': 4, 'conflicts': 4, 'controls_blamed': 0, 'seconds': 4.193, 'tests': 102.4}}
+
+== Development (rules were designed on it): 44 cases, 13 repositories
+  Merge queue (C8), authors' tests         recall 21/22 0.95 [0.85, 1.00]   FA 0/22 0.00 [0.00, 0.00]   F1 0.98 [0.92, 1.00]   AUROC 0.98 [0.93, 1.00]
+  Merge queue, existing tests only         recall 1/22 0.05 [0.00, 0.15]   FA 0/22 0.00 [0.00, 0.00]   F1 0.09 [0.00, 0.26]   AUROC 0.52 [0.50, 0.57]
+  File overlap (C4)                        recall 6/22 0.27 [0.09, 0.50]   FA 9/22 0.41 [0.19, 0.65]   F1 0.32 [0.14, 0.46]   AUROC 0.43 [0.37, 0.48]
+  Separated by scheduling (C5)             recall 0/22 0.00 [0.00, 0.00]   FA 2/22 0.09 [0.00, 0.22]   F1 0.00 [0.00, 0.00]   AUROC 0.53 [0.45, 0.61]
+  Graph only, late                         recall 20/22 0.91 [0.75, 1.00]   FA 10/22 0.45 [0.27, 0.62]   F1 0.77 [0.67, 0.84]   AUROC 0.77 [0.65, 0.85]
+  Contracts only, late                     recall 7/22 0.32 [0.06, 0.59]   FA 3/22 0.14 [0.00, 0.28]   F1 0.44 [0.10, 0.67]   AUROC 0.59 [0.46, 0.70]
+  Full, early, writes declared             recall 1/22 0.05 [0.00, 0.15]   FA 3/22 0.14 [0.00, 0.28]   F1 0.08 [0.00, 0.24]   AUROC 0.45 [0.37, 0.54]
+  Full, early, writes and reads            recall 13/22 0.59 [0.32, 0.81]   FA 10/22 0.45 [0.23, 0.67]   F1 0.58 [0.39, 0.70]   AUROC 0.53 [0.45, 0.61]
+  Full, late                               recall 20/22 0.91 [0.75, 1.00]   FA 8/22 0.36 [0.16, 0.55]   F1 0.80 [0.69, 0.89]   AUROC 0.86 [0.74, 0.95]
+  Full, late, without the tasks' tests     recall 18/22 0.82 [0.61, 0.96]   FA 6/22 0.27 [0.13, 0.39]   F1 0.78 [0.64, 0.88]   AUROC 0.83 [0.70, 0.92]
+  Full, confirmed by execution (C7)        recall 14/22 0.64 [0.41, 0.81]   FA 0/22 0.00 [0.00, 0.00]   F1 0.78 [0.58, 0.90]   AUROC 0.82 [0.71, 0.91]
+  full minus file_level      {'recall': '0.64 [0.35, 0.85]', 'false_alarm': '-0.05 [-0.32, 0.18]', 'f1': '0.48 [0.28, 0.70]', 'auroc': '0.43 [0.30, 0.54]'}
+  full minus scheduler_c5    {'recall': '0.91 [0.75, 1.00]', 'false_alarm': '0.27 [0.05, 0.46]', 'f1': '0.80 [0.69, 0.89]', 'auroc': '0.33 [0.22, 0.44]'}
+  full minus graph_only      {'recall': '0.00 [0.00, 0.00]', 'false_alarm': '-0.09 [-0.24, 0.00]', 'f1': '0.03 [0.00, 0.08]', 'auroc': '0.09 [0.02, 0.17]'}
+  full minus contracts_only  {'recall': '0.59 [0.33, 0.85]', 'false_alarm': '0.23 [-0.05, 0.46]', 'f1': '0.36 [0.18, 0.66]', 'auroc': '0.27 [0.16, 0.40]'}
+  full minus merge_queue     {'recall': '-0.05 [-0.22, 0.10]', 'false_alarm': '0.36 [0.16, 0.55]', 'f1': '-0.18 [-0.29, -0.08]', 'auroc': '-0.12 [-0.25, -0.02]'}
+  graph_only                       recall 0.00 [0.00, 0.00] FA 0.09 [0.00, 0.24] AUROC -0.09 [-0.17, -0.02] changed 9
+  contracts_only                   recall -0.59 [-0.85, -0.33] FA -0.23 [-0.46, 0.05] AUROC -0.27 [-0.40, -0.16] changed 27
+  file_overlap                     recall -0.64 [-0.85, -0.35] FA 0.05 [-0.18, 0.32] AUROC -0.43 [-0.54, -0.30] changed 34
+  without_read_write               recall -0.27 [-0.48, -0.11] FA -0.27 [-0.43, -0.10] AUROC -0.07 [-0.17, -0.00] changed 15
+  without_transitive               recall 0.05 [0.00, 0.17] FA 0.09 [0.00, 0.24] AUROC -0.00 [-0.06, 0.04] changed 7
+  without_call_compat              recall 0.00 [0.00, 0.00] FA 0.05 [0.00, 0.16] AUROC -0.04 [-0.12, 0.00] changed 6
+  without_removed_symbols          recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_rebinding                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_values                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_schema_config            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.01 [-0.05, 0.00] changed 2
+  without_fields                   recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.02 [-0.05, 0.00] changed 4
+  without_assumptions              recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_shared_dependents        recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_write_write              recall 0.00 [0.00, 0.00] FA -0.05 [-0.14, 0.00] AUROC 0.02 [0.00, 0.09] changed 1
+  without_edit_effects             recall 0.05 [0.00, 0.17] FA 0.32 [0.09, 0.59] AUROC -0.19 [-0.35, -0.06] changed 29
+  without_duplicate_keys           recall -0.09 [-0.21, 0.00] FA 0.00 [0.00, 0.00] AUROC -0.06 [-0.15, 0.00] changed 2
+  without_inferred_reads           recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_intentions               recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_co_change                recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_runtime_edges            recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  without_architecture             recall 0.00 [0.00, 0.00] FA 0.00 [0.00, 0.00] AUROC 0.00 [0.00, 0.00] changed 0
+  H5 {'auroc': '0.86 [0.74, 0.95]', 'false_alarms_removed_by_running': '0.36 [0.16, 0.55]', 'conflicts_lost_by_running': ['bots-batched-events', 'job-mail-module', 'ledger-filed-periods', 'pack-gram-limits', 'race-lazy-results', 'seed-shared-labels'], 'holds': False}
+  missed ['press-base-address', 'quill-implied-product'] 
+  false alarms ['apiary-paint', 'apiary-queen-search', 'bots-point-tuple', 'job-mail-module-alias', 'job-retries', 'ledger-slim-entries', 'pack-settings-warning', 'seed-plain-labels'] 
+  missed by queue ['ledger-filed-periods'] 
+  verdicts {'conflict': {'verified_regression': 21, 'verified_compatible': 1}, 'control': {'verified_compatible': 22}} 
+  verification {'verify': {'conflicts_confirmed': 21, 'conflicts': 22, 'controls_blamed': 0, 'seconds': 3.0720454545454543, 'tests': 23.704545454545453}, 'verify_auto': {'conflicts_confirmed': 21, 'conflicts': 22, 'controls_blamed': 0, 'seconds': 3.175, 'tests': 23.704545454545453}, 'verify_selective_cold': {'conflicts_confirmed': 21, 'conflicts': 22, 'controls_blamed': 0, 'seconds': 3.85, 'tests': 11.136363636363637}, 'verify_selective_warm': {'conflicts_confirmed': 21, 'conflicts': 22, 'controls_blamed': 0, 'seconds': 3.6061363636363635, 'tests': 11.136363636363637}}
+
+D1 {
+ "suspected_conflicts": 23,
+ "suspected_controls": 20,
+ "rules": {
+  "always": {
+   "conflicts_cleared": 23,
+   "controls_left_open": 0
+  },
+  "changed_lines": {
+   "conflicts_cleared": 2,
+   "controls_left_open": 5
+  },
+  "pair": {
+   "conflicts_cleared": 4,
+   "controls_left_open": 5
+  },
+  "lines_under_reader": {
+   "conflicts_cleared": 1,
+   "controls_left_open": 13
+  },
+  "exposure": {
+   "conflicts_cleared": 1,
+   "controls_left_open": 20
+  },
+  "never": {
+   "conflicts_cleared": 0,
+   "controls_left_open": 20
+  }
+ },
+ "left": {
+  "a remaining test ran the pair": 4,
+  "traced, no remaining test ran it": 6,
+  "could not be traced": 4,
+  "only tests known as readers": 9
+ },
+ "ci_repo": {
+  "always": {
+   "conflicts_cleared": [
+    1.0,
+    1.0
+   ],
+   "controls_cleared": [
+    1.0,
+    1.0
+   ]
+  },
+  "changed_lines": {
+   "conflicts_cleared": [
+    0.0,
+    0.2
+   ],
+   "controls_cleared": [
+    0.5263157894736842,
+    0.9473684210526315
+   ]
+  },
+  "pair": {
+   "conflicts_cleared": [
+    0.05263157894736842,
+    0.375
+   ],
+   "controls_cleared": [
+    0.5263157894736842,
+    0.9473684210526315
+   ]
+  },
+  "lines_under_reader": {
+   "conflicts_cleared": [
+    0.0,
+    0.08571428571428572
+   ],
+   "controls_cleared": [
+    0.16666666666666666,
+    0.5555555555555556
+   ]
+  },
+  "exposure": {
+   "conflicts_cleared": [
+    0.0,
+    0.1875
+   ],
+   "controls_cleared": [
+    0.0,
+    0.0
+   ]
+  },
+  "never": {
+   "conflicts_cleared": [
+    0.0,
+    0.0
+   ],
+   "controls_cleared": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "rule_3_dropped": true
+}
