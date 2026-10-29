@@ -1,0 +1,31 @@
+% Source: docs/RESEARCH_AGENDA.md, benchmark/README.md; long form with amendments in research/hypotheses.md.
+\begin{table*}[t]\centering\footnotesize
+\caption{Every hypothesis that was tried or registered. Criteria were written before the respective outcome was seen, except where the last column says otherwise. The first block is development data, except R4. A dagger marks a criterion or design that changed on the way; the text and the artifact give the date and what was known.}\label{tab:hypotheses}
+\begin{tabular}{@{}p{0.225\linewidth}p{0.285\linewidth}p{0.225\linewidth}p{0.185\linewidth}@{}}\toprule
+Hypothesis & Criterion & Outcome & Decision \\\midrule
+R6: tests should have run a suspected interaction before a suspicion is closed$^\dagger$ & fewest true conflicts cleared, with at most 0.30 of harmless suspicions open & original rule cleared 3 of 3 traceable conflicts; no coverage rule met the limit & \textbf{failed}; a green run closes a suspicion \\
+I1: lean \sys{} (C7) against the merge queue (C8)$^\dagger$ & tokens and USD at most 1.10 of C8, no more failed pairs & 0.88 and 0.93; failed pairs 10 against 6 & \textbf{failed}; not repeated after a defect was fixed \\
+I2: replay recorded inputs to expose hidden conflicts & a count of reachable cases first & 0 of 1 reachable & \textbf{dropped} \\
+I3: suspicion-guided batching saves test time$^\dagger$ & at least 25\% less test time at 16 changes, no more bad changes landed & 8.7\% ($-2.5$ to 19.7), simulated time & \textbf{failed} \\
+S1: both authors as oracle for the merge & balanced accuracy at least 0.10 above the better baseline, false alarms at most 0.20 & 0.70 against 0.95; false alarms 12 of 22 & \textbf{failed}; first part was unattainable \\
+W: static suspicion as filter for a test-writing model$^\dagger$ & at most half the cost of the cheapest arm with comparable recall, recall floor, no more false alarms & 2.35 times the cost of one prompt; recall 15 against 16 of 19 & \textbf{failed}; simpler design adopted \\
+T1: rerun tests that a change has rewritten & fires on at least 2 further wrong landings, at most 10\% of right ones & 0 of 10 wrong, 7 of 80 right & \textbf{stopped} (criterion could be read either way; read strictly) \\
+Refit of the detector's weights & AUROC and twin score no worse & met (0.875 against 0.861) & \textbf{not adopted}, against the rule: false alarms rose from 8 to 13 of 22 \\
+W-b, first step: natural gaps in agents' tests & queue lands at least 3 of 30 conflicts unnoticed, from 2 cases & 1 of 30 & \textbf{not met}; no live study of returned witnesses \\
+W3: the product's witness check & at least 15 of 19 pairs, at most 1 false alarm & 16 (15 without guards), 0 false alarms & \textbf{met}, on streams that shaped the prompt \\
+R4: interference in real merges & none; rate study & 12 of 380, 11 from one project & reported; no ranking claim (2 projects) \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Unseen cases and real merges; freeze 1 unless stated}} \\
+H1--H4: live comparisons of the conditions & paired intervals exclude zero & not run on unseen cases & \textbf{untested} \\
+H5: detection ranks conflicts first, execution removes false alarms and loses no conflict & AUROC interval above 0.5, false alarms fall, none lost & blind AUROC 0.45 (0.23--0.70), 5 lost; held-out 0.60 (0.55--0.87), 3 lost & \textbf{refuted} on both \\
+D1: the clearing rule of R6, second score & dropped if it clears most true conflicts, or no fewer than changed-line coverage & clears 4 of 23 against 2 & \textbf{dropped} \\
+W4: witness check on unseen repositories$^\dagger$ & blind: at least 60\% of pairs without guards, at most 1 false alarm in all & 14 of 15 (0.68--1.00), 0 false; 8 of 9 (from 0.52) without two repositories & \textbf{met}, on constructed cases \\
+W4: running tests against asking$^\dagger$ & fewer false alarms, at most 10 points less recall & 32 against 35 of 36, 3 false alarms each & \textbf{no benefit shown} \\
+W5: witnesses in real merges$^\dagger$ & no mark; claim needs 3 real defects from 2 projects, confirmed by a person & 0 of 100 accepted; asking named 1, a real failure & \textbf{claim not made} \\
+W6: positive control for W5 & at least 12 of 20 planted conflicts & 20 of 20 in both arms; 0 of 12 natural ones & \textbf{met}, for the planted kind only \\
+E1: links from recorded test runs (freeze 2)$^\dagger$ & missed direct calls on unseen runs fall by at least 50\%, and further conditions & 45\% on sympy & \textbf{failed}; off by default \\
+W7: natural conflicts from later tests$^\dagger$ & at least 1 per 3 machine hours & 0 in 9.6 & \textbf{stopped} \\
+W8: natural conflicts repaired in the merge$^\dagger$ & at least 8 causes from 4 projects, Pygments apart & 2 causes from 2 projects, among 152 candidates & \textbf{failed}; search ended, paid comparison not run \\
+\midrule
+R1 group testing, R2 missing reads, R3 anomalies, R5 generated notices & written, see artifact & no result on file & none claimed \\
+\bottomrule\end{tabular}\end{table*}

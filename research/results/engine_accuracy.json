@@ -1,0 +1,2177 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "ad1d120b280396b4",
+ "packages": {
+  "referencing": {
+   "version": "0.37.0",
+   "style": "small, typed, attrs classes, pytest functions",
+   "test_files": [
+    "test_core.py",
+    "test_exceptions.py",
+    "test_jsonschema.py",
+    "test_retrieval.py"
+   ],
+   "left_out": "test_referencing_suite.py (its data files are not shipped)",
+   "python_files": 13,
+   "lines": 3384,
+   "tests_run": 118,
+   "outcomes": {
+    "passed": 207
+   },
+   "trace_seconds": 2.4,
+   "snapshot_seconds": 0.49,
+   "calls": {
+    "resolver_edges": {
+     "edges": 456,
+     "right": 424,
+     "site_not_executed_or_unmatched": 32,
+     "judged": 424,
+     "precision": 1.0
+    },
+    "heuristic_edges": {
+     "edges": 174,
+     "right": 51,
+     "wrong": 84,
+     "right_but_other_targets_too": 9,
+     "site_not_executed_or_unmatched": 39,
+     "judged": 135,
+     "precision": 0.3778
+    },
+    "traced_pairs": {
+     "direct": 403,
+     "direct_missing": 49,
+     "direct_missing_share": 0.1216,
+     "direct_found_as_resolver": 255,
+     "direct_found_as_heuristic": 99,
+     "package_callers": 59,
+     "package_callers_missing": 12,
+     "package_callers_missing_share": 0.2034,
+     "through_library_frames": 1,
+     "through_library_missing": 0
+    },
+    "missing_by_cause": {
+     "implicit protocol method": 20,
+     "nested function or closure": 14,
+     "function through a value": 11,
+     "method": 4
+    },
+    "resolver_wrong": [],
+    "missing_pairs": [
+     [
+      "referencing/_core.py::Registry.crawl",
+      "referencing/_core.py::Resource.id",
+      "method"
+     ],
+     [
+      "referencing/_core.py::Registry.get_or_retrieve",
+      "referencing/_core.py::Registry.with_resource",
+      "method"
+     ],
+     [
+      "referencing/_core.py::Registry.get_or_retrieve",
+      "referencing/_core.py::_fail_to_retrieve",
+      "function through a value"
+     ],
+     [
+      "referencing/_core.py::Registry.get_or_retrieve",
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "nested function or closure"
+     ],
+     [
+      "referencing/_core.py::Resolver.lookup",
+      "referencing/jsonschema.py::DynamicAnchor.resolve",
+      "method"
+     ],
+     [
+      "referencing/_core.py::Resource.from_contents",
+      "referencing/_core.py::_detect_or_default._detect",
+      "nested function or closure"
+     ],
+     [
+      "referencing/_core.py::Resource.from_contents",
+      "referencing/_core.py::_detect_or_error",
+      "function through a value"
+     ],
+     [
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "referencing/_core.py::Resource.from_contents",
+      "method"
+     ],
+     [
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_cache.retrieve",
+      "nested function or closure"
+     ],
+     [
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_from_contents.retrieve",
+      "nested function or closure"
+     ],
+     [
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_loader.retrieve",
+      "nested function or closure"
+     ],
+     [
+      "referencing/retrieval.py::to_cached_resource.decorator.cached_retrieve",
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_it_caches_retrieved_resources.retrieve",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_core.py::TestRegistry.test_bool_not_empty",
+      "referencing/_core.py::Registry.__len__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_core.py::TestRegistry.test_crawl_finds_a_subresource",
+      "referencing/_core.py::Registry.__getitem__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_core.py::TestRegistry.test_getitem_strips_empty_fragments",
+      "referencing/_core.py::Registry.__getitem__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_core.py::TestResolver.test_lookup_non_existent_anchor",
+      "referencing/exceptions.py::NoSuchAnchor.__str__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_core.py::TestResolver.test_lookup_non_existent_pointer",
+      "referencing/exceptions.py::PointerToNowhere.__str__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_from_json_schema",
+      "referencing/_core.py::_detect_or_error",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_unneeded_default",
+      "referencing/_core.py::_detect_or_default._detect",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_with_fallback",
+      "referencing/_core.py::_detect_or_default._detect",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_with_no_discernible_information",
+      "referencing/_core.py::_detect_or_error",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_with_no_discernible_information_and_default",
+      "referencing/_core.py::_detect_or_default._detect",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_detect_with_non_URI_schema",
+      "referencing/_core.py::_detect_or_error",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_non_mapping_detect",
+      "referencing/_core.py::_detect_or_error",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_core.py::TestSpecification.test_non_mapping_detect_with_default",
+      "referencing/_core.py::_detect_or_default._detect",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_core.py::test_nonsubclassable",
+      "referencing/_attrs.py::_do_not_subclass",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_eq_incompatible_types",
+      "referencing/exceptions.py::CannotDetermineSpecification.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_eq_incompatible_types",
+      "referencing/exceptions.py::NoInternalID.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_eq_incompatible_types",
+      "referencing/exceptions.py::NoSuchResource.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_eq_incompatible_types",
+      "referencing/exceptions.py::Unresolvable.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_eq_incompatible_types",
+      "referencing/exceptions.py::Unretrievable.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::CannotDetermineSpecification.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::CannotDetermineSpecification.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::NoInternalID.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::NoInternalID.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::NoSuchResource.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::NoSuchResource.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::Unresolvable.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::Unresolvable.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::Unretrievable.__eq__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_exceptions.py::test_hash",
+      "referencing/exceptions.py::Unretrievable.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_cache",
+      "referencing/retrieval.py::to_cached_resource",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_cache",
+      "referencing/retrieval.py::to_cached_resource.decorator",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_from_contents",
+      "referencing/retrieval.py::to_cached_resource",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_from_contents",
+      "referencing/retrieval.py::to_cached_resource.decorator",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_loader",
+      "referencing/retrieval.py::to_cached_resource",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_custom_loader",
+      "referencing/retrieval.py::to_cached_resource.decorator",
+      "nested function or closure"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_it_caches_retrieved_resources",
+      "referencing/retrieval.py::to_cached_resource",
+      "function through a value"
+     ],
+     [
+      "referencing/tests/test_retrieval.py::TestToCachedResource.test_it_caches_retrieved_resources",
+      "referencing/retrieval.py::to_cached_resource.decorator",
+      "nested function or closure"
+     ]
+    ]
+   },
+   "tests_for": {
+    "functions": 65,
+    "function_test_pairs": 787,
+    "returned": 738,
+    "share_returned": 0.9377,
+    "mean_share_per_function": 0.793,
+    "functions_with_every_test_returned": 45,
+    "functions_with_none_returned": 11,
+    "tests_selected_that_execute_the_function": 0.2878,
+    "none_returned": [
+     [
+      "referencing/_attrs.py::UnsupportedSubclassing.__str__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::CannotDetermineSpecification.__eq__",
+      2
+     ],
+     [
+      "referencing/exceptions.py::CannotDetermineSpecification.__hash__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::NoInternalID.__hash__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::NoSuchAnchor.__str__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::NoSuchResource.__hash__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::PointerToNowhere.__str__",
+      2
+     ],
+     [
+      "referencing/exceptions.py::Unresolvable.__hash__",
+      1
+     ],
+     [
+      "referencing/exceptions.py::Unretrievable.__eq__",
+      2
+     ],
+     [
+      "referencing/exceptions.py::Unretrievable.__hash__",
+      1
+     ],
+     [
+      "referencing/jsonschema.py::DynamicAnchor.resolve",
+      3
+     ]
+    ]
+   },
+   "signatures": {
+    "functions_compared": 73,
+    "signature_mismatches": 0,
+    "mismatch_list": [],
+    "functions_with_static_raises": 11,
+    "raises_incomplete": 0,
+    "raises_list": []
+   },
+   "diff": {
+    "mutants": 296,
+    "silent": 0,
+    "silent_share": 0.0,
+    "by_mutation": {
+     "slice": {
+      "mutants": 4,
+      "silent": 0
+     },
+     "constant": {
+      "mutants": 32,
+      "silent": 0
+     },
+     "compare": {
+      "mutants": 32,
+      "silent": 0
+     },
+     "negate": {
+      "mutants": 39,
+      "silent": 0
+     },
+     "swap_args": {
+      "mutants": 26,
+      "silent": 0
+     },
+     "drop_statement": {
+      "mutants": 53,
+      "silent": 0
+     },
+     "rename_attribute": {
+      "mutants": 64,
+      "silent": 0
+     },
+     "local_import": {
+      "mutants": 2,
+      "silent": 0
+     },
+     "drop_keyword": {
+      "mutants": 28,
+      "silent": 0
+     },
+     "format_spec": {
+      "mutants": 5,
+      "silent": 0
+     },
+     "default": {
+      "mutants": 11,
+      "silent": 0
+     }
+    },
+    "module_import_repointed": {
+     "files": 7,
+     "silent": 0
+    },
+    "examples": [],
+    "reformat_only_false_changes": 2,
+    "reformat_symbols": 141,
+    "reformat_examples": [
+     [
+      "signature",
+      "referencing/_core.py::Resource.from_contents",
+      "type of default_specification changed from (type[Specification[D]] | Specification[D]) to type[Specification[D]] | Specification[D]"
+     ],
+     [
+      "body",
+      "referencing/exceptions.py::InvalidAnchor.__str__",
+      ""
+     ]
+    ]
+   }
+  },
+  "jsonschema": {
+   "version": "4.26.0",
+   "style": "untyped, dispatch through dictionaries of functions, unittest classes",
+   "test_files": [
+    "test_cli.py",
+    "test_deprecations.py",
+    "test_format.py",
+    "test_types.py",
+    "test_utils.py",
+    "test_validators.py"
+   ],
+   "left_out": "test_exceptions.py (needs jsonpath_ng, not installed), test_jsonschema_test_suite.py (data not shipped)",
+   "python_files": 37,
+   "lines": 10749,
+   "tests_run": 425,
+   "outcomes": {
+    "passed": 425
+   },
+   "trace_seconds": 7.8,
+   "snapshot_seconds": 1.12,
+   "calls": {
+    "resolver_edges": {
+     "edges": 900,
+     "site_not_executed_or_unmatched": 242,
+     "right": 617,
+     "right_but_other_targets_too": 2,
+     "property_not_judged": 5,
+     "fixture_not_judged": 36,
+     "judged": 617,
+     "precision": 1.0
+    },
+    "heuristic_edges": {
+     "edges": 512,
+     "wrong": 148,
+     "right": 240,
+     "site_not_executed_or_unmatched": 124,
+     "right_but_other_targets_too": 7,
+     "judged": 388,
+     "precision": 0.6186
+    },
+    "traced_pairs": {
+     "direct": 813,
+     "direct_missing": 112,
+     "direct_missing_share": 0.1378,
+     "direct_found_as_resolver": 475,
+     "direct_found_as_heuristic": 226,
+     "package_callers": 337,
+     "package_callers_missing": 78,
+     "package_callers_missing_share": 0.2315,
+     "through_library_frames": 101,
+     "through_library_missing": 96
+    },
+    "missing_by_cause": {
+     "function through a value": 41,
+     "method": 21,
+     "nested function or closure": 19,
+     "implicit protocol method": 16,
+     "property": 13,
+     "constructor": 2
+    },
+    "resolver_wrong": [],
+    "missing_pairs": [
+     [
+      "jsonschema/__init__.py::__getattr__",
+      "jsonschema/exceptions.py::__getattr__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/__init__.py::__getattr__",
+      "jsonschema/validators.py::__getattr__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/_format.py::FormatChecker.check",
+      "jsonschema/_format.py::is_ipv4",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_format.py::FormatChecker.check",
+      "jsonschema/_format.py::is_regex",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_format.py::FormatChecker.check",
+      "jsonschema/tests/test_format.py::boom",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_format.py::FormatChecker.check",
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_it_validates_formats_if_a_checker_is_provided.check",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/_format.py::_checks_drafts.wrap",
+      "jsonschema/_format.py::FormatChecker._cls_checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/_format.py::_checks_drafts.wrap",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_any",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_array",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_bool",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_integer",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_null",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_number",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_object",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/_types.py::is_string",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/tests/test_types.py::TestCustomTypes.test_simple_type_can_be_extended.int_or_str_int",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/tests/test_types.py::TestTypeChecker.test_type_check_can_raise_key_error.raises_keyerror",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/tests/test_types.py::equals_2",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_types.py::TypeChecker.is_type",
+      "jsonschema/tests/test_types.py::is_object_or_named_tuple",
+      "function through a value"
+     ],
+     [
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "jsonschema/_utils.py::URIDict.normalize",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.filenotfound_error",
+      "jsonschema/cli.py::_PlainFormatter.filenotfound_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.filenotfound_error",
+      "jsonschema/cli.py::_PrettyFormatter.filenotfound_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.load",
+      "jsonschema/tests/test_cli.py::fake_open.open",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.parsing_error",
+      "jsonschema/cli.py::_PlainFormatter.parsing_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.parsing_error",
+      "jsonschema/cli.py::_PrettyFormatter.parsing_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.validation_error",
+      "jsonschema/cli.py::_PlainFormatter.validation_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.validation_error",
+      "jsonschema/cli.py::_PrettyFormatter.validation_error",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.validation_success",
+      "jsonschema/cli.py::_PlainFormatter.validation_success",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_Outputter.validation_success",
+      "jsonschema/cli.py::_PrettyFormatter.validation_success",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::_PrettyFormatter.validation_error",
+      "jsonschema/exceptions.py::_Error.__str__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/cli.py::_validate_instance",
+      "jsonschema/tests/test_cli.py::fake_validator.FakeValidator.iter_errors",
+      "method"
+     ],
+     [
+      "jsonschema/cli.py::run",
+      "jsonschema/tests/test_cli.py::fake_validator.FakeValidator.__init__",
+      "constructor"
+     ],
+     [
+      "jsonschema/cli.py::run",
+      "jsonschema/tests/test_cli.py::fake_validator.FakeValidator.check_schema",
+      "method"
+     ],
+     [
+      "jsonschema/exceptions.py::ErrorTree.__getitem__",
+      "jsonschema/exceptions.py::ErrorTree.__init__",
+      "constructor"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_ErrorTree_setitem",
+      "jsonschema/exceptions.py::ErrorTree.__setitem__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_Validator_subclassing",
+      "jsonschema/validators.py::create",
+      "function through a value"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_Validator_subclassing",
+      "jsonschema/validators.py::create.Validator.__init_subclass__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_WrappedReferencingError_hashability",
+      "jsonschema/exceptions.py::_WrappedReferencingError.__hash__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_catching_Unresolvable_directly",
+      "jsonschema/exceptions.py::_WrappedReferencingError.__str__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_catching_Unresolvable_via_RefResolutionError",
+      "jsonschema/exceptions.py::_WrappedReferencingError.__str__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_format.py::TestFormatChecker.test_format_error_causes_become_validation_error_causes",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_format.py::TestFormatChecker.test_it_can_register_checkers",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_format.py::TestFormatChecker.test_it_can_register_cls_checkers",
+      "jsonschema/_format.py::FormatChecker._cls_checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_format.py::TestFormatChecker.test_it_catches_registered_errors",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_format.py::TestFormatChecker.test_repr",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestCreateAndExtend.test_extend_idof",
+      "jsonschema/tests/test_validators.py::TestCreateAndExtend.test_extend_idof.id_of",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestLatestValidator.test_ref_resolvers_may_have_boolean_schemas_stored",
+      "jsonschema/validators.py::create.Validator.validate",
+      "method"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestRefResolver.test_it_retrieves_stored_refs",
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_additionalItems",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_additionalItems_with_items",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_additionalProperties",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_anyOf",
+      "jsonschema/exceptions.py::_Error.absolute_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_anyOf",
+      "jsonschema/exceptions.py::_Error.absolute_schema_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_anyOf",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_multiple_nesting",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_patternProperties",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_single_nesting",
+      "jsonschema/exceptions.py::_Error.absolute_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_single_nesting",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_type",
+      "jsonschema/exceptions.py::_Error.absolute_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_type",
+      "jsonschema/exceptions.py::_Error.absolute_schema_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorDetails.test_type",
+      "jsonschema/exceptions.py::_Error.json_path",
+      "property"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorMessages.message_for",
+      "jsonschema/exceptions.py::_Error.__repr__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::TestValidationErrorMessages.test_invalid_format_default_message",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_evolve_with_subclass",
+      "jsonschema/validators.py::create.Validator.__init_subclass__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_evolve_with_subclass",
+      "jsonschema/validators.py::create.Validator.__init_subclass__.evolve",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_it_validates_formats_if_a_checker_is_provided",
+      "jsonschema/_format.py::FormatChecker.checks",
+      "method"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_it_validates_formats_if_a_checker_is_provided",
+      "jsonschema/_format.py::FormatChecker.checks._checks",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/tests/test_validators.py::sorted_errors",
+      "jsonschema/tests/test_validators.py::sorted_errors.key",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.__init__",
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver._find_in_subschemas",
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.resolve",
+      "jsonschema/validators.py::_RefResolver.resolve_from_url",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.resolve_remote",
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.resolve_remote",
+      "jsonschema/tests/test_validators.py::ReallyFakeRequests.get",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.resolve_remote",
+      "jsonschema/tests/test_validators.py::TestRefResolver.test_it_retrieves_unstored_refs_via_urlopen.fake_urlopen",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/validators.py::_RefResolver.resolve_remote",
+      "jsonschema/tests/test_validators.py::_ReallyFakeJSONResponse.json",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::__getattr__",
+      "jsonschema/exceptions.py::__getattr__",
+      "implicit protocol method"
+     ],
+     [
+      "jsonschema/validators.py::_warn_for_remote_retrieve",
+      "jsonschema/tests/test_deprecations.py::TestDeprecations.test_automatic_remote_retrieval.fake_urlopen",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.__attrs_post_init__",
+      "jsonschema/validators.py::_RefResolver.push_scope",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator._validate_reference",
+      "jsonschema/tests/test_validators.py::ValidatorTestMixin.test_it_upconverts_from_yet_older_deprecated_legacy_RefResolvers.LegacyRefResolver.resolving",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator._validate_reference",
+      "jsonschema/validators.py::_RefResolver.resolve",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.check_schema",
+      "jsonschema/validators.py::create.Validator.iter_errors",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::additionalProperties",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::allOf",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::anyOf",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::const",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::dynamicRef",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::enum",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::exclusiveMinimum",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::format",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::items",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::maximum",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::minItems",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::minimum",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::not_",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::patternProperties",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::properties",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::ref",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::required",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::type",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_keywords.py::uniqueItems",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::dependencies_draft3",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::dependencies_draft4_draft6_draft7",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::items_draft3_draft4",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::items_draft6_draft7_draft201909",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::maximum_draft3_draft4",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::minimum_draft3_draft4",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::properties_draft3",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.descend",
+      "jsonschema/_legacy_keywords.py::type_draft3",
+      "function through a value"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.is_valid",
+      "jsonschema/validators.py::create.Validator.evolve",
+      "method"
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.iter_errors",
+      "jsonschema/tests/test_types.py::TestCustomTypes.test_object_extensions_can_handle_custom_validators.coerce_named_tuple.coerced",
+      "nested function or closure"
+     ],
+     [
+      "jsonschema/validators.py::validates._validates",
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      "implicit protocol method"
+     ]
+    ]
+   },
+   "tests_for": {
+    "functions": 177,
+    "function_test_pairs": 6012,
+    "returned": 4956,
+    "share_returned": 0.8244,
+    "mean_share_per_function": 0.8244,
+    "functions_with_every_test_returned": 121,
+    "functions_with_none_returned": 18,
+    "tests_selected_that_execute_the_function": 0.1688,
+    "none_returned": [
+     [
+      "jsonschema/_format.py::is_ipv4",
+      1
+     ],
+     [
+      "jsonschema/_format.py::is_regex",
+      7
+     ],
+     [
+      "jsonschema/_utils.py::URIDict.__delitem__",
+      6
+     ],
+     [
+      "jsonschema/_utils.py::URIDict.__setitem__",
+      45
+     ],
+     [
+      "jsonschema/cli.py::_PlainFormatter.filenotfound_error",
+      3
+     ],
+     [
+      "jsonschema/cli.py::_PlainFormatter.parsing_error",
+      5
+     ],
+     [
+      "jsonschema/cli.py::_PrettyFormatter.filenotfound_error",
+      3
+     ],
+     [
+      "jsonschema/cli.py::_PrettyFormatter.parsing_error",
+      4
+     ],
+     [
+      "jsonschema/cli.py::_resolve_name_with_default",
+      2
+     ],
+     [
+      "jsonschema/exceptions.py::ErrorTree.__setitem__",
+      1
+     ],
+     [
+      "jsonschema/exceptions.py::_Error.__repr__",
+      57
+     ],
+     [
+      "jsonschema/exceptions.py::_RefResolutionError.__eq__",
+      1
+     ],
+     [
+      "jsonschema/exceptions.py::_WrappedReferencingError.__eq__",
+      3
+     ],
+     [
+      "jsonschema/exceptions.py::_WrappedReferencingError.__hash__",
+      1
+     ],
+     [
+      "jsonschema/exceptions.py::_WrappedReferencingError.__str__",
+      2
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.__attrs_post_init__",
+      306
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.__init_subclass__",
+      7
+     ],
+     [
+      "jsonschema/validators.py::create.Validator.__init_subclass__.evolve",
+      6
+     ]
+    ]
+   },
+   "signatures": {
+    "functions_compared": 198,
+    "signature_mismatches": 0,
+    "mismatch_list": [],
+    "functions_with_static_raises": 11,
+    "raises_incomplete": 0,
+    "raises_list": []
+   },
+   "diff": {
+    "mutants": 843,
+    "silent": 0,
+    "silent_share": 0.0,
+    "by_mutation": {
+     "slice": {
+      "mutants": 4,
+      "silent": 0
+     },
+     "constant": {
+      "mutants": 120,
+      "silent": 0
+     },
+     "operator": {
+      "mutants": 6,
+      "silent": 0
+     },
+     "compare": {
+      "mutants": 75,
+      "silent": 0
+     },
+     "negate": {
+      "mutants": 103,
+      "silent": 0
+     },
+     "swap_args": {
+      "mutants": 106,
+      "silent": 0
+     },
+     "drop_statement": {
+      "mutants": 116,
+      "silent": 0
+     },
+     "rename_attribute": {
+      "mutants": 166,
+      "silent": 0
+     },
+     "local_import": {
+      "mutants": 4,
+      "silent": 0
+     },
+     "drop_keyword": {
+      "mutants": 71,
+      "silent": 0
+     },
+     "format_spec": {
+      "mutants": 50,
+      "silent": 0
+     },
+     "default": {
+      "mutants": 22,
+      "silent": 0
+     }
+    },
+    "module_import_repointed": {
+     "files": 22,
+     "silent": 0
+    },
+    "examples": [],
+    "reformat_only_false_changes": 11,
+    "reformat_symbols": 409,
+    "reformat_examples": [
+     [
+      "body",
+      "jsonschema/__init__.py::__getattr__",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/_keywords.py::contains",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/_keywords.py::exclusiveMaximum",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/_keywords.py::exclusiveMinimum",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/_keywords.py::items",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/benchmarks/import_benchmark.py::import_time",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/exceptions.py::UnknownType.__str__",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/exceptions.py::_Error.__str__",
+      ""
+     ],
+     [
+      "body",
+      "jsonschema/validators.py::_RefResolver.from_schema",
+      ""
+     ],
+     [
+      "signature",
+      "jsonschema/validators.py::create",
+      "type of validators changed from (Mapping[str, _typing.SchemaKeywordValidator] | Iterable[tuple[str, _typing.SchemaKeywordValidator]]) to Mapping[str, _typing.SchemaKeywordValidator] | Iterable[tuple[str, _typing.SchemaKeywordValidator]]; default of applicable_validators changed from methodcaller(\"items\",) to methodcaller(\"items\")"
+     ]
+    ]
+   }
+  },
+  "joblib": {
+   "version": "1.6.0",
+   "style": "older procedural and class code, decorators, inheritance, pytest functions",
+   "test_files": [
+    "test_func_inspect.py",
+    "test_hashing.py",
+    "test_logger.py",
+    "test_disk.py",
+    "test_memory.py",
+    "test_numpy_pickle_utils.py",
+    "test_store_backends.py",
+    "test_utils.py",
+    "test_config.py"
+   ],
+   "left_out": "parallel, dask, memmapping and pickle tests (worker processes are not traced, or slow)",
+   "python_files": 71,
+   "lines": 24310,
+   "tests_run": 132,
+   "outcomes": {
+    "passed": 666,
+    "skipped": 15
+   },
+   "trace_seconds": 14.4,
+   "snapshot_seconds": 1.71,
+   "calls": {
+    "resolver_edges": {
+     "edges": 1871,
+     "site_not_executed_or_unmatched": 1291,
+     "property_not_judged": 3,
+     "right": 489,
+     "fixture_not_judged": 84,
+     "wrong": 4,
+     "right_but_other_targets_too": 1,
+     "judged": 493,
+     "precision": 0.9919
+    },
+    "heuristic_edges": {
+     "edges": 973,
+     "site_not_executed_or_unmatched": 596,
+     "property_not_judged": 13,
+     "wrong": 189,
+     "right": 175,
+     "right_but_other_targets_too": 27,
+     "judged": 364,
+     "precision": 0.4808
+    },
+    "traced_pairs": {
+     "direct": 610,
+     "direct_missing": 72,
+     "direct_missing_share": 0.118,
+     "direct_found_as_resolver": 365,
+     "direct_found_as_heuristic": 173,
+     "package_callers": 247,
+     "package_callers_missing": 52,
+     "package_callers_missing_share": 0.2105,
+     "through_library_frames": 19,
+     "through_library_missing": 19
+    },
+    "missing_by_cause": {
+     "method": 25,
+     "nested function or closure": 21,
+     "implicit protocol method": 15,
+     "function through a value": 6,
+     "property": 4,
+     "constructor": 1
+    },
+    "resolver_wrong": [
+     {
+      "src": "joblib/test/test_memory.py::test_memory_name_collision",
+      "graph_target": "joblib/memory.py::Memory.cache",
+      "called": [
+       "joblib/memory.py::MemorizedFunc.__call__",
+       "joblib/test/test_memory.py::test_memory_name_collision.name_collision"
+      ],
+      "at": "joblib/test/test_memory.py:358"
+     },
+     {
+      "src": "joblib/test/test_memory.py::test_memory_exception",
+      "graph_target": "joblib/memory.py::Memory.cache",
+      "called": [
+       "joblib/memory.py::MemorizedFunc.__call__",
+       "joblib/test/test_memory.py::test_memory_exception.h"
+      ],
+      "at": "joblib/test/test_memory.py:554"
+     },
+     {
+      "src": "joblib/test/test_memory.py::test_memory_args_as_kwargs",
+      "graph_target": "joblib/memory.py::Memory.cache",
+      "called": [
+       "joblib/memory.py::MemorizedFunc.__call__",
+       "joblib/test/test_memory.py::test_memory_args_as_kwargs.plus_one"
+      ],
+      "at": "joblib/test/test_memory.py:621"
+     },
+     {
+      "src": "joblib/test/test_memory.py::test_info_log",
+      "graph_target": "joblib/memory.py::Memory.cache",
+      "called": [
+       "joblib/memory.py::MemorizedFunc.__call__",
+       "joblib/test/test_memory.py::test_info_log.f"
+      ],
+      "at": "joblib/test/test_memory.py:1503"
+     }
+    ],
+    "missing_pairs": [
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.dump_item",
+      "joblib/compressor.py::BinaryZlibFile.closed",
+      "property"
+     ],
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.dump_item.write_func",
+      "joblib/compressor.py::BinaryZlibFile.closed",
+      "property"
+     ],
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.load_item",
+      "joblib/compressor.py::BinaryZlibFile.close",
+      "method"
+     ],
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.load_item",
+      "joblib/compressor.py::BinaryZlibFile.closed",
+      "property"
+     ],
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.store_cached_func_code.write_func",
+      "joblib/test/test_store_backends.py::test_store_cached_func_code_is_not_written_in_place.exploding_open",
+      "nested function or closure"
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.readinto",
+      "joblib/compressor.py::BinaryZlibFile.read",
+      "method"
+     ],
+     [
+      "joblib/logger.py::Logger.info",
+      "joblib/memory.py::MemorizedFunc.__repr__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/logger.py::Logger.warn",
+      "joblib/memory.py::MemorizedFunc.__repr__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/logger.py::Logger.warn",
+      "joblib/memory.py::Memory.__repr__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._cached_call",
+      "joblib/test/test_memory.py::monkeypatch_cached_func_warn.append_to_record",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_hashing.py::KlassWithCachedMethod.f",
+      "method"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::TestCacheValidationCallback.foo",
+      "method"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::TestMemorizedFunc.f",
+      "method"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::_product",
+      "function through a value"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::_setup_toy_cache.get_1000_bytes",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::_sum",
+      "function through a value"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::func_with_kwonly_args",
+      "function through a value"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::func_with_signature",
+      "function through a value"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_argument_change.count_and_append",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_info_log.f",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memorized_result_forwards_mmap_mode.f",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memorized_result_pickle.g",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_args_as_kwargs.plus_one",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_exception.h",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_ignore.z",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_ignore_decorated.decorate.wrapped",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_integration.f",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_kwarg.g",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_name_collision.name_collision",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_numpy.n",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_numpy_check_mmap_mode.twice",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_objects_repr.my_func",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_partial.func",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc._call",
+      "joblib/test/test_memory.py::test_memory_recomputes_after_an_error_while_loading_results.func",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::Memory.clear",
+      "joblib/_store_backends.py::StoreBackendMixin.clear",
+      "method"
+     ],
+     [
+      "joblib/memory.py::NotMemorizedFunc.__call__",
+      "joblib/test/test_memory.py::test_no_memory.ff",
+      "nested function or closure"
+     ],
+     [
+      "joblib/memory.py::_store_backend_factory",
+      "joblib/_store_backends.py::FileSystemStoreBackend.configure",
+      "method"
+     ],
+     [
+      "joblib/memory.py::_store_backend_factory",
+      "joblib/test/test_memory.py::DummyStoreBackend.configure",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyUnpickler.load_build",
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.read",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle.py::dump",
+      "joblib/compressor.py::BinaryZlibFile.close",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle.py::dump",
+      "joblib/compressor.py::BinaryZlibFile.closed",
+      "property"
+     ],
+     [
+      "joblib/numpy_pickle.py::dump",
+      "joblib/compressor.py::BinaryZlibFile.write",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_buffered_read_file",
+      "joblib/compressor.py::BinaryZlibFile.readable",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_buffered_read_file",
+      "joblib/compressor.py::BinaryZlibFile.tell",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_buffered_write_file",
+      "joblib/compressor.py::BinaryZlibFile.tell",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_buffered_write_file",
+      "joblib/compressor.py::BinaryZlibFile.writable",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_validate_fileobject_and_memmap",
+      "joblib/compressor.py::CompressorWrapper.decompressor_file",
+      "method"
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_write_fileobject",
+      "joblib/compressor.py::CompressorWrapper.compressor_file",
+      "method"
+     ],
+     [
+      "joblib/parallel.py::Parallel._get_sequential_output",
+      "joblib/test/test_func_inspect.py::_get_code",
+      "function through a value"
+     ],
+     [
+      "joblib/parallel.py::Parallel._get_sequential_output",
+      "joblib/test/test_func_inspect.py::_get_code_no_source",
+      "function through a value"
+     ],
+     [
+      "joblib/parallel.py::parallel_config._check_backend",
+      "joblib/_parallel_backends.py::ParallelBackendBase.__init__",
+      "constructor"
+     ],
+     [
+      "joblib/parallel.py::parallel_config._check_backend",
+      "joblib/test/test_config.py::test_external_backends.register_foo",
+      "nested function or closure"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::MemorizedFunc.__call__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::MemorizedFunc.call_and_shelve",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::MemorizedResult.clear",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::MemorizedResult.get",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::NotMemorizedFunc.__call__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::NotMemorizedFunc.call_and_shelve",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::NotMemorizedResult.clear",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_call_and_shelve",
+      "joblib/memory.py::NotMemorizedResult.get",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memorized_pickling",
+      "joblib/memory.py::MemorizedResult.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memorized_pickling",
+      "joblib/memory.py::NotMemorizedResult.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memorized_pickling",
+      "joblib/memory.py::NotMemorizedResult.__setstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memorized_result_pickle",
+      "joblib/memory.py::MemorizedResult.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memory_kwarg",
+      "joblib/memory.py::MemorizedFunc.__call__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memory_pickle_dump_load",
+      "joblib/memory.py::MemorizedFunc.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memory_pickle_dump_load",
+      "joblib/memory.py::MemorizedResult.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_memory_pickle_dump_load",
+      "joblib/memory.py::Memory.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_persistence",
+      "joblib/_store_backends.py::StoreBackendMixin.load_item",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_persistence",
+      "joblib/memory.py::MemorizedFunc.__getstate__",
+      "implicit protocol method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_persistence",
+      "joblib/memory.py::MemorizedFunc._get_args_id",
+      "method"
+     ],
+     [
+      "joblib/test/test_memory.py::test_persistence",
+      "joblib/memory.py::Memory.__getstate__",
+      "implicit protocol method"
+     ]
+    ]
+   },
+   "tests_for": {
+    "functions": 190,
+    "function_test_pairs": 3200,
+    "returned": 2555,
+    "share_returned": 0.7984,
+    "mean_share_per_function": 0.718,
+    "functions_with_every_test_returned": 109,
+    "functions_with_none_returned": 43,
+    "tests_selected_that_execute_the_function": 0.4734,
+    "none_returned": [
+     [
+      "joblib/_store_backends.py::StoreBackendMixin.clear",
+      1
+     ],
+     [
+      "joblib/backports.py::LooseVersion.__init__",
+      3
+     ],
+     [
+      "joblib/backports.py::LooseVersion._cmp",
+      3
+     ],
+     [
+      "joblib/backports.py::LooseVersion.parse",
+      3
+     ],
+     [
+      "joblib/backports.py::Version.__lt__",
+      3
+     ],
+     [
+      "joblib/backports.py::make_memmap",
+      3
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile._check_can_read",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile._check_can_write",
+      4
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile._check_not_closed",
+      4
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile._fill_buffer",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile._read_block",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.closed",
+      5
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.read",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.readable",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.readinto",
+      1
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.tell",
+      4
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.writable",
+      4
+     ],
+     [
+      "joblib/compressor.py::BinaryZlibFile.write",
+      4
+     ],
+     [
+      "joblib/compressor.py::CompressorWrapper.compressor_file",
+      4
+     ],
+     [
+      "joblib/compressor.py::CompressorWrapper.decompressor_file",
+      1
+     ],
+     [
+      "joblib/hashing.py::Hasher._batch_setitems",
+      57
+     ],
+     [
+      "joblib/hashing.py::Hasher.memoize",
+      66
+     ],
+     [
+      "joblib/hashing.py::Hasher.save",
+      67
+     ],
+     [
+      "joblib/hashing.py::NumpyHasher.save",
+      67
+     ],
+     [
+      "joblib/hashing.py::_MyHash.__init__",
+      7
+     ],
+     [
+      "joblib/memory.py::MemorizedFunc.__getstate__",
+      5
+     ],
+     [
+      "joblib/memory.py::MemorizedResult.__getstate__",
+      3
+     ],
+     [
+      "joblib/memory.py::MemorizedResult.clear",
+      1
+     ],
+     [
+      "joblib/memory.py::Memory.__getstate__",
+      2
+     ],
+     [
+      "joblib/memory.py::NotMemorizedResult.__getstate__",
+      1
+     ],
+     [
+      "joblib/memory.py::NotMemorizedResult.__setstate__",
+      1
+     ],
+     [
+      "joblib/memory.py::NotMemorizedResult.clear",
+      1
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.__init__",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.read",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.read_array",
+      1
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.read_mmap",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.safe_get_numpy_array_alignment_bytes",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyArrayWrapper.write_array",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyPickler._create_array_wrapper",
+      3
+     ],
+     [
+      "joblib/numpy_pickle.py::NumpyPickler.save",
+      49
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_ensure_native_byte_order",
+      1
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_is_numpy_array_byte_order_mismatch",
+      1
+     ],
+     [
+      "joblib/numpy_pickle_utils.py::_read_bytes",
+      1
+     ]
+    ]
+   },
+   "signatures": {
+    "functions_compared": 608,
+    "signature_mismatches": 1,
+    "mismatch_list": [
+     [
+      "joblib/externals/loky/backend/resource_tracker.py::ResourceTracker._stop_locked",
+      [
+       [
+        "self",
+        "POSITIONAL_OR_KEYWORD",
+        false
+       ],
+       [
+        "close",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "wait_timeout",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "wait_for_single_object",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "get_exit_code_process",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "close_handle",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "winapi_infinite",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "wait_timeout_code",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ]
+      ],
+      [
+       [
+        "self",
+        "POSITIONAL_OR_KEYWORD",
+        false
+       ],
+       [
+        "close",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "waitpid",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "waitstatus_to_exitcode",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "monotonic",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "sleep",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "WNOHANG",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ],
+       [
+        "wait_timeout",
+        "POSITIONAL_OR_KEYWORD",
+        true
+       ]
+      ]
+     ]
+    ],
+    "functions_with_static_raises": 79,
+    "raises_incomplete": 0,
+    "raises_list": []
+   },
+   "diff": {
+    "mutants": 1705,
+    "silent": 0,
+    "silent_share": 0.0,
+    "by_mutation": {
+     "slice": {
+      "mutants": 11,
+      "silent": 0
+     },
+     "constant": {
+      "mutants": 265,
+      "silent": 0
+     },
+     "operator": {
+      "mutants": 40,
+      "silent": 0
+     },
+     "compare": {
+      "mutants": 169,
+      "silent": 0
+     },
+     "negate": {
+      "mutants": 202,
+      "silent": 0
+     },
+     "swap_args": {
+      "mutants": 176,
+      "silent": 0
+     },
+     "drop_statement": {
+      "mutants": 235,
+      "silent": 0
+     },
+     "rename_attribute": {
+      "mutants": 339,
+      "silent": 0
+     },
+     "local_import": {
+      "mutants": 7,
+      "silent": 0
+     },
+     "drop_keyword": {
+      "mutants": 131,
+      "silent": 0
+     },
+     "format_spec": {
+      "mutants": 23,
+      "silent": 0
+     },
+     "default": {
+      "mutants": 107,
+      "silent": 0
+     }
+    },
+    "module_import_repointed": {
+     "files": 19,
+     "silent": 0
+    },
+    "examples": [],
+    "reformat_only_false_changes": 36,
+    "reformat_symbols": 646,
+    "reformat_examples": [
+     [
+      "body",
+      "joblib/_dask.py::DaskDistributedBackend._to_func_args.maybe_to_futures",
+      ""
+     ],
+     [
+      "value",
+      "joblib/_memmapping_reducer.py::SYSTEM_SHARED_MEM_FS_MIN_SIZE",
+      ""
+     ],
+     [
+      "signature",
+      "joblib/_memmapping_reducer.py::get_memmapping_reducers",
+      "default of max_nbytes changed from 1e6 to 1000000.0"
+     ],
+     [
+      "body",
+      "joblib/_parallel_backends.py::AutoBatchingMixin.compute_batch_size",
+      ""
+     ],
+     [
+      "body",
+      "joblib/_store_backends.py::StoreBackendMixin.dump_item",
+      ""
+     ],
+     [
+      "body",
+      "joblib/_store_backends.py::StoreBackendMixin.dump_item.write_func",
+      ""
+     ],
+     [
+      "body",
+      "joblib/_utils.py::eval_expr",
+      ""
+     ],
+     [
+      "body",
+      "joblib/compressor.py::BinaryZlibFile.__init__",
+      ""
+     ],
+     [
+      "body",
+      "joblib/compressor.py::BinaryZlibFile._read_all",
+      ""
+     ],
+     [
+      "body",
+      "joblib/compressor.py::BinaryZlibFile._read_block",
+      ""
+     ]
+    ]
+   }
+  }
+ },
+ "typescript": {
+  "available": true,
+  "files": 7,
+  "compiler_errors": [],
+  "oracle_pairs": 38,
+  "resolver_edges": 32,
+  "resolver_precision": 1.0,
+  "resolver_not_in_oracle": [],
+  "oracle_pairs_missing": 3,
+  "missing_share": 0.0789,
+  "missing": [
+   [
+    "src/lib/log.ts::log",
+    "src/lib/log.ts::Sink.put",
+    "sink.put(s)",
+    "interface member"
+   ],
+   [
+    "src/service.ts::Cart.receipt",
+    "src/lib/money.ts::Money.format",
+    "i.price.format()",
+    ""
+   ],
+   [
+    "src/handlers.ts::onAdd",
+    "src/service.ts::Cart.add",
+    "c.add(id, 1)",
+    ""
+   ]
+  ]
+ },
+ "pooled": {
+  "resolver_precision": 0.9974,
+  "resolver_judged": 1534,
+  "traced_direct_pairs": 1826,
+  "traced_direct_missing_share": 0.1276,
+  "tests_for_pairs": 9999,
+  "tests_for_share_returned": 0.825,
+  "diff_mutants": 2844,
+  "diff_silent_share": 0.0
+ }
+}

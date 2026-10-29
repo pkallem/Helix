@@ -1,0 +1,17 @@
+% Development data. Source: benchmark/README.md, entry 2026-12-26 21:42; records benchmark/live/lean.jsonl.
+\begin{table}[t]\centering\small
+\caption{Lean \sys{} (C7) against a merge queue that tests the merge (C8). \emph{Development data}: 16 case pairs, three seeds, 48 pairs per arm, one small model. Intervals resample cases. The mark, fixed before the runs, required both cost ratios to be at most 1.10 \emph{and} no more failed pairs. It is not met.}\label{tab:lean}
+\begin{tabular}{@{}lrrl@{}}\toprule
+ & C7 & C8 & Ratio (95\%) \\\midrule
+Failed pairs of 48 & 10 & 6 & \\
+Tokens per pair & 53,206 & 60,319 & 0.88 (0.76--1.02) \\
+USD per pair & 0.00394 & 0.00422 & 0.93 (0.88--0.99) \\
+USD per completed pair & 0.00498 & 0.00483 & 1.03 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Fate of the 30 conflict runs per arm}} \\
+Caught by visible tests & 20 & 27 & \\
+Conflict did not arise & 3 & 0 & \\
+Landed unnoticed & 4 & 1 & \\
+Landed, a visible test fails & 3 & 0 & \\
+Not landed & 0 & 2 & \\
+\bottomrule\end{tabular}\end{table}

@@ -1,0 +1,138 @@
+{
+ "version": "1.14.0",
+ "seed": 0,
+ "limit_seconds": 540,
+ "files": [
+  "polys/tests/test_rootisolation.py",
+  "combinatorics/tests/test_free_groups.py",
+  "tensor/tests/test_tensor_element.py",
+  "tensor/array/expressions/tests/test_convert_array_to_indexed.py",
+  "core/tests/test_eval.py",
+  "physics/quantum/tests/test_boson.py",
+  "core/tests/test_basic.py",
+  "printing/tests/test_python.py",
+  "matrices/expressions/tests/test_funcmatrix.py",
+  "printing/tests/test_tableform.py",
+  "printing/tests/test_jscode.py",
+  "core/tests/test_rules.py",
+  "utilities/tests/test_codegen_octave.py",
+  "printing/tests/test_rcode.py",
+  "printing/tests/test_lambdarepr.py",
+  "interactive/tests/test_ipython.py"
+ ],
+ "over_limit": [
+  "ntheory/tests/test_factor_.py",
+  "series/tests/test_nseries.py",
+  "solvers/tests/test_pde.py",
+  "polys/tests/test_polytools.py",
+  "series/tests/test_fourier.py",
+  "functions/elementary/tests/test_hyperbolic.py",
+  "physics/mechanics/tests/test_kane.py"
+ ],
+ "timed": {
+  "ntheory/tests/test_factor_.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "polys/tests/test_rootisolation.py": [
+   "213s",
+   "23 passed, 3 warnings in 200.98s (0:03:20)"
+  ],
+  "series/tests/test_nseries.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "combinatorics/tests/test_free_groups.py": [
+   "31s",
+   "22 passed, 3 warnings in 13.05s"
+  ],
+  "solvers/tests/test_pde.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "tensor/tests/test_tensor_element.py": [
+   "18s",
+   "1 passed in 6.49s"
+  ],
+  "tensor/array/expressions/tests/test_convert_array_to_indexed.py": [
+   "35s",
+   "1 passed in 25.35s"
+  ],
+  "polys/tests/test_polytools.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "core/tests/test_eval.py": [
+   "27s",
+   "7 passed, 1 xfailed, 3 warnings in 12.49s"
+  ],
+  "physics/quantum/tests/test_boson.py": [
+   "66s",
+   "2 passed in 54.73s"
+  ],
+  "core/tests/test_basic.py": [
+   "26s",
+   "25 passed, 30 warnings in 15.87s"
+  ],
+  "series/tests/test_fourier.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "printing/tests/test_python.py": [
+   "29s",
+   "11 passed, 1 xfailed, 3 warnings in 15.01s"
+  ],
+  "matrices/expressions/tests/test_funcmatrix.py": [
+   "16s",
+   "3 passed, 3 warnings in 6.44s"
+  ],
+  "functions/elementary/tests/test_hyperbolic.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "printing/tests/test_tableform.py": [
+   "14s",
+   "2 passed, 3 warnings in 6.55s"
+  ],
+  "printing/tests/test_jscode.py": [
+   "30s",
+   "25 passed, 3 warnings in 20.90s"
+  ],
+  "core/tests/test_rules.py": [
+   "9s",
+   "1 passed, 3 warnings in 0.18s"
+  ],
+  "physics/mechanics/tests/test_kane.py": [
+   "540s",
+   "TIMEOUT 540s"
+  ],
+  "utilities/tests/test_codegen_octave.py": [
+   "39s",
+   "30 passed, 2 xfailed, 4 warnings in 28.78s"
+  ],
+  "printing/tests/test_rcode.py": [
+   "26s",
+   "33 passed, 3 warnings in 15.95s"
+  ],
+  "printing/tests/test_lambdarepr.py": [
+   "22s",
+   "10 passed, 3 warnings in 11.40s"
+  ],
+  "interactive/tests/test_ipython.py": [
+   "9s",
+   "7 skipped, 3 warnings in 0.14s"
+  ],
+  "matrices/expressions/tests/test_matadd.py": [
+   "18s",
+   "8 passed, 1 xfailed, 3 warnings in 7.27s"
+  ],
+  "printing/tests/test_smtlib.py": [
+   "28s",
+   "16 passed, 3 warnings in 17.38s"
+  ],
+  "parsing/tests/test_fortran_parser.py": [
+   "9s",
+   "1 passed, 3 warnings in 0.27s"
+  ]
+ }
+}

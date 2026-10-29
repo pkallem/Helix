@@ -1,0 +1,584 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "431df706ff685121",
+ "packages": {
+  "pint": {
+   "half_a": [
+    "pint/testsuite/test_converters.py",
+    "pint/testsuite/test_definitions.py",
+    "pint/testsuite/test_errors.py",
+    "pint/testsuite/test_formatting.py",
+    "pint/testsuite/test_non_int.py",
+    "pint/testsuite/test_pint_eval.py",
+    "pint/testsuite/test_pitheorem.py",
+    "pint/testsuite/test_unit.py"
+   ],
+   "half_b": [
+    "pint/testsuite/test_contexts.py",
+    "pint/testsuite/test_formatter.py",
+    "pint/testsuite/test_infer_base_unit.py",
+    "pint/testsuite/test_log_units.py",
+    "pint/testsuite/test_measurement.py",
+    "pint/testsuite/test_quantity.py",
+    "pint/testsuite/test_systems.py",
+    "pint/testsuite/test_util.py"
+   ],
+   "timed_out_in_a": [],
+   "timed_out_in_b": [],
+   "record_seconds": 21.4,
+   "tests_in_a": 253,
+   "tests_in_b": 339,
+   "calls_recorded": 3635,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 4686,
+      "right": 1327,
+      "site_not_executed_or_unmatched": 1405,
+      "property_not_judged": 319,
+      "wrong": 14,
+      "fixture_not_judged": 1621,
+      "judged": 1341,
+      "precision": 0.9896
+     },
+     "heuristic_edges": {
+      "edges": 4929,
+      "wrong": 804,
+      "site_not_executed_or_unmatched": 3261,
+      "right": 628,
+      "right_but_other_targets_too": 8,
+      "property_not_judged": 175,
+      "fixture_not_judged": 61,
+      "judged": 1432,
+      "precision": 0.4385
+     },
+     "traced_pairs": {
+      "direct": 2488,
+      "direct_missing": 396,
+      "direct_missing_share": 0.1592,
+      "direct_found_as_resolver": 964,
+      "direct_found_as_heuristic": 1128,
+      "package_callers": 2488,
+      "package_callers_missing": 396,
+      "package_callers_missing_share": 0.1592,
+      "through_library_frames": 124,
+      "through_library_missing": 86
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 210,
+      "method": 77,
+      "function through a value": 31,
+      "nested function or closure": 27,
+      "property": 26,
+      "constructor": 25
+     },
+     "resolver_wrong": [
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "graph_target": "pint/facets/plain/qto.py::to_compact",
+       "called": [
+        "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact"
+       ],
+       "at": "pint/delegates/formatter/full.py:161"
+      },
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity_babel",
+       "graph_target": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "called": [
+        "pint/delegates/formatter/full.py::FullFormatter"
+       ],
+       "at": "pint/delegates/formatter/full.py:259"
+      },
+      {
+       "src": "pint/facets/group/objects.py::Group.from_definition",
+       "graph_target": "pint/facets/group/objects.py::Group",
+       "called": [
+        "class pint/__init__.py::Group",
+        "pint/facets/group/objects.py::Group.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/group/objects.py:203"
+      },
+      {
+       "src": "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.to",
+       "called": [
+        "pint/facets/numpy/quantity.py"
+       ],
+       "at": "pint/facets/numpy/quantity.py:419"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1214"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1216"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__mul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1235"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__matmul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1256"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1277"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1279"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__truediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1298"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__ipow__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.__pow__",
+       "called": [
+        "pint/compat.py::_to_magnitude",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1484"
+      },
+      {
+       "src": "pint/facets/system/objects.py::System.from_definition",
+       "graph_target": "pint/facets/system/objects.py::System",
+       "called": [
+        "class pint/__init__.py::System",
+        "pint/facets/system/objects.py::System.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/system/objects.py:195"
+      },
+      {
+       "src": "pint/registry.py::LazyRegistry.__init",
+       "graph_target": "pint/registry.py::LazyRegistry.__init__",
+       "called": [
+        "pint/registry.py::UnitRegistry.__init__"
+       ],
+       "at": "pint/registry.py:637"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 829,
+     "function_test_pairs": 35253,
+     "returned": 26353,
+     "share_returned": 0.7475,
+     "mean_share_per_function": 0.7827,
+     "functions_with_every_test_returned": 472,
+     "functions_with_none_returned": 146,
+     "tests_selected_that_execute_the_function": 0.3445
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 4686,
+      "right": 1327,
+      "site_not_executed_or_unmatched": 1405,
+      "property_not_judged": 319,
+      "wrong": 14,
+      "fixture_not_judged": 1621,
+      "judged": 1341,
+      "precision": 0.9896
+     },
+     "heuristic_edges": {
+      "edges": 4929,
+      "wrong": 804,
+      "site_not_executed_or_unmatched": 3261,
+      "right": 628,
+      "right_but_other_targets_too": 8,
+      "property_not_judged": 175,
+      "fixture_not_judged": 61,
+      "judged": 1432,
+      "precision": 0.4385
+     },
+     "traced_pairs": {
+      "direct": 2488,
+      "direct_missing": 272,
+      "direct_missing_share": 0.1093,
+      "direct_found_as_resolver": 964,
+      "direct_found_as_heuristic": 1128,
+      "direct_found_as_runtime": 124,
+      "package_callers": 2488,
+      "package_callers_missing": 272,
+      "package_callers_missing_share": 0.1093,
+      "through_library_frames": 124,
+      "through_library_missing": 38
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 159,
+      "method": 48,
+      "nested function or closure": 24,
+      "property": 16,
+      "constructor": 16,
+      "function through a value": 9
+     },
+     "resolver_wrong": [
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "graph_target": "pint/facets/plain/qto.py::to_compact",
+       "called": [
+        "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact"
+       ],
+       "at": "pint/delegates/formatter/full.py:161"
+      },
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity_babel",
+       "graph_target": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "called": [
+        "pint/delegates/formatter/full.py::FullFormatter"
+       ],
+       "at": "pint/delegates/formatter/full.py:259"
+      },
+      {
+       "src": "pint/facets/group/objects.py::Group.from_definition",
+       "graph_target": "pint/facets/group/objects.py::Group",
+       "called": [
+        "class pint/__init__.py::Group",
+        "pint/facets/group/objects.py::Group.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/group/objects.py:203"
+      },
+      {
+       "src": "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.to",
+       "called": [
+        "pint/facets/numpy/quantity.py"
+       ],
+       "at": "pint/facets/numpy/quantity.py:419"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1214"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1216"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__mul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1235"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__matmul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1256"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1277"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1279"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__truediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1298"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__ipow__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.__pow__",
+       "called": [
+        "pint/compat.py::_to_magnitude",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1484"
+      },
+      {
+       "src": "pint/facets/system/objects.py::System.from_definition",
+       "graph_target": "pint/facets/system/objects.py::System",
+       "called": [
+        "class pint/__init__.py::System",
+        "pint/facets/system/objects.py::System.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/system/objects.py:195"
+      },
+      {
+       "src": "pint/registry.py::LazyRegistry.__init",
+       "graph_target": "pint/registry.py::LazyRegistry.__init__",
+       "called": [
+        "pint/registry.py::UnitRegistry.__init__"
+       ],
+       "at": "pint/registry.py:637"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 829,
+     "function_test_pairs": 35253,
+     "returned": 34303,
+     "share_returned": 0.9731,
+     "mean_share_per_function": 0.9257,
+     "functions_with_every_test_returned": 588,
+     "functions_with_none_returned": 48,
+     "tests_selected_that_execute_the_function": 0.2752
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 4686,
+      "right": 1327,
+      "site_not_executed_or_unmatched": 1405,
+      "property_not_judged": 319,
+      "wrong": 14,
+      "fixture_not_judged": 1621,
+      "judged": 1341,
+      "precision": 0.9896
+     },
+     "heuristic_edges": {
+      "edges": 5900,
+      "wrong": 1047,
+      "site_not_executed_or_unmatched": 3947,
+      "right": 660,
+      "right_but_other_targets_too": 8,
+      "property_not_judged": 185,
+      "fixture_not_judged": 61,
+      "judged": 1707,
+      "precision": 0.3866
+     },
+     "traced_pairs": {
+      "direct": 2488,
+      "direct_missing": 244,
+      "direct_missing_share": 0.0981,
+      "direct_found_as_resolver": 964,
+      "direct_found_as_heuristic": 1162,
+      "direct_found_as_runtime": 118,
+      "package_callers": 2488,
+      "package_callers_missing": 244,
+      "package_callers_missing_share": 0.0981,
+      "through_library_frames": 124,
+      "through_library_missing": 33
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 159,
+      "method": 39,
+      "nested function or closure": 24,
+      "property": 11,
+      "function through a value": 9,
+      "constructor": 2
+     },
+     "resolver_wrong": [
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "graph_target": "pint/facets/plain/qto.py::to_compact",
+       "called": [
+        "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact"
+       ],
+       "at": "pint/delegates/formatter/full.py:161"
+      },
+      {
+       "src": "pint/delegates/formatter/full.py::FullFormatter.format_quantity_babel",
+       "graph_target": "pint/delegates/formatter/full.py::FullFormatter.format_quantity",
+       "called": [
+        "pint/delegates/formatter/full.py::FullFormatter"
+       ],
+       "at": "pint/delegates/formatter/full.py:259"
+      },
+      {
+       "src": "pint/facets/group/objects.py::Group.from_definition",
+       "graph_target": "pint/facets/group/objects.py::Group",
+       "called": [
+        "class pint/__init__.py::Group",
+        "pint/facets/group/objects.py::Group.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/group/objects.py:203"
+      },
+      {
+       "src": "pint/facets/numpy/quantity.py::NumpyQuantity.to_compact",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.to",
+       "called": [
+        "pint/facets/numpy/quantity.py"
+       ],
+       "at": "pint/facets/numpy/quantity.py:419"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1214"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__imul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1216"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__mul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1235"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__matmul__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1256"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._imul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1277"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__itruediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::PlainQuantity",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1279"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__truediv__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity._mul_div",
+       "called": [
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1298"
+      },
+      {
+       "src": "pint/facets/plain/quantity.py::PlainQuantity.__ipow__",
+       "graph_target": "pint/facets/plain/quantity.py::PlainQuantity.__pow__",
+       "called": [
+        "pint/compat.py::_to_magnitude",
+        "pint/facets/plain/quantity.py::check_implemented.wrapped"
+       ],
+       "at": "pint/facets/plain/quantity.py:1484"
+      },
+      {
+       "src": "pint/facets/system/objects.py::System.from_definition",
+       "graph_target": "pint/facets/system/objects.py::System",
+       "called": [
+        "class pint/__init__.py::System",
+        "pint/facets/system/objects.py::System.__init__",
+        "pint/util.py::SharedRegistryObject.__new__"
+       ],
+       "at": "pint/facets/system/objects.py:195"
+      },
+      {
+       "src": "pint/registry.py::LazyRegistry.__init",
+       "graph_target": "pint/registry.py::LazyRegistry.__init__",
+       "called": [
+        "pint/registry.py::UnitRegistry.__init__"
+       ],
+       "at": "pint/registry.py:637"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 829,
+     "function_test_pairs": 35253,
+     "returned": 34466,
+     "share_returned": 0.9777,
+     "mean_share_per_function": 0.9311,
+     "functions_with_every_test_returned": 624,
+     "functions_with_none_returned": 45,
+     "tests_selected_that_execute_the_function": 0.2688
+    }
+   },
+   "links_only_from_a": {
+    "links": 345,
+    "caller_ran_in_b": 204,
+    "seen_in_b": 177,
+    "share": 0.8676
+   },
+   "snapshot": {
+    "runtime_followed": 1665,
+    "runtime_added": 345,
+    "runtime_confirmed": 1317,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.1592,
+    "calls_without_types": 0.1093,
+    "with_links": 0.0981,
+    "fall": 0.3838
+   }
+  }
+ }
+}

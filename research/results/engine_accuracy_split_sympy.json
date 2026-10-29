@@ -1,0 +1,2396 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "431df706ff685121",
+ "packages": {
+  "sympy": {
+   "half_a": [
+    "sympy/./core/tests/test_basic.py",
+    "sympy/./core/tests/test_eval.py",
+    "sympy/./core/tests/test_rules.py",
+    "sympy/./matrices/expressions/tests/test_funcmatrix.py",
+    "sympy/./printing/tests/test_lambdarepr.py",
+    "sympy/./printing/tests/test_python.py",
+    "sympy/./printing/tests/test_rcode.py",
+    "sympy/./tensor/tests/test_tensor_element.py"
+   ],
+   "half_b": [
+    "sympy/./combinatorics/tests/test_free_groups.py",
+    "sympy/./interactive/tests/test_ipython.py",
+    "sympy/./physics/quantum/tests/test_boson.py",
+    "sympy/./polys/tests/test_rootisolation.py",
+    "sympy/./printing/tests/test_jscode.py",
+    "sympy/./printing/tests/test_tableform.py",
+    "sympy/./tensor/array/expressions/tests/test_convert_array_to_indexed.py",
+    "sympy/./utilities/tests/test_codegen_octave.py"
+   ],
+   "timed_out_in_a": [],
+   "timed_out_in_b": [],
+   "record_seconds": 19.0,
+   "tests_in_a": 92,
+   "tests_in_b": 114,
+   "calls_recorded": 12806,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 147321,
+      "site_not_executed_or_unmatched": 110832,
+      "right": 3753,
+      "property_not_judged": 7326,
+      "fixture_not_judged": 25328,
+      "wrong": 82,
+      "right_but_other_targets_too": 3,
+      "judged": 3835,
+      "precision": 0.9786
+     },
+     "heuristic_edges": {
+      "edges": 418443,
+      "site_not_executed_or_unmatched": 403060,
+      "property_not_judged": 11817,
+      "right": 741,
+      "wrong": 2825,
+      "right_but_other_targets_too": 165,
+      "judged": 3566,
+      "precision": 0.2078
+     },
+     "traced_pairs": {
+      "direct": 4958,
+      "direct_missing": 1882,
+      "direct_missing_share": 0.3796,
+      "direct_found_as_resolver": 2031,
+      "direct_found_as_heuristic": 1045,
+      "package_callers": 4380,
+      "package_callers_missing": 1607,
+      "package_callers_missing_share": 0.3669,
+      "through_library_frames": 1,
+      "through_library_missing": 1
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 839,
+      "nested function or closure": 360,
+      "method": 344,
+      "property": 214,
+      "function through a value": 88,
+      "constructor": 37
+     },
+     "resolver_wrong": [
+      {
+       "src": "sympy/codegen/ast.py::two",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/ast.py:1188"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::Do.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:210"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::ImpliedDoLoop.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:254"
+      },
+      {
+       "src": "sympy/combinatorics/tests/test_free_groups.py::test_FreeGroupElm_type_error",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/combinatorics/tests/test_free_groups.py:91"
+      },
+      {
+       "src": "sympy/core/add.py::Add.__neg__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/add.py:1275"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__abs__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::Abs",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:229"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__add__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:234"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__radd__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:239"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__sub__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:244"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:254"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rmul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:259"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr._pow",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:264"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:290"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:294"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rtruediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:299"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mod__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:308"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__floordiv__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:319"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.conjugate",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::conjugate",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1035"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.adjoint",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::adjoint",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1088"
+      },
+      {
+       "src": "sympy/core/exprtools.py::Factors.as_expr",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:455"
+      },
+      {
+       "src": "sympy/core/exprtools.py::_gcd_terms",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:974"
+      },
+      {
+       "src": "sympy/core/function.py::Function._eval_derivative",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/function.py:614"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:123"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:141"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:302"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:417"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten._gather",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:491"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:743"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.from_coprime_ints",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1410"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__neg__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1448"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__add__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1457"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational._eval_power",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1558"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1611"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.gcd",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1725"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1846"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__neg__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1858"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__abs__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1864"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__add__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1889"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__radd__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1901"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__sub__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1910"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1930"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__rmul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1941"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mod__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1950"
+      },
+      {
+       "src": "sympy/core/numbers.py",
+       "graph_target": "sympy/core/numbers.py::IntegerConstant.__new__",
+       "called": [
+        "class sympy/core/numbers.py::One",
+        "class sympy/core/numbers.py::Zero",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/core/numbers.py:4469"
+      },
+      {
+       "src": "sympy/core/operations.py::LatticeOp.__new__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper",
+        "sympy/core/function.py::Application.__new__"
+       ],
+       "at": "sympy/core/operations.py:546"
+      },
+      {
+       "src": "sympy/core/power.py::Pow._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:297"
+      },
+      {
+       "src": "sympy/core/power.py::Pow.as_base_exp",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:828"
+      },
+      {
+       "src": "sympy/core/relational.py::is_ge",
+       "graph_target": "sympy/core/relational.py::_eval_is_ge",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1389"
+      },
+      {
+       "src": "sympy/core/relational.py::is_eq",
+       "graph_target": "sympy/core/relational.py::_eval_is_eq",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1511"
+      },
+      {
+       "src": "sympy/functions/elementary/exponential.py::LambertW._singularities",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/exponential.py:1143"
+      },
+      {
+       "src": "sympy/functions/elementary/integers.py::RoundFunction.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::ceiling",
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/integers.py:36"
+      },
+      {
+       "src": "sympy/functions/elementary/miscellaneous.py::sqrt",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/miscellaneous.py:152"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::Boolean.__invert__",
+       "graph_target": "sympy/core/function.py::Application.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::Not",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/logic/boolalg.py:115"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::true",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanTrue",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:471"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::false",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanFalse",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:472"
+      },
+      {
+       "src": "sympy/matrices/expressions/matmul.py::MatMul.as_coeff_matrices",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/matmul.py:128"
+      },
+      {
+       "src": "sympy/matrices/expressions/slice.py::MatrixSlice.shape",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/slice.py:73"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericZeroMatrix.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::ZeroMatrix.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:78"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericIdentity.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::Identity.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:184"
+      },
+      {
+       "src": "sympy/matrices/immutable.py::ImmutableDenseMatrix._fromrep",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/immutable.py:127"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonOp.__new__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:65"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonFockKet._eval_innerproduct_BosonFockBra",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/special/tensor_functions.py::KroneckerDelta",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:142"
+      },
+      {
+       "src": "sympy/physics/quantum/constants.py::hbar",
+       "graph_target": "sympy/core/numbers.py::NumberSymbol.__new__",
+       "called": [
+        "class sympy/physics/quantum/constants.py::HBar",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/physics/quantum/constants.py:59"
+      },
+      {
+       "src": "sympy/physics/quantum/qapply.py::qapply",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/qapply.py:142"
+      },
+      {
+       "src": "sympy/physics/units/dimensions.py::Dimension.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/units/dimensions.py:257"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::_parallel_dict_from_expr_no_gens",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:316"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::expr_from_dict",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:405"
+      },
+      {
+       "src": "sympy/polys/rings.py::PolyRing.__new__",
+       "graph_target": "sympy/polys/monomials.py::MonomialOps.__new__",
+       "called": [
+        "class sympy/polys/monomials.py::MonomialOps",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/rings.py:234"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_upper_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:23"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_lower_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:32"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_mignotte_sep_bound_squared",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:41"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_refine_real_root",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:54"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_sqf",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:287"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:365"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_list",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:428"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_all_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:823"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_Piecewise",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:144"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_settings",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:162"
+      },
+      {
+       "src": "sympy/printing/tests/test_tableform.py::test_TableForm",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_tableform.py:54"
+      },
+      {
+       "src": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py::test_convert_array_to_indexed_main",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/trigonometric.py::sin",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py:41"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_filename_match_first_fcn",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:291"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_not_supported",
+       "graph_target": "sympy/core/function.py::Function.__new__",
+       "called": [
+        "class sympy/core/function.py::Function",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:552"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 1534,
+     "function_test_pairs": 15286,
+     "returned": 11597,
+     "share_returned": 0.7587,
+     "mean_share_per_function": 0.6551,
+     "functions_with_every_test_returned": 845,
+     "functions_with_none_returned": 464,
+     "tests_selected_that_execute_the_function": 0.2113
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 147321,
+      "site_not_executed_or_unmatched": 110832,
+      "right": 3753,
+      "property_not_judged": 7326,
+      "fixture_not_judged": 25328,
+      "wrong": 82,
+      "right_but_other_targets_too": 3,
+      "judged": 3835,
+      "precision": 0.9786
+     },
+     "heuristic_edges": {
+      "edges": 418443,
+      "site_not_executed_or_unmatched": 403060,
+      "property_not_judged": 11817,
+      "right": 741,
+      "wrong": 2825,
+      "right_but_other_targets_too": 165,
+      "judged": 3566,
+      "precision": 0.2078
+     },
+     "traced_pairs": {
+      "direct": 4958,
+      "direct_missing": 1053,
+      "direct_missing_share": 0.2124,
+      "direct_found_as_resolver": 2031,
+      "direct_found_as_heuristic": 1045,
+      "direct_found_as_runtime": 829,
+      "package_callers": 4380,
+      "package_callers_missing": 778,
+      "package_callers_missing_share": 0.1776,
+      "through_library_frames": 1,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 536,
+      "nested function or closure": 187,
+      "property": 142,
+      "method": 132,
+      "function through a value": 40,
+      "constructor": 16
+     },
+     "resolver_wrong": [
+      {
+       "src": "sympy/codegen/ast.py::two",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/ast.py:1188"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::Do.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:210"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::ImpliedDoLoop.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:254"
+      },
+      {
+       "src": "sympy/combinatorics/tests/test_free_groups.py::test_FreeGroupElm_type_error",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/combinatorics/tests/test_free_groups.py:91"
+      },
+      {
+       "src": "sympy/core/add.py::Add.__neg__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/add.py:1275"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__abs__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::Abs",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:229"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__add__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:234"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__radd__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:239"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__sub__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:244"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:254"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rmul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:259"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr._pow",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:264"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:290"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:294"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rtruediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:299"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mod__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:308"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__floordiv__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:319"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.conjugate",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::conjugate",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1035"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.adjoint",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::adjoint",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1088"
+      },
+      {
+       "src": "sympy/core/exprtools.py::Factors.as_expr",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:455"
+      },
+      {
+       "src": "sympy/core/exprtools.py::_gcd_terms",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:974"
+      },
+      {
+       "src": "sympy/core/function.py::Function._eval_derivative",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/function.py:614"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:123"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:141"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:302"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:417"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten._gather",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:491"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:743"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.from_coprime_ints",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1410"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__neg__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1448"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__add__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1457"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational._eval_power",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1558"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1611"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.gcd",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1725"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1846"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__neg__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1858"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__abs__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1864"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__add__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1889"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__radd__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1901"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__sub__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1910"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1930"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__rmul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1941"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mod__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1950"
+      },
+      {
+       "src": "sympy/core/numbers.py",
+       "graph_target": "sympy/core/numbers.py::IntegerConstant.__new__",
+       "called": [
+        "class sympy/core/numbers.py::One",
+        "class sympy/core/numbers.py::Zero",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/core/numbers.py:4469"
+      },
+      {
+       "src": "sympy/core/operations.py::LatticeOp.__new__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper",
+        "sympy/core/function.py::Application.__new__"
+       ],
+       "at": "sympy/core/operations.py:546"
+      },
+      {
+       "src": "sympy/core/power.py::Pow._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:297"
+      },
+      {
+       "src": "sympy/core/power.py::Pow.as_base_exp",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:828"
+      },
+      {
+       "src": "sympy/core/relational.py::is_ge",
+       "graph_target": "sympy/core/relational.py::_eval_is_ge",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1389"
+      },
+      {
+       "src": "sympy/core/relational.py::is_eq",
+       "graph_target": "sympy/core/relational.py::_eval_is_eq",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1511"
+      },
+      {
+       "src": "sympy/functions/elementary/exponential.py::LambertW._singularities",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/exponential.py:1143"
+      },
+      {
+       "src": "sympy/functions/elementary/integers.py::RoundFunction.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::ceiling",
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/integers.py:36"
+      },
+      {
+       "src": "sympy/functions/elementary/miscellaneous.py::sqrt",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/miscellaneous.py:152"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::Boolean.__invert__",
+       "graph_target": "sympy/core/function.py::Application.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::Not",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/logic/boolalg.py:115"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::true",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanTrue",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:471"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::false",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanFalse",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:472"
+      },
+      {
+       "src": "sympy/matrices/expressions/matmul.py::MatMul.as_coeff_matrices",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/matmul.py:128"
+      },
+      {
+       "src": "sympy/matrices/expressions/slice.py::MatrixSlice.shape",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/slice.py:73"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericZeroMatrix.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::ZeroMatrix.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:78"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericIdentity.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::Identity.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:184"
+      },
+      {
+       "src": "sympy/matrices/immutable.py::ImmutableDenseMatrix._fromrep",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/immutable.py:127"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonOp.__new__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:65"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonFockKet._eval_innerproduct_BosonFockBra",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/special/tensor_functions.py::KroneckerDelta",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:142"
+      },
+      {
+       "src": "sympy/physics/quantum/constants.py::hbar",
+       "graph_target": "sympy/core/numbers.py::NumberSymbol.__new__",
+       "called": [
+        "class sympy/physics/quantum/constants.py::HBar",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/physics/quantum/constants.py:59"
+      },
+      {
+       "src": "sympy/physics/quantum/qapply.py::qapply",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/qapply.py:142"
+      },
+      {
+       "src": "sympy/physics/units/dimensions.py::Dimension.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/units/dimensions.py:257"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::_parallel_dict_from_expr_no_gens",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:316"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::expr_from_dict",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:405"
+      },
+      {
+       "src": "sympy/polys/rings.py::PolyRing.__new__",
+       "graph_target": "sympy/polys/monomials.py::MonomialOps.__new__",
+       "called": [
+        "class sympy/polys/monomials.py::MonomialOps",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/rings.py:234"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_upper_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:23"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_lower_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:32"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_mignotte_sep_bound_squared",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:41"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_refine_real_root",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:54"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_sqf",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:287"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:365"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_list",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:428"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_all_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:823"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_Piecewise",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:144"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_settings",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:162"
+      },
+      {
+       "src": "sympy/printing/tests/test_tableform.py::test_TableForm",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_tableform.py:54"
+      },
+      {
+       "src": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py::test_convert_array_to_indexed_main",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/trigonometric.py::sin",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py:41"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_filename_match_first_fcn",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:291"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_not_supported",
+       "graph_target": "sympy/core/function.py::Function.__new__",
+       "called": [
+        "class sympy/core/function.py::Function",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:552"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 1534,
+     "function_test_pairs": 15286,
+     "returned": 14206,
+     "share_returned": 0.9293,
+     "mean_share_per_function": 0.8476,
+     "functions_with_every_test_returned": 1199,
+     "functions_with_none_returned": 197,
+     "tests_selected_that_execute_the_function": 0.1473
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 147321,
+      "site_not_executed_or_unmatched": 110832,
+      "right": 3753,
+      "property_not_judged": 7326,
+      "fixture_not_judged": 25328,
+      "wrong": 82,
+      "right_but_other_targets_too": 3,
+      "judged": 3835,
+      "precision": 0.9786
+     },
+     "heuristic_edges": {
+      "edges": 462921,
+      "site_not_executed_or_unmatched": 446863,
+      "property_not_judged": 12246,
+      "right": 767,
+      "wrong": 3045,
+      "right_but_other_targets_too": 168,
+      "judged": 3812,
+      "precision": 0.2012
+     },
+     "traced_pairs": {
+      "direct": 4958,
+      "direct_missing": 1027,
+      "direct_missing_share": 0.2071,
+      "direct_found_as_resolver": 2031,
+      "direct_found_as_heuristic": 1097,
+      "direct_found_as_runtime": 803,
+      "package_callers": 4380,
+      "package_callers_missing": 759,
+      "package_callers_missing_share": 0.1733,
+      "through_library_frames": 1,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 516,
+      "nested function or closure": 187,
+      "property": 141,
+      "method": 127,
+      "function through a value": 40,
+      "constructor": 16
+     },
+     "resolver_wrong": [
+      {
+       "src": "sympy/codegen/ast.py::two",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/ast.py:1188"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::Do.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:210"
+      },
+      {
+       "src": "sympy/codegen/fnodes.py::ImpliedDoLoop.defaults",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/codegen/fnodes.py:254"
+      },
+      {
+       "src": "sympy/combinatorics/tests/test_free_groups.py::test_FreeGroupElm_type_error",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/combinatorics/tests/test_free_groups.py:91"
+      },
+      {
+       "src": "sympy/core/add.py::Add.__neg__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/add.py:1275"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__abs__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::Abs",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:229"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__add__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:234"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__radd__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:239"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__sub__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:244"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:254"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rmul__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:259"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr._pow",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:264"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:290"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__truediv__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:294"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__rtruediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:299"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__mod__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:308"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.__floordiv__",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:319"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.conjugate",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::conjugate",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1035"
+      },
+      {
+       "src": "sympy/core/expr.py::Expr.adjoint",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/complexes.py::adjoint",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/expr.py:1088"
+      },
+      {
+       "src": "sympy/core/exprtools.py::Factors.as_expr",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:455"
+      },
+      {
+       "src": "sympy/core/exprtools.py::_gcd_terms",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/exprtools.py:974"
+      },
+      {
+       "src": "sympy/core/function.py::Function._eval_derivative",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/function.py:614"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/core/mod.py::Mod",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:123"
+      },
+      {
+       "src": "sympy/core/mod.py::Mod.eval",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mod.py:141"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:302"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:417"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul.flatten._gather",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:491"
+      },
+      {
+       "src": "sympy/core/mul.py::Mul._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/mul.py:743"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.from_coprime_ints",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1410"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__neg__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1448"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.__add__",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1457"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational._eval_power",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1558"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1611"
+      },
+      {
+       "src": "sympy/core/numbers.py::Rational.gcd",
+       "graph_target": "sympy/core/numbers.py::Rational.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Rational",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1725"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.floor",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1846"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__neg__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1858"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__abs__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1864"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__add__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1889"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__radd__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1901"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__sub__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1910"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1930"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__rmul__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1941"
+      },
+      {
+       "src": "sympy/core/numbers.py::Integer.__mod__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/numbers.py:1950"
+      },
+      {
+       "src": "sympy/core/numbers.py",
+       "graph_target": "sympy/core/numbers.py::IntegerConstant.__new__",
+       "called": [
+        "class sympy/core/numbers.py::One",
+        "class sympy/core/numbers.py::Zero",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/core/numbers.py:4469"
+      },
+      {
+       "src": "sympy/core/operations.py::LatticeOp.__new__",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper",
+        "sympy/core/function.py::Application.__new__"
+       ],
+       "at": "sympy/core/operations.py:546"
+      },
+      {
+       "src": "sympy/core/power.py::Pow._eval_power",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:297"
+      },
+      {
+       "src": "sympy/core/power.py::Pow.as_base_exp",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/core/power.py:828"
+      },
+      {
+       "src": "sympy/core/relational.py::is_ge",
+       "graph_target": "sympy/core/relational.py::_eval_is_ge",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1389"
+      },
+      {
+       "src": "sympy/core/relational.py::is_eq",
+       "graph_target": "sympy/core/relational.py::_eval_is_eq",
+       "called": [
+        "sympy/multipledispatch/dispatcher.py::Dispatcher.__call__"
+       ],
+       "at": "sympy/core/relational.py:1511"
+      },
+      {
+       "src": "sympy/functions/elementary/exponential.py::LambertW._singularities",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/exponential.py:1143"
+      },
+      {
+       "src": "sympy/functions/elementary/integers.py::RoundFunction.eval",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::ceiling",
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/integers.py:36"
+      },
+      {
+       "src": "sympy/functions/elementary/miscellaneous.py::sqrt",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/functions/elementary/miscellaneous.py:152"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::Boolean.__invert__",
+       "graph_target": "sympy/core/function.py::Application.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::Not",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/logic/boolalg.py:115"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::true",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanTrue",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:471"
+      },
+      {
+       "src": "sympy/logic/boolalg.py::false",
+       "graph_target": "sympy/core/basic.py::Basic.__new__",
+       "called": [
+        "class sympy/logic/boolalg.py::BooleanFalse",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/logic/boolalg.py:472"
+      },
+      {
+       "src": "sympy/matrices/expressions/matmul.py::MatMul.as_coeff_matrices",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/matmul.py:128"
+      },
+      {
+       "src": "sympy/matrices/expressions/slice.py::MatrixSlice.shape",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/integers.py::floor",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/expressions/slice.py:73"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericZeroMatrix.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::ZeroMatrix.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:78"
+      },
+      {
+       "src": "sympy/matrices/expressions/special.py::GenericIdentity.__new__",
+       "graph_target": "sympy/matrices/expressions/special.py::Identity.__new__",
+       "called": [
+        "sympy/matrices/expressions/matexpr.py::MatrixExpr.__new__"
+       ],
+       "at": "sympy/matrices/expressions/special.py:184"
+      },
+      {
+       "src": "sympy/matrices/immutable.py::ImmutableDenseMatrix._fromrep",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/matrices/immutable.py:127"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonOp.__new__",
+       "graph_target": "sympy/core/numbers.py::Integer.__new__",
+       "called": [
+        "class sympy/core/numbers.py::Integer",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:65"
+      },
+      {
+       "src": "sympy/physics/quantum/boson.py::BosonFockKet._eval_innerproduct_BosonFockBra",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/special/tensor_functions.py::KroneckerDelta",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/boson.py:142"
+      },
+      {
+       "src": "sympy/physics/quantum/constants.py::hbar",
+       "graph_target": "sympy/core/numbers.py::NumberSymbol.__new__",
+       "called": [
+        "class sympy/physics/quantum/constants.py::HBar",
+        "sympy/core/singleton.py::Singleton.__init__"
+       ],
+       "at": "sympy/physics/quantum/constants.py:59"
+      },
+      {
+       "src": "sympy/physics/quantum/qapply.py::qapply",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/quantum/qapply.py:142"
+      },
+      {
+       "src": "sympy/physics/units/dimensions.py::Dimension.__truediv__",
+       "graph_target": "sympy/core/power.py::Pow.__new__",
+       "called": [
+        "class sympy/core/power.py::Pow",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/physics/units/dimensions.py:257"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::_parallel_dict_from_expr_no_gens",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/mul.py::Mul",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:316"
+      },
+      {
+       "src": "sympy/polys/polyutils.py::expr_from_dict",
+       "graph_target": "sympy/core/operations.py::AssocOp.__new__",
+       "called": [
+        "class sympy/core/add.py::Add",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/polyutils.py:405"
+      },
+      {
+       "src": "sympy/polys/rings.py::PolyRing.__new__",
+       "graph_target": "sympy/polys/monomials.py::MonomialOps.__new__",
+       "called": [
+        "class sympy/polys/monomials.py::MonomialOps",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/polys/rings.py:234"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_upper_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:23"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_cauchy_lower_bound",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:32"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_mignotte_sep_bound_squared",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:41"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_refine_real_root",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:54"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_sqf",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:287"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:365"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_real_roots_list",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:428"
+      },
+      {
+       "src": "sympy/polys/tests/test_rootisolation.py::test_dup_isolate_all_roots",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/polys/tests/test_rootisolation.py:823"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_Piecewise",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:144"
+      },
+      {
+       "src": "sympy/printing/tests/test_jscode.py::test_jscode_settings",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_jscode.py:162"
+      },
+      {
+       "src": "sympy/printing/tests/test_tableform.py::test_TableForm",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/printing/tests/test_tableform.py:54"
+      },
+      {
+       "src": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py::test_convert_array_to_indexed_main",
+       "graph_target": "sympy/core/function.py::DefinedFunction.__new__",
+       "called": [
+        "class sympy/functions/elementary/trigonometric.py::sin",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/tensor/array/expressions/tests/test_convert_array_to_indexed.py:41"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_filename_match_first_fcn",
+       "graph_target": "sympy/testing/pytest.py::raises",
+       "called": [
+        "outside"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:291"
+      },
+      {
+       "src": "sympy/utilities/tests/test_codegen_octave.py::test_m_not_supported",
+       "graph_target": "sympy/core/function.py::Function.__new__",
+       "called": [
+        "class sympy/core/function.py::Function",
+        "sympy/core/cache.py::__cacheit.func_wrapper.wrapper"
+       ],
+       "at": "sympy/utilities/tests/test_codegen_octave.py:552"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 1534,
+     "function_test_pairs": 15286,
+     "returned": 14272,
+     "share_returned": 0.9337,
+     "mean_share_per_function": 0.8555,
+     "functions_with_every_test_returned": 1212,
+     "functions_with_none_returned": 186,
+     "tests_selected_that_execute_the_function": 0.1445
+    }
+   },
+   "links_only_from_a": {
+    "links": 2076,
+    "caller_ran_in_b": 1559,
+    "seen_in_b": 1317,
+    "share": 0.8448
+   },
+   "snapshot": {
+    "runtime_followed": 71419,
+    "runtime_added": 2076,
+    "runtime_confirmed": 2611,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.3796,
+    "calls_without_types": 0.2124,
+    "with_links": 0.2071,
+    "fall": 0.4544
+   }
+  }
+ }
+}

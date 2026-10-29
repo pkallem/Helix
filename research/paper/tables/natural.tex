@@ -1,0 +1,14 @@
+% Sources: research/realmerges.md (sections 2, 3, 4, 5.2, 6.3), benchmark/realmerges/data/w6-run/score.json, benchmark/realmerges/data/w8/.
+\begin{table*}[t]\centering\small
+\caption{What we found in real Python history. Studies with a model used freeze~1. No finding has been confirmed by a person outside the project.}\label{tab:natural}
+\begin{tabular}{@{}p{0.27\linewidth}p{0.24\linewidth}p{0.40\linewidth}@{}}\toprule
+Study & Examined & Found \\\midrule
+Replay with the projects' tests (R4) & 380 usable merges, 20 projects & 12 with interference; 11 with one cause in one project, the twelfth a parent that was already broken \\
+Model writes tests (W5) & 100 merges without interference & 0 accepted tests \\
+Model asked for pairs only (W5) & the same 100 & 1 pair, which fails when executed; the other arm missed it \\
+Positive control, planted conflicts (W6) & 20 planted, 10 harmless twins & both arms 20 of 20, and 0 of 10 \\
+The same arms on natural interference (W6) & the 12 merges of R4 & both arms 0 of 12 \\
+Later tests on older commits, and merges (W7) & 2,645 commits, 257 merges & 0 confirmed of 5 tests and 13 merges \\
+Recorded tree against Git's merge (W8, stage 1) & 143,997 clean merges, 320 projects & 224 with different program code, 72 of them in Pygments \\
+Tests run on Git's merge of these (W8, stage 2) & the 224; 80 could not be run & 2 conflicts from 2 projects; in Pygments 47 with one known cause \\
+\bottomrule\end{tabular}\end{table*}

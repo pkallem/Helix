@@ -1,0 +1,16 @@
+% Development data. Sources: research/w-study.md (W2, W3), docs/RESEARCH_AGENDA.md.
+\begin{table}[t]\centering\small
+\caption{Finding conflicting pairs in streams of 16 changes when the existing tests are hidden. \emph{Development data}: 13 streams, 19 conflicting pairs, one small model, one run per arm. Unseen cases are in Table~\ref{tab:unseen}. False alarms are pairs flagged without an executed conflict.}\label{tab:witness}
+\begin{tabular}{@{}p{0.50\linewidth}rrr@{}}\toprule
+ & Found & False & USD per \\
+ & (of 19) & alarms & stream \\\midrule
+\multicolumn{4}{@{}l}{\emph{Study arms: flagged if a test fails on the merge}} \\
+Static detector alone & 18 & 29 & -- \\
+One prompt, all patches & 16 & 0 & 0.0018 \\
+Prompt per suspected pair & 15 & 1 & 0.0042 \\
+Prompt per landing change & 16 & 2 & 0.0141 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Product rule: must also not fail on either side alone}} \\
+Product check & 16 & 0 & 0.0024 \\
+\quad without self-skipping guards & 15 & 0 & \\
+\bottomrule\end{tabular}\end{table}

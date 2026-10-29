@@ -1,0 +1,202 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "36e0a342576be271",
+ "packages": {
+  "joblib": {
+   "half_a": [
+    "joblib/test/test_disk.py",
+    "joblib/test/test_hashing.py",
+    "joblib/test/test_logger.py",
+    "joblib/test/test_memory.py",
+    "joblib/test/test_store_backends.py"
+   ],
+   "half_b": [
+    "joblib/test/test_config.py",
+    "joblib/test/test_func_inspect.py",
+    "joblib/test/test_numpy_pickle_utils.py",
+    "joblib/test/test_utils.py"
+   ],
+   "timed_out_in_b": [],
+   "record_seconds": 6.7,
+   "tests_in_a": 91,
+   "tests_in_b": 37,
+   "calls_recorded": 543,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 1871,
+      "site_not_executed_or_unmatched": 1651,
+      "property_not_judged": 8,
+      "right": 128,
+      "fixture_not_judged": 84,
+      "judged": 128,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 973,
+      "site_not_executed_or_unmatched": 873,
+      "property_not_judged": 17,
+      "wrong": 41,
+      "right": 42,
+      "right_but_other_targets_too": 10,
+      "judged": 83,
+      "precision": 0.506
+     },
+     "traced_pairs": {
+      "direct": 134,
+      "direct_missing": 5,
+      "direct_missing_share": 0.0373,
+      "direct_found_as_resolver": 89,
+      "direct_found_as_heuristic": 40,
+      "package_callers": 57,
+      "package_callers_missing": 5,
+      "package_callers_missing_share": 0.0877,
+      "through_library_frames": 0,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "function through a value": 2,
+      "constructor": 1,
+      "nested function or closure": 1,
+      "method": 1
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 56,
+     "function_test_pairs": 200,
+     "returned": 197,
+     "share_returned": 0.985,
+     "mean_share_per_function": 0.9464,
+     "functions_with_every_test_returned": 53,
+     "functions_with_none_returned": 3,
+     "tests_selected_that_execute_the_function": 0.5184
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 1871,
+      "site_not_executed_or_unmatched": 1651,
+      "property_not_judged": 8,
+      "right": 128,
+      "fixture_not_judged": 84,
+      "judged": 128,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 973,
+      "site_not_executed_or_unmatched": 873,
+      "property_not_judged": 17,
+      "wrong": 41,
+      "right": 42,
+      "right_but_other_targets_too": 10,
+      "judged": 83,
+      "precision": 0.506
+     },
+     "traced_pairs": {
+      "direct": 134,
+      "direct_missing": 4,
+      "direct_missing_share": 0.0299,
+      "direct_found_as_resolver": 89,
+      "direct_found_as_heuristic": 40,
+      "direct_found_as_runtime": 1,
+      "package_callers": 57,
+      "package_callers_missing": 4,
+      "package_callers_missing_share": 0.0702,
+      "through_library_frames": 0,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "function through a value": 2,
+      "constructor": 1,
+      "nested function or closure": 1
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 56,
+     "function_test_pairs": 200,
+     "returned": 199,
+     "share_returned": 0.995,
+     "mean_share_per_function": 0.9821,
+     "functions_with_every_test_returned": 55,
+     "functions_with_none_returned": 1,
+     "tests_selected_that_execute_the_function": 0.4854
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 1871,
+      "site_not_executed_or_unmatched": 1651,
+      "property_not_judged": 8,
+      "right": 128,
+      "fixture_not_judged": 84,
+      "judged": 128,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 973,
+      "site_not_executed_or_unmatched": 873,
+      "property_not_judged": 17,
+      "wrong": 41,
+      "right": 42,
+      "right_but_other_targets_too": 10,
+      "judged": 83,
+      "precision": 0.506
+     },
+     "traced_pairs": {
+      "direct": 134,
+      "direct_missing": 4,
+      "direct_missing_share": 0.0299,
+      "direct_found_as_resolver": 89,
+      "direct_found_as_heuristic": 40,
+      "direct_found_as_runtime": 1,
+      "package_callers": 57,
+      "package_callers_missing": 4,
+      "package_callers_missing_share": 0.0702,
+      "through_library_frames": 0,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "function through a value": 2,
+      "constructor": 1,
+      "nested function or closure": 1
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 56,
+     "function_test_pairs": 200,
+     "returned": 199,
+     "share_returned": 0.995,
+     "mean_share_per_function": 0.9821,
+     "functions_with_every_test_returned": 55,
+     "functions_with_none_returned": 1,
+     "tests_selected_that_execute_the_function": 0.4854
+    }
+   },
+   "links_only_from_a": {
+    "links": 93,
+    "caller_ran_in_b": 5,
+    "seen_in_b": 4,
+    "share": 0.8
+   },
+   "snapshot": {
+    "runtime_followed": 0,
+    "runtime_added": 93,
+    "runtime_confirmed": 450,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.0373,
+    "calls_without_types": 0.0299,
+    "with_links": 0.0299,
+    "fall": 0.1984
+   }
+  }
+ }
+}

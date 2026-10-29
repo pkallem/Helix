@@ -1,0 +1,187 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "36e0a342576be271",
+ "packages": {
+  "referencing": {
+   "half_a": [
+    "referencing/tests/test_core.py",
+    "referencing/tests/test_jsonschema.py"
+   ],
+   "half_b": [
+    "referencing/tests/test_exceptions.py",
+    "referencing/tests/test_retrieval.py"
+   ],
+   "timed_out_in_b": [],
+   "record_seconds": 0.6,
+   "tests_in_a": 109,
+   "tests_in_b": 6,
+   "calls_recorded": 377,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 456,
+      "site_not_executed_or_unmatched": 400,
+      "right": 56,
+      "judged": 56,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 176,
+      "site_not_executed_or_unmatched": 158,
+      "wrong": 16,
+      "right": 2,
+      "judged": 18,
+      "precision": 0.1111
+     },
+     "traced_pairs": {
+      "direct": 46,
+      "direct_missing": 31,
+      "direct_missing_share": 0.6739,
+      "direct_found_as_resolver": 12,
+      "direct_found_as_heuristic": 3,
+      "package_callers": 15,
+      "package_callers_missing": 8,
+      "package_callers_missing_share": 0.5333,
+      "through_library_frames": 1,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 15,
+      "nested function or closure": 9,
+      "function through a value": 5,
+      "method": 2
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 23,
+     "function_test_pairs": 62,
+     "returned": 39,
+     "share_returned": 0.629,
+     "mean_share_per_function": 0.4783,
+     "functions_with_every_test_returned": 11,
+     "functions_with_none_returned": 12,
+     "tests_selected_that_execute_the_function": 0.8478
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 456,
+      "site_not_executed_or_unmatched": 400,
+      "right": 56,
+      "judged": 56,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 176,
+      "site_not_executed_or_unmatched": 158,
+      "wrong": 16,
+      "right": 2,
+      "judged": 18,
+      "precision": 0.1111
+     },
+     "traced_pairs": {
+      "direct": 46,
+      "direct_missing": 29,
+      "direct_missing_share": 0.6304,
+      "direct_found_as_resolver": 12,
+      "direct_found_as_heuristic": 3,
+      "direct_found_as_runtime": 2,
+      "package_callers": 15,
+      "package_callers_missing": 6,
+      "package_callers_missing_share": 0.4,
+      "through_library_frames": 1,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 15,
+      "nested function or closure": 9,
+      "function through a value": 4,
+      "method": 1
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 23,
+     "function_test_pairs": 62,
+     "returned": 47,
+     "share_returned": 0.7581,
+     "mean_share_per_function": 0.5652,
+     "functions_with_every_test_returned": 13,
+     "functions_with_none_returned": 10,
+     "tests_selected_that_execute_the_function": 0.8704
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 456,
+      "site_not_executed_or_unmatched": 400,
+      "right": 56,
+      "judged": 56,
+      "precision": 1.0
+     },
+     "heuristic_edges": {
+      "edges": 176,
+      "site_not_executed_or_unmatched": 158,
+      "wrong": 16,
+      "right": 2,
+      "judged": 18,
+      "precision": 0.1111
+     },
+     "traced_pairs": {
+      "direct": 46,
+      "direct_missing": 29,
+      "direct_missing_share": 0.6304,
+      "direct_found_as_resolver": 12,
+      "direct_found_as_heuristic": 3,
+      "direct_found_as_runtime": 2,
+      "package_callers": 15,
+      "package_callers_missing": 6,
+      "package_callers_missing_share": 0.4,
+      "through_library_frames": 1,
+      "through_library_missing": 0
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 15,
+      "nested function or closure": 9,
+      "function through a value": 4,
+      "method": 1
+     },
+     "resolver_wrong": []
+    },
+    "tests_for": {
+     "functions": 23,
+     "function_test_pairs": 62,
+     "returned": 47,
+     "share_returned": 0.7581,
+     "mean_share_per_function": 0.5652,
+     "functions_with_every_test_returned": 13,
+     "functions_with_none_returned": 10,
+     "tests_selected_that_execute_the_function": 0.8704
+    }
+   },
+   "links_only_from_a": {
+    "links": 31,
+    "caller_ran_in_b": 15,
+    "seen_in_b": 13,
+    "share": 0.8667
+   },
+   "snapshot": {
+    "runtime_followed": 0,
+    "runtime_added": 31,
+    "runtime_confirmed": 346,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.6739,
+    "calls_without_types": 0.6304,
+    "with_links": 0.6304,
+    "fall": 0.0645
+   }
+  }
+ }
+}

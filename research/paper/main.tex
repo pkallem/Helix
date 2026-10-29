@@ -1,0 +1,578 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newcommand{\sys}{Helix}
+\newcommand{\ok}{\mathrm{ok}}
+% Every paragraph with figures in the two result sections names its source in a comment; check.py insists on that and
+% compares the typed tables with the result files.
+\newcommand{\pending}[1]{\par\noindent\fbox{\parbox{0.92\linewidth}{\textbf{Pending:} #1}}\par}
+\newcommand{\result}[2]{\IfFileExists{../results/#1.tex}{\input{../results/#1.tex}}%
+  {\par\noindent\fbox{\parbox{0.92\linewidth}{\textbf{Pending:} #2. No recorded run has produced
+  \texttt{results/#1.tex} yet.}}\par}}
+
+% The user's original title. Alternatives for each outcome, with abstracts, are in framing.md:
+%   When Is a Merge Queue Enough? An Empirical Study of Coordinating Concurrent Coding Agents
+%   When Passing Tests Are Not Enough: Merge Queues, Coordination and Generated Witnesses for Concurrent Coding Agents
+\newcommand{\papertitle}{Helix: Semantic Optimistic Concurrency Control for Collaborative Multi-Agent Software Engineering}
+\title{\papertitle}
+\author{Draft manuscript: not peer reviewed}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Coding agents that work in separate Git worktrees can produce changes that merge cleanly, pass their own tests, and
+fail together. We ask when coordination above Git helps, and when a merge queue that tests the merged result is enough.
+We built \sys{}, which combines versioned symbol reads, static conflict detection, early notices, and commits that publish
+exactly the tree that was tested, and we wrote criteria beforehand for most studies. Most of them were missed. On development cases \sys{} showed no
+advantage over such a queue (10 against 6 failed pairs of 48). On unseen constructed cases its detector was no better than chance
+(AUROC 0.45, 95\% interval 0.23 to 0.70, 24 cases), and a queue that has both authors' tests found every conflict, nearly by construction.
+One criterion was met on unseen cases: when those tests are missing, a language model that writes tests found 14 of 15 conflicting pairs
+without a false alarm. But the same model found 15 of 15 when it was only asked, so running its tests showed no benefit.
+In 380 real Python merges, the projects' tests revealed interference in 12, of which 11 have one cause in one project. In 100 real merges without visible
+interference the generated tests confirmed nothing; the model that was only asked named one merge that does fail when its
+scenario is executed, on a rare input, and the test-writing check missed it. Whether conflicts that arise by themselves are common enough, and visible enough, to justify more than a queue remains open.
+\end{abstract}
+
+\section{Introduction}
+
+Suppose one agent changes a function to return cents instead of dollars and updates every caller it
+can find. At the same time, another agent adds a new caller that compares the result with 50 dollars.
+The edits touch different lines, so Git merges them. Each branch passes its tests. The merged program
+is wrong.
+
+This failure is known. Benchmarks construct it for language-model agents
+\cite{xia2026,mediratta2026,khatua2026,xiong2026bulkpr}, and work on semantic merge conflicts studied it for people long
+before \cite{horwitz1989,brun2011,sousa2018,dasilva2024}. Many recent systems respond with coordination: optimistic
+control \cite{liu2026storm,khan2026sbus,lyu2026coagent,zhang2026tmerge}, versioned intents over symbols and
+contracts \cite{nikolaev2026claim}, or planning \cite{muku2026}.
+
+There is a simpler answer. A merge queue combines each change with the current trunk, runs the tests, and lands only what
+passes~\cite{ananthanarayanan2019}. Hosting services offer it~\cite{githubqueue,gitlabtrains}. In the opening example the
+second agent's own test fails on the merge, and the queue returns the change. In the work we read on coordinating agents, such a
+queue is rarely the baseline. We therefore ask:
+
+\begin{quote}\emph{When does coordination above Git help, and when is a merge queue that tests the merge enough?}\end{quote}
+
+We started with the opposite expectation. \sys{} was built as a coordination system, and we expected its semantic analysis
+to pay off. For small pairs of tasks with fast suites we found no sign that it does. The paper reports that result, what we tried next, and
+which of the criteria we had written were missed.
+
+\paragraph{What we offer.}
+\begin{itemize}
+  \item \emph{A comparison with the queue} on development cases, with a criterion written before the runs. It failed
+        (Section~\ref{sec:lean}). Table~\ref{tab:hypotheses} lists every hypothesis we tried, most of which failed too.
+  \item \emph{A test on unseen cases}, scored once with a frozen system (Section~\ref{sec:unseen}). The static detector did not generalise. A check in which a model writes
+        tests met its criterion, and showed no benefit over asking the model.
+  \item \emph{Four looks at real Python merges} (Section~\ref{sec:real}): a replay from the parents, the generated tests on 100 merges with a positive control, and two searches
+        for conflicts that arose by themselves. We found few, too few to compare the arms on them, and no person outside the project has confirmed any.
+  \item \emph{Commit integrity}: the published tree is the tested tree, also when a process dies during publication
+        and when a person is working in the checkout (Section~\ref{sec:commit}). Merge queues have the first property. The second is
+        engineering that we test by fault injection.
+\end{itemize}
+
+\paragraph{What we do not claim.} Versioned intents and invalidation for coding agents~\cite{nikolaev2026claim,xue2026aecp},
+stale-read notices~\cite{lyu2026coagent}, the term semantic transaction~\cite{chen2026cordon}, executable
+assumptions~\cite{lyu2026atr}, and grading changes alone and together~\cite{xia2026,brun2011,dasilva2024} are prior art.
+Writing tests for suspected merge conflicts is prior work as well~\cite{sun2025conflictlens,dasilva2024}, and so are the ideas behind our two searches (Section~\ref{sec:related}).
+We claim no advantage of \sys{} over a merge queue, no ability of static analysis to predict conflicts, and no rate of hidden conflicts.
+
+\section{Background}
+
+\paragraph{Optimistic control.} Kung and Robinson~\cite{kung1981} let transactions run without locks and
+validate before writing: a read set must not intersect the write sets of transactions that committed in
+the meantime. Snapshot isolation admits write skew~\cite{berenson1995}, in which two transactions read
+overlapping data, write disjoint items, and jointly break a constraint. Serialisable variants look for
+consecutive read-write antidependencies~\cite{fekete2005} and accept some false
+positives~\cite{ports2012}.
+
+\paragraph{Semantic conflicts.} SafeMerge~\cite{sousa2018} verifies that a merge introduces no behaviour
+absent from both variants. SMAT~\cite{dasilva2024} generates tests that pass on one parent and fail on both
+the base and the merge. Deciding whether a change alters behaviour is undecidable in
+general~\cite{horwitz1989}, so practical tools are approximate: SMAT found 9 of 28 known conflicts.
+
+\paragraph{Always-green trunks.} SubmitQueue~\cite{ananthanarayanan2019} speculatively builds pending
+changes and lands only those that keep the mainline passing. GitHub tests a queued change together with the latest target branch
+and the changes ahead of it~\cite{githubqueue}, and GitLab does the same~\cite{gitlabtrains}. Batches with bisection lower the
+number of test runs, and predicted risk improves this further~\cite{najafi2019,fallahzadeh2023,sayedsalehi2026}. Any system that gates commits on
+combined tests must be compared with this approach.
+
+\section{Model}
+
+A repository state is a file tree. Each extracted symbol $x$ of a state $s$ has a version
+$\mathrm{ver}_s(x)=(\mathrm{sig}_s(x),\mathrm{body}_s(x))$, a pair of fingerprints of its interface and its
+normalised body.
+
+\begin{definition}[Semantic transaction]
+A transaction is $\tau=(b,R,W,P,V)$: a base commit $b$, a read set $R$ of symbols with the version that was
+read and the source of that knowledge, a write set $W$, assumptions $P$ (predicates over states, some with
+an executable check), and validation tests $V$.
+\end{definition}
+
+The name has been used for staged tool effects~\cite{chen2026cordon}; we use it for repository changes. $R$
+only approximates the true read set $R^{*}$, which includes predicate reads such as ``all callers of $f$''.
+
+Let $A$ and $B$ be the base with one change applied, and $M$ their textually clean merge. Let $\ok(t,s)$
+mean that test $t$ passes on state $s$.
+
+\begin{definition}[Test-relative conflict]
+For a finite test set $T$,
+\begin{align*}
+\mathrm{Preserve}_T &= \{t\in T : \ok(t,A)\wedge\ok(t,B)\wedge\neg\ok(t,M)\},\\
+\mathrm{Feature}_T(a\,|\,b) &= \{t\in T : \neg\ok(t,b)\wedge\ok(t,A)\wedge\neg\ok(t,M)\}.
+\end{align*}
+The changes conflict relative to $T$ if $\mathrm{Preserve}_T$, $\mathrm{Feature}_T(a\,|\,b)$ or
+$\mathrm{Feature}_T(b\,|\,a)$ is nonempty.
+\end{definition}
+
+The first set is the interference measure of Xia et al.~\cite{xia2026}; the second follows SMAT. Both are
+needed, because a test of a new feature normally fails on the other branch, where the feature does not
+exist. A test that passes on neither branch and fails on the merge describes a \emph{joint requirement}. We
+report that class separately and do not call it interference.
+
+\paragraph{Relation to write skew.} In the opening example the second agent reads $f$, which the first
+writes. The first agent reads the predicate ``callers of $f$'', which the second agent's insertion changes.
+These two antidependencies form a cycle. The second is a phantom, and a system that records only item reads
+does not see it. \sys{} therefore treats one antidependency as sufficient for suspicion.
+
+\subsection{What follows}
+
+Assume that (A1) every trunk update goes through the commit procedure or is caught by a compare-and-swap on
+the trunk reference, (A2) the procedure excludes other processes of the system, (A3) the published tree is the tree that
+was validated, and (A4) tests are deterministic in the environment of interest. The implementation enforces A3 by
+comparing tree identifiers (Section~\ref{sec:commit}).
+
+\begin{proposition}[Validated head]
+Under A1--A3, if a commit moves the trunk from $h$ to $h'$, the transaction was validated against $h$.
+\end{proposition}
+\begin{proof}
+The procedure compares the validated head with the current head. By A2 no other commit intervenes before the
+reference is updated, and an outside update makes the compare-and-swap fail.
+\end{proof}
+
+\begin{proposition}[Test-relative safety]
+Under A1--A4, if the last validation ran the selected tests and found the merge compatible, every test that
+passed in it also passes on the new head.
+\end{proposition}
+\begin{proof}
+By the previous proposition and A3 the tests ran on the published tree; by A4 they give the same outcome.
+\end{proof}
+
+A merge queue that tests what it publishes has the same two properties. They are the least a coordination layer must offer
+and not an argument for one.
+
+\subsection{What does not follow}
+
+The absence of semantic conflicts does not follow: $T$ is finite and weak. A commit can be approved although no test ran, or
+none that ran the changed code; the system records which. Commits that people make directly on the trunk are not validated. Tests chosen for earlier commits
+need not pass later, unless the full suite runs each time. Serialisability would need complete read sets and
+agents that are functions of what they read; neither holds. Pairwise compatibility does not imply joint
+compatibility: if three patches each register one plugin and a test allows at most two, every pair passes and
+the triple fails.
+
+\section{Method}
+
+\paragraph{Detection.} Detection reads code and runs nothing. For each ordered pair of a writer and a reader, \sys{} intersects the
+symbols that the writer changed with the dependencies of code that the reader changed or added. Unchanged code that uses a
+changed symbol belongs to the trunk and is checked there. The comparison is three-way: the reader's version of a symbol is
+compared with that version after the writer's edit is applied to it, so an addition by one side is not mistaken for a
+removal by the other. Signals include removed symbols and fields that are still used, calls that no longer bind, changed
+return types, defaults and values, contradicted assumptions, and keys that both sides add. For Python, two further analyses
+work on statements. One estimates what a caller can notice of a changed body, and the other whether two edits of one
+function affect each other. Static checks across branches are an established technique~\cite{towqir2022}.
+
+Each signal has a weight and a strength in $[0,1]$, and signals combine by a noisy-or. The result ranks pairs and is not a
+probability. A finding is \emph{detected} if static reading shows the combination to be wrong, for example because a
+literal call no longer binds over an edge of high confidence. This depends on a correct graph and is not a proof. Every
+other finding is \emph{suspected}, which is a reason to run a check. The detector misses coupling that leaves no edge in
+the graph, such as the unit of a value or a name in a data file.
+
+\emph{Disclosure.} The weights are set by hand and are neither fitted nor calibrated. Most were set before any benchmark case
+was seen. The statement-level rules, their values and the signal for duplicate keys were designed with the 44 development
+cases in view, so results on those cases are not an evaluation, and leaving one repository out does not remove that bias. We
+also departed from a rule of our own. A refit of the weights qualified for adoption under a rule written beforehand, and we
+did not adopt it, because on the development controls false alarms rose from 8 to 13 of 22. We decided this after seeing
+that figure.
+
+\paragraph{Confirmation.} The same tests run on the base, on each side alone, and on the merge. A regression is
+a test that fails on the merge although neither side newly fails it, and that passes on at least one side or
+exists only in the merge. New failures are repeated once. Each side is then reverted from the merge, and it is
+blamed only if its reversal alone removes the failure. The full suite runs if one run takes at most a minute. Otherwise tests
+are selected by recorded coverage and static links, and a pass on an incomplete selection is reported as unverified, as
+is a run that cannot complete.
+
+\paragraph{Dropping a suspicion.} A suspicion is dropped when the combined run is compatible, whatever the tests executed. This
+is known to be unsafe: a green run says nothing about an interaction that no test ran, and a test can run an interaction
+with inputs that do not show the difference. We compared six rules on development cases, from always dropping a suspicion
+to never dropping it, including rules that ask for coverage of the changed lines, of the interacting pair, or of a visible
+change in behaviour. A criterion written before the full table was seen limited the share of harmless suspicions
+left open, and only the unconditional rule met it. The choice is fragile. It depends on four development controls whose
+suspicion is known only from tests, and on a convention for such suspicions that was fixed when its effect on the choice was already
+known. Without these cases the criterion would have taken changed-line coverage. The scores on unseen cases (Section~\ref{sec:unseen}) did not change the system.
+
+\paragraph{Commit.}\phantomsection\label{sec:commit} An approval records the trunk head, the head of the change, and the identifier of the
+tested tree. The commit procedure holds a global lock and publishes only if the trunk still has that head and the merge
+still gives that tree. Otherwise it validates again, up to five times, and then gives up. The branch
+moves by compare-and-swap.
+
+The target branch is often checked out, and a person may be working there. If the reference moves first, the
+person's next commit reverts the change. If the files change first, that commit publishes the change unvalidated, which
+happened in an early version. The procedure therefore prepares everything in a journal, takes Git's own locks, moves old files aside and links new
+ones, and then updates the reference, which is the only commit point. A failure before it is undone and one after it is
+completed. No file is overwritten unless it was just verified to be a version that Git has. We
+tested this with failures, killed processes and outside edits at each step, a full disk, and a stress test. It does not cover power loss
+or programs that write to files they had opened before. A trunk that moves faster than validation starves the
+procedure.
+
+\paragraph{Notification.} After a commit, forward validation compares the new trunk with the active transactions. A
+transaction with a certain or reproduced conflict is sent back for revision. Between two open transactions only the one
+that has to adapt is told. A notice is withdrawn when it no longer holds. Strong unconfirmed suspicions produce a warning, and weaker ones are
+only recorded. The state of the trunk does not depend on any of this.
+
+\paragraph{Generated witnesses.}\phantomsection\label{sec:witness} A merge queue sees only what a test shows. For the rest, an optional check
+puts all open changes into one prompt. The model names pairs that may conflict and writes a test for each. A test counts as a
+\emph{witness} if it fails on the merge in two runs, fails on neither side alone, and passes on at least one. A side on which the
+test cannot run, because it uses something that only the other change adds, does not count as a failure. The oracle is that of
+SMAT~\cite{dasilva2024} and SafeMerge~\cite{sousa2018}; the generator follows ConflictLens~\cite{sun2025conflictlens}. A witness is advice. It never
+blocks a commit, because it states what a model believes to be right. The check is off by default, since it
+sends code to a provider. A test that passes on both sides may do so by returning early when the other feature is absent. We therefore
+also report results with such guards removed.
+
+\paragraph{Scheduling.} For each pair of tasks the scheduler compares the estimated cost of running them freely,
+coordinating them, or running them in sequence. The constants are assumptions and not measurements, so its time
+estimates are not used as evidence.
+
+\section{Implementation}
+
+The system is written in Python and stores its state in SQLite. It extracts a graph of symbols from Git trees,
+reusing parsed blobs between commits. The read set consists of declared reads, reads that a client reports, and static dependencies of the
+written symbols. Files that an agent only looked at are not recorded unless the client reports them. An approval states
+whether a passing test ran changed code, whether only the suite as a whole passed, or whether nothing was tested. Untested
+approvals are allowed by default and can be forbidden, and the second proposition does not cover them. Tests run in a
+sandbox. Only the macOS sandbox has been used; the Linux one has never run. No independent security review was completed, and
+six earlier test failures were never explained.
+
+\section{Evaluation Setup}
+
+The protocol was fixed before any blind or held-out case was scored; later amendments are listed in the artifact with what was known at the time. We use four sets of cases (Table~\ref{tab:dataset}). \emph{Blind} cases were written by an author who had not read the detector's source, and
+were sealed. \emph{Held-out} cases were written before the detector was run on them, but by an author who had read its source, and four of their seven repositories also occur in development. Development cases were used to build the detector and to choose
+between rules, and results on them are labelled as development data. Cases consist of a base commit, two tasks, reference patches,
+tests, and a reference reconciliation. A case is accepted only after execution confirms its label. All conflict
+cases were constructed, so their frequency carries no information about practice: Xia et al.\ found one
+interfering run in 834 on mined pairs, and 97\% on constructed ones~\cite{xia2026}.
+
+\result{dataset}{case counts and exclusions}
+
+\paragraph{Frozen versions.} The unseen cases and the studies of real merges with a model used one frozen copy of the sources, \emph{freeze~1} (\texttt{922b62282299094f}). That version did not finish analysing the
+largest package, sympy, and was stopped after 1~h~52~min. \emph{Freeze~2} (\texttt{43e79098d3c274f5}) differs only in a bound inside the graph engine. All sympy figures come from freeze~2, and so do the runs of pint and mpmath with recorded links. Nothing else does.
+The figures for pint and mpmath in Table~\ref{tab:engine} and the development results are older than both.
+
+\paragraph{Conditions.} We planned to compare (C1) independent agents in Git worktrees, (C2) agents that share repository context,
+(C3) agents that use a shared task board, (C4) file-level collision detection, (C5) dependency-aware scheduling
+without semantic contracts, (C6) sequential execution, and (C7) the complete \sys{} protocol. We add (C8) a merge
+queue that tests each branch merged with the current trunk and returns failures to the author. C7 tests the merged result and C1--C5
+do not, so C7 could beat them through testing alone. The comparison with C8 separates the two effects.
+Sequential work is a strong baseline: a simple hand-off recovered much of the gap at similar token cost in
+ParallACT~\cite{mediratta2026}.
+\emph{What was run.} C7 and C8 were compared with live agents on development cases only. After the free replay on unseen cases gave no reason to expect an advantage, we did not run the paid comparison there.
+The hypotheses on completion, regressions and time (H1 to H4) are therefore \emph{untested}, not refuted. The same holds for the planned message experiment.
+
+\paragraph{Metrics.} For live runs we report failed pairs, tokens and money; for replays of fixed patches, recall, false alarms and AUROC; for streams, conflicting pairs found and pairs flagged wrongly.
+Parts of the detector were switched off one at a time in replay only.
+
+\paragraph{Analysis.} The case is the unit in live runs, and intervals resample cases. For the replay of unseen cases they resample whole repositories, for real merges whole projects; both are rough, because there are few.
+Counts of found pairs carry exact binomial intervals, which treat pairs as independent and are therefore too narrow. A criterion is called met only if every part of it is.
+
+\section{Development Results}\label{sec:lean}
+
+Everything in this section comes from cases that shaped the system. It says what we tried and where it stopped, and is
+not an evaluation on unseen data.
+
+\paragraph{No advantage over the merge queue.} In a first pilot of eight cases both systems completed 0.88 of the pairs, and
+\sys{} used 2.13 times the tokens. We then built a lean client that sends less context and fewer notices, and fixed a mark before running it: at most
+1.10 times the tokens and money of the queue, and no more failed pairs. Table~\ref{tab:lean} shows the outcome. The cost
+parts are met and the completion part is not. Part of the saving comes from rework that was needed and skipped. Three
+of the ten failures come from a defect in our verifier, which left out new test files outside the configured test
+directories. The queue had been given those files, on our mistaken belief that \sys{} ran them too. Without that case, a choice made after the fact, the count is 7
+against 6, and the mark is still missed. We fixed the defect and did not repeat the comparison.
+
+The queue caught 27 of the 30 conflicts, and one landed unnoticed. This fits a property of the cases: in 21 of 22 development
+conflicts a test written for one of the two tasks already fails on the merge. Where authors test what they build, a queue has the signal it
+needs. The queue's one unnoticed landing, and three of the four in \sys{}, came with a test that an agent had rewritten to accept the wrong
+behaviour. A gate that runs the final tests cannot see that.
+
+\input{tables/lean}
+
+\paragraph{What else failed.} Table~\ref{tab:hypotheses} lists every hypothesis with its criterion and outcome, including those of the later sections. Suspicion-guided batching saved 8.7\%
+of the test time in simulated streams of 16 changes, where 25\% was required, and a perfect detector would have reached
+24\%. Asking each author separately what the merge should do failed, because an author who does not know of the other
+change takes its intended effect for a fault. In one case we departed from a written rule, and in one the baselines were so good that the
+mark was unattainable. Both are marked in the table.
+
+\input{tables/hypotheses}
+
+\paragraph{Generated witnesses.} We hid all existing tests and gave a small model streams of 16 changes
+(Table~\ref{tab:witness}). One prompt over all patches found 16 of 19 conflicting pairs with no false alarm. Choosing pairs with our static
+detector first cost 2.35 times as much and found one fewer, so the product does without that filter. Most of these repositories fit into one prompt many times over,
+so this says nothing about large ones. The product's stricter rule was then run once and also found 16
+pairs, with no false alarm in 1,541 compatible pairs. Five of the accepted tests skip themselves when the other feature is absent.
+Without these guards the count is 15, exactly the mark. The prompt idea and the rule were developed on these same
+streams. The queue is not shown in the table: with the tests of both sides it would catch all 19 pairs, and with the tests that existed before the
+changes, 3.
+
+\input{tables/witness}
+
+\section{Results on Unseen Cases}\label{sec:unseen}
+
+All cases in this section were scored once, with a version frozen before. They are now used up: a changed detector needs new ones.
+
+% Source: research/results/evaluation.tex, benchmark/README.md (2026-12-27 01:09), benchmark/results/evaluation.txt
+\paragraph{The detector does not generalise.} On the blind cases it reports 9 of 13 conflicts and 8 of 11 compatible pairs. Its AUROC is 0.45 (0.23 to 0.70), which is not distinguishable from chance (Table~\ref{tab:evaluation}). On development cases it had been 0.86
+(0.74 to 0.95). The likely reason is that rules and values were designed with those cases in view. On held-out cases the AUROC is 0.60 (0.55 to 0.87), with 12 of 17 compatible pairs reported; without the repositories shared with development only three
+remain, and the interval is 0 to 1. Without two blind repositories whose names an early development set shared, the AUROC is 0.44 (0.18 to 0.79).
+Our hypothesis H5 had two parts, that detection ranks conflicts first and that execution removes false alarms without losing a conflict. It is refuted on both splits. On held-out cases the ranking part holds, but 3 conflicts fall below the
+risk threshold of the confirmed setting; on blind cases 5 do. A ranker trained on development cases does no better: 0.59 against 0.54 on both splits together, with an interval for the difference that includes zero.
+
+\result{evaluation}{detection on blind and held-out cases}
+
+% Source: research/results/evaluation.tex, research/results/execution.tex, benchmark/README.md (2026-12-27 01:09)
+\paragraph{Tests decide.} A queue with the tests of both authors finds all 32 conflicts and blames no compatible pair. This is nearly true by construction, since these tests define the labels. With only the tests that existed before the two changes it finds 1 of 32
+(Table~\ref{tab:execution}). So the value of anything above a queue depends on whether the authors' tests cover the clash. Our verifier confirms the same 32 as the queue.
+
+\result{execution}{what detection adds to running tests, with and without the tests written for the two tasks}
+
+% Source: benchmark/results/evaluation.txt (section D1), research/results/clearing.tex
+\paragraph{Dropping a suspicion.} When the revealing tests are removed, a remaining test ran the suspected interaction in only 4 of 23 suspected conflicts. The rule that asks for such a run wrongly clears 4 of the 23, against 2 for coverage of the changed lines, and both leave 5 of 20 harmless suspicions open; by a decision rule
+written before, it is dropped. The product keeps the rule that clears everything after a green run, and that rule clears all 23 (Table~\ref{tab:clearing}). A green run is no evidence of compatibility here.
+
+% Source: benchmark/results/w4-score.json, research/w-study.md (W4)
+\paragraph{Generated tests: the criterion is met.} We hid all existing tests and showed the model streams of 16 changes, most of them recognisable filler. The criterion asked for at least 60\% of the conflicting blind pairs, with self-skipping guards removed, and at most one false alarm. The check found 14 of
+15 pairs (exact interval 0.68 to 1.00) with no false alarm (Table~\ref{tab:unseen}). Three qualifications belong to this figure. Without the two blind repositories mentioned above it is 8 of 9, with an interval from 0.52, for which ``at least 60\% on unseen code'' may not be claimed.
+Three blind pairs share one cause; counted once, the result is 12 of 13, from 0.64. And only 76 of 1,410 blind pairs are between two real changes, so the streams were easy. On held-out cases it found 18 of 21, with two false alarms.
+
+% Source: benchmark/results/w4-score.json, research/w-study.md (W4)
+\paragraph{Generated tests: running them showed no benefit.} A second arm received the same material and was asked only to name conflicting pairs; nothing was executed. On both splits together it found 35 of 36 pairs and the test-writing check 32, with three false alarms each.
+We had required fewer false alarms at no more than ten points less recall, so by the written rule no benefit is shown. This is undecided and not equality. Two of the asking arm's three false alarms are, on reading, real conflicts that no case test covers; the counts were not changed.
+Both arms together cost 0.153~USD, in one run with one small model.
+
+\input{tables/unseen}
+
+% Source: benchmark/results/w4-score.json
+The detector on the same streams found 7 of 15 and 10 of 21 pairs, with 26 and 39 false alarms. A queue with both authors' tests found all 36. What the check offers is thus limited to clashes for which nobody wrote a test.
+
+% Source: research/results/engine_accuracy_pint.json, research/results/engine_accuracy_mpmath.json, research/results/engine_accuracy_sympy.json, docs/RESEARCH_AGENDA.md (sympy, whole sample)
+\paragraph{Accuracy of the graph.} The detector depends on a static graph. On each of three packages that it had not been tuned on when they were measured, it missed 39 to 54\% of the direct calls seen at run time (Table~\ref{tab:engine}). The versions differ: sympy was measured with corrections that
+had been derived from pint and mpmath, so the three figures are not a trend. Links marked as resolved are 97 to 99\% correct, and guessed ones 21 to 63\%. On sympy, 104 of 82,718 artificial changes were not reported for their function. By our recount they lie in five files that are skipped as machine-written, where a change is reported for the file only.
+Signatures could not be compared there. The graph is precise where it is sure, and incomplete, so it cannot justify leaving tests out. All three packages are development data now.
+
+\input{tables/engine}
+
+% Source: research/results/engine_accuracy_split_sympy.json, research/results/engine_accuracy_split_pint.json, research/results/engine_accuracy_split_mpmath.json, research/results/e1-development/README.md (four packages), docs/RESEARCH_AGENDA.md (E1, both sections)
+\paragraph{Links from recorded runs miss their criterion.} We recorded the calls in one half of sympy's sampled test files and counted the calls that the graph misses in the other half. Missed calls fell from 38.0 to 20.7\%, by 45\%, where at least 50\% was required. On pint and mpmath, which are development data, the fall is 38 and 39\%. Four further development packages, measured with an earlier version, fell by 6 to 31\%. The criterion is thus missed on all seven, and
+the feature stays off. As an exploratory finding, the share of the right tests returned for a function rose from 76 to 93\%, at the price of more needless ones: the share of returned tests that run the function fell from 21 to 15\%.
+
+% Source: research/results/scalability.tex, benchmark/README.md (2026-12-27 01:09), research/results/engine_accuracy_sympy.json
+\paragraph{Scale.} On generated code, 13,504 symbols are indexed in 4.4~s and one change in 1.1~s (Table~\ref{tab:scalability}). A real package is slower: the first snapshot of sympy, with 753,362 lines, took 137~s.
+
+\section{Real Merges}\label{sec:real}
+
+Constructed conflicts say nothing about frequency. We looked for conflicts in real history in four ways, summarised in Table~\ref{tab:natural}.
+
+\input{tables/natural}
+
+\subsection{Replaying merges from their parents}
+
+% Source: research/realmerges.md (sections 1 and 2)
+We took the most downloaded Python packages in rank order, by rules fixed before any
+clone, and admitted 20 projects. For merge commits since 2022 in which both sides changed Python code, we recomputed the merge
+from its two parents and ran the project's suite on the base, both parents and the merge. A test counts if it passes on every parent that has it and fails on
+the merge, three times out of three. Of 437 replayed merges 380 were usable.
+
+\result{realmerges}{interference and alarms in real merges}
+
+% Source: research/realmerges.md (sections 2.1 to 2.4), research/results/realmerges.tex
+\paragraph{Rare, and clustered.} Twelve merges show interference, 3.2\%. Merges of one project are not independent, and resampling projects gives an interval of 0.0 to 9.0\%.
+Eleven of the twelve are from Pygments, on one day, with one shared cause: generated data that one side had made mandatory and the other side made stale. On
+reading, the twelfth, from Rich, was a parent that was already broken. In the other 19 projects, and in the 122 merges where no test failed on either parent, we found
+none.
+
+\paragraph{Recorded merges hide repairs.} All eleven Pygments conflicts were repaired inside the merge commit. The recorded commits pass. A study
+that tests merge commits as they were recorded would have counted none of them. This is one project, but the mechanism is general: a developer
+who notices the failure fixes it before committing the merge. Shen et al.~\cite{shen2023} already used the developers' version, and up to three later commits, to locate such conflicts.
+
+% Source: research/realmerges.md (sections 2.5 and 2.9)
+\paragraph{The detector is not shown to help.} Two versions were scored (Table~\ref{tab:realmerges}). The first raised some finding on 33.8\% of the 364 merges without interference that it could score, and crashed on 5 of 437. The corrected version (freeze~1) does so on 33.2\% of 368 (project interval 19.3 to 50.6\%), and on 13.6\% with a risk of at
+least 0.5, a threshold of this study; the product announces from 0.45. It no longer crashes, and a wrong \emph{detected} finding is gone. The risks of the twelve positives did not change, four of them being zero, and in the reading no finding named the real cause. Overlap of edited files flags eleven of the twelve, at the price of
+52.7\% alarms. With positives from only two projects we make no statement about ranking. The second scoring is not fully blind, because the detector's author had been given two reproductions taken from these merges.
+
+% Source: research/realmerges.md (section 2.6)
+\paragraph{Limits.} Tests are weak oracles, so hidden conflicts count as clean. Conflicts that continuous integration caught
+before the merge are invisible in history. The rate therefore describes integrated work of popular libraries, and not unreviewed parallel agents.
+
+\subsection{Generated tests on 100 merges without visible interference}
+
+% Source: research/realmerges.md (sections 3.3 and 3.4), benchmark/realmerges/data/w5/results.jsonl
+\paragraph{Nothing confirmed.} The check accepted no test in 100 merges. For the 99 that could have given one, the exact upper limit is 3.7\%, too narrow because merges of a project are related. We had written that the claim ``finds conflicts that tests miss in real merges'' needs three real defects from two projects; it is not made.
+In 83 merges a relevant Python file did not fit into the prompt, so ``there are none'' and ``it does not see them'' cannot be told apart. Both arms cost 0.645~USD.
+
+% Source: research/realmerges.md (sections 3.3 and 3.4)
+\paragraph{One real failure, found by asking.} The arm that only names pairs named one, a merge of Tabulate from June 2022 (\texttt{34dec68b}). One side wraps long headers with a function in which the other side now converts each cell to its type. With a header that reads \texttt{True}, the call works on the first side, cannot be made on the second, and crashes
+on the merge. The project's tests did not notice, and a commit of March 2026 repaired it. The test-writing check had the same material and missed it. This is one case and no rate. That the first side's behaviour is the intended one is our reading, which a person still has to confirm, and the
+model may have known the public repair. The plan had been that two readers rate the claims blindly. With a single claim we executed it instead. A second entry was not counted as a claim, because it states that the changes do not interact; we decided this after seeing it.
+
+% Source: benchmark/realmerges/data/w6-run/score.json, research/realmerges.md (section 4.2)
+\paragraph{A positive control, and its limit.} Does the check see anything in a merge of that size? A second model instance planted conflicts in 20 merges and harmless twins in 10. Both arms found 20 of 20 (0.83 to 1.00) and flagged no twin (0 to 0.31); with guards removed the check keeps 18. The mark, at least 12, is met. For conflicts \emph{of the planted kind} the
+previous zero then bounds the share at 4.4\% of merges. It must not be used for others: on the 12 merges with natural interference both arms found none (0 to 0.26). Eleven of these have one cause, stale generated data, and in none of the 12 did the prompt hold every changed source file. The planted edits were small, whole and always in the
+prompt, and were written by the same family of models that looked for them. The sensitivity for conflicts that arise by themselves is unknown.
+
+\subsection{Looking for conflicts that arose by themselves}
+
+% Source: research/realmerges.md (section 5.2), benchmark/realmerges/data/w7-pilot.jsonl
+\paragraph{Later tests as witnesses.} A test added with a later repair can be run on older commits to see whether a merge introduced the fault. This is how regression bugs are mined~\cite{song2022regminer,maesbermejo2024}. A pilot over 2,645 commits of 20 projects and a search from 257 merges took 9.6 machine hours, produced 5 tests and 13 merges as candidates, and confirmed
+none. We had required one per three hours and stopped. The zero is weak evidence. In 771 commits nothing ran with today's packages, conflicts repaired inside the merge are invisible to it, and under the rule as first written even the Tabulate failure would have been missed.
+
+% Source: research/realmerges.md (section 6.3), benchmark/realmerges/data/w8/projects.jsonl, benchmark/realmerges/data/w8/differences.jsonl
+\paragraph{Clean merges that were recorded differently.} If Git merges two sides without a conflict and the recorded tree still differs from Git's, somebody changed something while merging. Git can show this difference itself~\cite{gitremerge}. We compared 155,146 merges of 320 projects. Of these, 143,997 are textually clean, and in 224, from 48 projects, program code differs. Pygments has 72 of them.
+The other 152 are about one in 940 clean merges, an \emph{upper} limit for repairs, since many of the edits are unrelated.
+
+% Source: research/realmerges.md (sections 6.2 and 6.5), benchmark/realmerges/data/w8/runs.jsonl, docs/RESEARCH_AGENDA.md (W8, stage 2, result)
+\paragraph{Two confirmed, eight needed.} We then ran the recorded merge's tests on Git's result, on the recorded merge and on both parents. A conflict is confirmed if a test fails only on Git's result, three times out of three; on one parent it may be inapplicable. All 224 merges were settled in 3.0 machine hours. Of the 152 outside Pygments, in 42 Git's result equals a parent, so nothing
+can be confirmed; 73 could not be run; in 30 no test fails; 5 were refused, because a parent fails alone; and 2 are confirmed. In Pygments 47 are confirmed, all with the one cause already known. We had required eight causes from four projects. The mark is missed, the search ended, and the comparison of the arms on natural conflicts was \emph{not run}. Whether a model catches such conflicts stays open.
+
+% Source: research/realmerges.md (sections 6.2 and 6.5), benchmark/realmerges/data/w8/runs.jsonl
+The two cases show the pattern. In jsonpatch (\texttt{30311c16}), one side turns an iterator into a list and the other validates by walking over the same iterator, which is then already empty, so invalid input passes. In parsedatetime (\texttt{968646f1}), each side moves the end of a time range to the next day in its own way, and together they move it by two. Both parents pass the test in both cases.
+The jsonpatch case was first refused. During the run we found that a top-level \texttt{tests.py} was not recognised as a test file, repaired this after 21 merges, and confirmed the case only then; the other 20 were not repeated.
+
+% Source: research/realmerges.md (section 6.5), docs/RESEARCH_AGENDA.md (W8, stage 2, result)
+These counts are \emph{no rate of conflicts}. Most candidates from before 2021 do not run, only conflicts that somebody noticed while merging can appear, and a repair without a test stays unseen.
+
+\section{When Is a Queue Enough?}
+
+The evidence supports a partial answer. \emph{A queue was enough in the setting we could test}: two tasks at a time, small repositories, suites that run in
+seconds, and authors who test their own change. There the failing test on the merge is available, cheap and specific, and an earlier warning did
+not improve completion. On unseen cases a queue with those tests found all conflicts, and static analysis could not tell conflicts from compatible pairs.
+
+Coordination could still pay where one of these conditions fails.
+\emph{Slow suites:} a late failure costs more, but our batching study found a small and uncertain saving. \emph{Many changes:} SubmitQueue
+reports a 5\% chance of a real conflict with two potentially conflicting changes, and 40\% with 16~\cite{ananthanarayanan2019}. We simulated 16 and had no
+live runs at that size. \emph{Missing tests:} no queue can see the conflict. This is the one condition for which we have a positive result, and it is narrow. When we removed the tests, one cheap request to a model recovered nearly all conflicts in small repositories. Whether
+the model's tests must then be run is open: asking alone did as well on constructed cases, and named the only real failure we found in 100 merges.
+What we could not show is that the condition matters in practice. In BulkPR-Bench, where some relations between pull requests show only in hidden checks, all three sequential
+policies that see only public tests scored zero on safe delivery of a whole queue, and the best model scored 13.0\%~\cite{xiong2026bulkpr}. Those relations were
+constructed, like ours.
+
+\section{Threats to Validity}
+
+\textbf{One model family on every side.} Language models of one family wrote the system and all constructed cases, planted the conflicts of the positive control, and read the outcomes; a small model of that family was tested. What such a model finds easy to write it may also find easy to see. The
+high recall on constructed cases must be read with this in mind. No person outside the project has confirmed any case, label or failure.
+\textbf{One model.} All generated tests and all agents used one small model, most studies in a single run.
+\textbf{Small constructed cases.} The unseen cases are pairs of tasks in small Python libraries, most of them written for this benchmark. The streams consist mostly of filler. They say nothing about frequency.
+\textbf{Public code.} The model may know the real projects and their later repairs.
+\textbf{One machine.} Everything ran on one shared computer with one operating system. Times are indicative, and those in the batching study are simulated.
+
+\textbf{Construct.} Tests define conflicts, and tests are weak oracles: 7.8\% of plausible SWE-bench patches fail the
+developers' own suite~\cite{wang2025solved}. A generated test shows what a model expects, and in one study 8 to 17\% of generated regression tests asserted
+faulty behaviour~\cite{charoosaei2026}. \textbf{Internal.} Our baselines re-implement ideas and not published systems. A defect in our
+own verifier affected the main comparison. While preparing the evaluation, the author of the harness saw the mechanism lines of three blind cases; the system was already frozen.
+Several criteria and designs were amended on the way, always with a date and with what was known (Table~\ref{tab:hypotheses}, artifact). \textbf{Conclusion.} The samples are
+small, and an interval that includes zero does not show that there is no effect. We cannot conclude that a queue is as good as coordination, only that we found
+no advantage. More than a dozen ideas were tried, so one success among them is weak evidence.
+
+Read sets are the main technical risk. Static Python call graphs contained only 49\% of the edges observed at run
+time in one study~\cite{bouzenia2024}, and ours missed 39 to 54\% of the direct calls on packages it had not been tuned on.
+
+\section{Related Work}\label{sec:related}
+
+\paragraph{Coordination of coding agents.} Claim Plane~\cite{nikolaev2026claim} is the closest system. It binds change
+intents to a base commit, tracks symbols and contracts, and invalidates dependents. It decides before
+writing, from declarations, and in its confirmatory study 96.7\% of runs were
+serialised~\cite{nikolaev2026study}. \sys{} lets work proceed and decides by execution. BulkPR-Bench~\cite{xiong2026bulkpr} asks agents to
+choose and order a safe subset of queued pull requests, and includes a merge queue among its baselines. STORM~\cite{liu2026storm}
+validates file versions when an agent writes. AECP~\cite{xue2026aecp} makes consumers revisit revised contracts.
+NP-Bench~\cite{muku2026} favours planning over reactive warnings. TMerge~\cite{zhang2026tmerge} replays work on the
+latest workspace. AgentRoom~\cite{cho2026agentroom} and CodeCRDT~\cite{pugachev2025} share a live workspace, and other
+work studies delegation and task partitioning~\cite{geng2026caid,yang2026cohesion}. Two recent studies also find limits:
+more parallel activity does not reliably add up to progress in agent swarms, where restricting communication to pull requests cost little~\cite{shi2026swarms}, and parallel
+subagents add 1 to 5 points at up to 3.8 times the cost~\cite{lyu2026parallel}. Conflict reports added nothing to
+recovery in one factorial study~\cite{chacon2026}, and reactive warnings did not help live agents in
+another~\cite{muku2026}.
+
+\paragraph{Transactions for agents.} CoAgent~\cite{lyu2026coagent} notifies agents of stale reads in live systems.
+S-Bus~\cite{khan2026sbus} reconstructs read sets and limits its guarantee to observed reads. ATR~\cite{lyu2026atr}
+rechecks executable conditions, much like our assumptions. Mraz et al.~\cite{mraz2026} set out the footprint and
+isolation questions, and Ning et al.~\cite{ning2026harness} list read sets, write sets and assumptions as an open problem
+for agent harnesses.
+
+\paragraph{Merging and awareness.} Palant\'{\i}r~\cite{sarma2008} warned developers of indirect conflicts, Crystal~\cite{brun2011,brun2013}
+merged and tested speculatively, and Cassandra~\cite{kasi2013} scheduled tasks to avoid conflicts. Bucond~\cite{towqir2022}
+detects build conflicts statically, and other analyses target behavioural
+interference~\cite{desantos2023static,lira2025reffilter}.
+
+\paragraph{How often merges conflict in behaviour.} The rates differ with the definition, and must not be compared directly. Brun et
+al.~\cite{brun2011} found test failures in 6\% of the merges of three projects. Kasi and Sarma~\cite{kasi2013} report 5.6 to 35\% in four
+projects. We found no condition in either study that the test passes on both parents. Shen et al.~\cite{shen2023} do require passing
+parents, and find 33 test conflicts among 117,218 merge scenarios of 208 Java projects. That denominator includes scenarios that were never
+tested. Muylaert and De Roover~\cite{muylaert2017} use recorded commits and builds: in the median project, merge commits break a passing build in 2.34\% of cases,
+and regular commits in 6.90\%. By our finding on repairs, recorded commits can understate the rate. Xia et al.~\cite{xia2026} found one interfering run in 834 on
+mined pairs. We found no earlier study that recomputes Python merges and requires both parents to pass. For agents, large studies count
+textual conflicts only~\cite{ogenrwot2026,xu2026prs,subramanian2026}.
+
+\paragraph{Generated tests for merge conflicts.} SMAT~\cite{dasilva2024} runs generated tests on base, both sides and merge, and found
+9 of 28 known conflicts. TOM~\cite{ji2020} generates tests for code that several branches affect. ConflictLens~\cite{sun2025conflictlens} locates a
+suspected conflict with a language model and writes a targeted test, with precision 0.91 and recall 0.76 on 85 Java merges. Barbosa et
+al.~\cite{barbosa2025,barbosa2026} compare language models with classical generators: no single model was better, and several together
+found conflicts that the older tools had missed. Meta generates tests meant to fail before a change
+lands; of 41 candidates reported to engineers, 8 were confirmed~\cite{becker2026jit}. That study treats one change at a time. Our check differs in putting many open changes into one prompt, which we claim only as a measured design choice.
+
+\paragraph{Finding conflicts in history.} Neither of our two searches is a new idea. RegMiner~\cite{song2022regminer} moves the test of a repair back through the history until it finds the commit that introduced a regression, and harvested 1,035 regressions from 147 projects.
+Maes-Bermejo et al.\ transplant regression tests to past snapshots for the same purpose; we know that paper only by its abstract~\cite{maesbermejo2024}. Ji et al.~\cite{ji2020evolutionary} run a generated test on later versions and find that a conflict had survived for a year. For merges, Shen et al.~\cite{shen2023} compare Git's
+result with the developers' version or with up to three later commits, to locate the edits behind a failing build or test. Zhang et al.~\cite{zhang2021gmerge} take later repairs as ground truth for merged code that does not compile. Isemoto et al.~\cite{isemoto2022} look at merge commits
+with additional changes, and find co-changes from newly added changes in 6 of 40 sampled merges. In SafeMerge's collection, 235 of 1,998 merges in which both sides modify a source file involve the same method with a result that differs from all three inputs~\cite{sousa2018}. We found no count of textually clean Python merges whose recorded
+program code differs from Git's result, but our search was not systematic, and we offer the count as data and not as a method.
+
+\paragraph{Change interaction and coverage.} When a suspected pair of changes merges with a green suite, something has to
+decide whether the suspicion may be dropped. We compare six rules and claim none of them as a new criterion. An earlier
+run-time definition of change interaction exists: two changes interact in an execution if the effect of one depends on
+the presence of the other~\cite{santelices2010}. We could not obtain that paper and compare with it only as described in
+the first author's thesis~\cite{santelices2012} and by B\"ohme et al.~\cite{bohme2013}. The thesis also found that covering
+both changes of a pair is weak evidence that they interact, and it derives test requirements for single changes from the
+execution, infection and propagation model of Voas~\cite{voas1992}, which we know only through later work. Our strictest
+rule compares what a function returned on two versions, as value spectra~\cite{xie2004} and behavioural regression
+testing~\cite{jin2010,taneja2008} do. Safe-commit analysis~\cite{wloka2009} has policies that release a change only if
+tests cover it. TOM~\cite{ji2020} generates tests that cover the changed lines of a merge, and
+ConflictLens~\cite{sun2025conflictlens} generates tests for suspected conflicts and rejects a suspicion when no valid
+test results. What we add is a
+measurement for pairs of concurrent changes. None of the coverage-based rules was adopted.
+
+\paragraph{Test selection and impact.} Safe selection~\cite{rothermel1997} and dynamic file
+dependencies~\cite{gligoric2015} are more conservative than selection through a static symbol graph, and co-change
+mining~\cite{zimmermann2004} supplies one of our weaker signals.
+
+\section{Conclusion}
+
+We built a coordination layer for coding agents and compared it with a merge queue that tests the merge. We found no advantage on small development cases. On unseen cases the static detector did not tell conflicts from
+compatible pairs, and most criteria that we had written first were missed. For small tasks with fast suites and tested changes, a team
+should start with a merge queue. Where nobody wrote a test for a clash, one request to a language model found most constructed conflicts in small unseen repositories. Running the tests it wrote showed no benefit over its bare answer.
+
+The open question is whether conflicts that arise by themselves, and that no test shows, are frequent enough to need any of this. In real merges we found interference that tests reveal rarely and in clusters, and one hidden failure in 100 merges, which our own check missed. A search through 143,997 clean merges confirmed two further conflicts that developers had repaired while merging, apart from one episode in Pygments. A convincing answer
+needs a larger set of natural conflicts, confirmed by people outside the project, than our searches gave, larger repositories with slow suites, and more than one model.
+
+\appendix
+\section{Further Tables}
+
+\result{clearing}{how often six rules clear a true suspicion when the revealing tests are missing, and how often each leaves a harmless one open}
+\result{scalability}{time against repository size and number of transactions}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

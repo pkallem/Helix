@@ -1,0 +1,390 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "36e0a342576be271",
+ "packages": {
+  "mpmath": {
+   "half_a": [
+    "mpmath/tests/test_bitwise.py",
+    "mpmath/tests/test_convert.py",
+    "mpmath/tests/test_division.py",
+    "mpmath/tests/test_functions.py",
+    "mpmath/tests/test_matrices.py",
+    "mpmath/tests/test_pickle.py",
+    "mpmath/tests/test_power.py",
+    "mpmath/tests/test_summation.py"
+   ],
+   "half_b": [
+    "mpmath/tests/test_basic_ops.py",
+    "mpmath/tests/test_format.py",
+    "mpmath/tests/test_identify.py",
+    "mpmath/tests/test_interval.py",
+    "mpmath/tests/test_linalg.py",
+    "mpmath/tests/test_special.py",
+    "mpmath/tests/test_str.py",
+    "mpmath/tests/test_trig.py"
+   ],
+   "timed_out_in_b": [
+    "mpmath/tests/test_format.py"
+   ],
+   "record_seconds": 28.0,
+   "tests_in_a": 116,
+   "tests_in_b": 92,
+   "calls_recorded": 3417,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 2737,
+      "right": 866,
+      "site_not_executed_or_unmatched": 1851,
+      "property_not_judged": 13,
+      "wrong": 7,
+      "judged": 873,
+      "precision": 0.992
+     },
+     "heuristic_edges": {
+      "edges": 4553,
+      "site_not_executed_or_unmatched": 3778,
+      "property_not_judged": 37,
+      "wrong": 400,
+      "right": 338,
+      "right_but_other_targets_too": 39,
+      "judged": 738,
+      "precision": 0.458
+     },
+     "traced_pairs": {
+      "direct": 1875,
+      "direct_missing": 491,
+      "direct_missing_share": 0.2619,
+      "direct_found_as_resolver": 773,
+      "direct_found_as_heuristic": 611,
+      "package_callers": 1312,
+      "package_callers_missing": 375,
+      "package_callers_missing_share": 0.2858,
+      "through_library_frames": 7,
+      "through_library_missing": 7
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 283,
+      "method": 62,
+      "function through a value": 47,
+      "nested function or closure": 35,
+      "property": 33,
+      "constructor": 31
+     },
+     "resolver_wrong": [
+      {
+       "src": "mpmath/libmp/libelefun.py::sqrtpi_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:301"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_ln",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:680"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_atan",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:886"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_exp",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1201"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_cosh_sinh",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1262"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mod_pi2",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1295"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::cos_sin_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1418"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 478,
+     "function_test_pairs": 3619,
+     "returned": 3110,
+     "share_returned": 0.8594,
+     "mean_share_per_function": 0.8142,
+     "functions_with_every_test_returned": 344,
+     "functions_with_none_returned": 53,
+     "tests_selected_that_execute_the_function": 0.1621
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 2737,
+      "right": 866,
+      "site_not_executed_or_unmatched": 1851,
+      "property_not_judged": 13,
+      "wrong": 7,
+      "judged": 873,
+      "precision": 0.992
+     },
+     "heuristic_edges": {
+      "edges": 4553,
+      "site_not_executed_or_unmatched": 3778,
+      "property_not_judged": 37,
+      "wrong": 400,
+      "right": 338,
+      "right_but_other_targets_too": 39,
+      "judged": 738,
+      "precision": 0.458
+     },
+     "traced_pairs": {
+      "direct": 1875,
+      "direct_missing": 352,
+      "direct_missing_share": 0.1877,
+      "direct_found_as_resolver": 773,
+      "direct_found_as_heuristic": 611,
+      "direct_found_as_runtime": 139,
+      "package_callers": 1312,
+      "package_callers_missing": 236,
+      "package_callers_missing_share": 0.1799,
+      "through_library_frames": 7,
+      "through_library_missing": 7
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 203,
+      "method": 49,
+      "nested function or closure": 31,
+      "function through a value": 26,
+      "property": 24,
+      "constructor": 19
+     },
+     "resolver_wrong": [
+      {
+       "src": "mpmath/libmp/libelefun.py::sqrtpi_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:301"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_ln",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:680"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_atan",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:886"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_exp",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1201"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_cosh_sinh",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1262"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mod_pi2",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1295"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::cos_sin_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1418"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 478,
+     "function_test_pairs": 3619,
+     "returned": 3406,
+     "share_returned": 0.9411,
+     "mean_share_per_function": 0.8713,
+     "functions_with_every_test_returned": 375,
+     "functions_with_none_returned": 39,
+     "tests_selected_that_execute_the_function": 0.1482
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 2737,
+      "right": 866,
+      "site_not_executed_or_unmatched": 1851,
+      "property_not_judged": 13,
+      "wrong": 7,
+      "judged": 873,
+      "precision": 0.992
+     },
+     "heuristic_edges": {
+      "edges": 5310,
+      "site_not_executed_or_unmatched": 4453,
+      "property_not_judged": 51,
+      "wrong": 467,
+      "right": 339,
+      "right_but_other_targets_too": 39,
+      "judged": 806,
+      "precision": 0.4206
+     },
+     "traced_pairs": {
+      "direct": 1875,
+      "direct_missing": 298,
+      "direct_missing_share": 0.1589,
+      "direct_found_as_resolver": 773,
+      "direct_found_as_heuristic": 690,
+      "direct_found_as_runtime": 114,
+      "package_callers": 1312,
+      "package_callers_missing": 207,
+      "package_callers_missing_share": 0.1578,
+      "through_library_frames": 7,
+      "through_library_missing": 7
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 150,
+      "method": 48,
+      "nested function or closure": 31,
+      "function through a value": 26,
+      "property": 24,
+      "constructor": 19
+     },
+     "resolver_wrong": [
+      {
+       "src": "mpmath/libmp/libelefun.py::sqrtpi_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:301"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_ln",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:680"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_atan",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:886"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_exp",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1201"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mpf_cosh_sinh",
+       "graph_target": "mpmath/libmp/libelefun.py::ln2_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1262"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::mod_pi2",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1295"
+      },
+      {
+       "src": "mpmath/libmp/libelefun.py::cos_sin_fixed",
+       "graph_target": "mpmath/libmp/libelefun.py::pi_fixed",
+       "called": [
+        "mpmath/libmp/libelefun.py::constant_memo.g"
+       ],
+       "at": "mpmath/libmp/libelefun.py:1418"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 478,
+     "function_test_pairs": 3619,
+     "returned": 3469,
+     "share_returned": 0.9586,
+     "mean_share_per_function": 0.8908,
+     "functions_with_every_test_returned": 399,
+     "functions_with_none_returned": 36,
+     "tests_selected_that_execute_the_function": 0.136
+    }
+   },
+   "links_only_from_a": {
+    "links": 576,
+    "caller_ran_in_b": 243,
+    "seen_in_b": 161,
+    "share": 0.6626
+   },
+   "snapshot": {
+    "runtime_followed": 1108,
+    "runtime_added": 576,
+    "runtime_confirmed": 1531,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.2619,
+    "calls_without_types": 0.1877,
+    "with_links": 0.1589,
+    "fall": 0.3933
+   }
+  }
+ }
+}

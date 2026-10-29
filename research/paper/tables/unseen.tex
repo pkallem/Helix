@@ -1,0 +1,18 @@
+% Source: benchmark/results/w4-score.json (freeze 1); check.py compares the counts and intervals.
+\begin{table}[t]\centering\small
+\caption{Finding conflicting pairs in streams of 16 changes with the existing tests hidden, on \emph{unseen} cases (freeze~1, one run). Brackets: exact 95\% intervals, which treat pairs as independent. False: pairs flagged without an executed conflict. The queue rows run tests that the model did not get.}\label{tab:unseen}
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}p{0.36\linewidth}lrlr@{}}\toprule
+ & \multicolumn{2}{l}{Blind (15 pairs)} & \multicolumn{2}{l}{Held-out (21)} \\
+ & Found & False & Found & False \\\midrule
+Model writes tests, guards removed (criterion) & 14 [0.68, 1.00] & 0 & 18 [0.64, 0.97] & 2 \\
+\quad as accepted & 15 [0.78, 1.00] & 0 & 20 [0.76, 1.00] & 3 \\
+\quad tests not run & 15 [0.78, 1.00] & 0 & 20 [0.76, 1.00] & 5 \\
+Model asked for pairs only & 15 [0.78, 1.00] & 0 & 20 [0.76, 1.00] & 3 \\
+Static detector & 7 [0.21, 0.73] & 26 & 10 [0.26, 0.70] & 39 \\
+Queue, existing tests & 2 [0.02, 0.40] & 0 & 0 [0.00, 0.16] & 0 \\
+Queue, both authors' tests & 15 [0.78, 1.00] & 0 & 21 [0.84, 1.00] & 0 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Model writes tests, guards removed, fewer repositories}} \\
+Without 2 (blind), 4 (held-out) & 8/9 [0.52, 1.00] & 0 & 15/17 [0.64, 0.99] & 2 \\
+\bottomrule\end{tabular}\end{table}

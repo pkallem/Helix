@@ -1,0 +1,14 @@
+% Source: research/results/engine_accuracy_pint.json, engine_accuracy_mpmath.json (engine ad1d120b, before freeze 1), engine_accuracy_sympy.json (freeze 2); check.py compares the figures.
+\begin{table}[t]\centering\small
+\caption{Accuracy of the static graph on packages it had not been tuned on when they were measured. Reference: calls and tests observed in traced runs of each package's own tests (sympy: a sample of 16 test files). The sympy column uses a \emph{later version} (freeze~2) than the other two, so the columns must not be read as a trend.}\label{tab:engine}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrr@{}}\toprule
+ & pint & mpmath & sympy \\\midrule
+Direct calls observed & 3,343 & 3,332 & 7,047 \\
+Direct calls missed & 48.9\% & 54.1\% & 38.8\% \\
+Function--test pairs returned & 41.5\% & 63.1\% & 74.6\% \\
+Links marked resolved: correct & 98.9\% & 98.7\% & 97.4\% \\
+Links marked heuristic: correct & 47.1\% & 62.9\% & 20.9\% \\
+Artificial changes not reported & 0/7,757 & 0/5,940 & 104/82,718 \\
+Reformatting reported as a change & 89/2,718 & 76/2,328 & 132/29,692 \\
+\bottomrule\end{tabular}\end{table}

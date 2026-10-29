@@ -1,0 +1,1891 @@
+{
+ "python": "3.12.11",
+ "engine_source_sha256": "36e0a342576be271",
+ "packages": {
+  "networkx": {
+   "half_a": [
+    "networkx/./classes/tests/test_coreviews.py",
+    "networkx/./classes/tests/test_filters.py",
+    "networkx/./classes/tests/test_function.py",
+    "networkx/./classes/tests/test_multidigraph.py",
+    "networkx/./readwrite/tests/test_edgelist.py",
+    "networkx/./readwrite/tests/test_gml.py",
+    "networkx/./readwrite/tests/test_graph6.py",
+    "networkx/./utils/tests/test_decorators.py",
+    "networkx/./utils/tests/test_mapped_queue.py",
+    "networkx/./utils/tests/test_unionfind.py"
+   ],
+   "half_b": [
+    "networkx/./classes/tests/test_digraph.py",
+    "networkx/./classes/tests/test_graph.py",
+    "networkx/./classes/tests/test_multigraph.py",
+    "networkx/./classes/tests/test_reportviews.py",
+    "networkx/./readwrite/tests/test_adjlist.py",
+    "networkx/./tests/test_convert.py",
+    "networkx/./tests/test_relabel.py",
+    "networkx/./utils/tests/test_heaps.py",
+    "networkx/./utils/tests/test_misc.py"
+   ],
+   "timed_out_in_b": [],
+   "record_seconds": 2.8,
+   "tests_in_a": 461,
+   "tests_in_b": 629,
+   "calls_recorded": 2885,
+   "without_a_symbol": 0,
+   "static": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 32053,
+      "right": 1710,
+      "site_not_executed_or_unmatched": 19237,
+      "fixture_not_judged": 10682,
+      "property_not_judged": 363,
+      "wrong": 61,
+      "right_but_other_targets_too": 8,
+      "judged": 1771,
+      "precision": 0.9656
+     },
+     "heuristic_edges": {
+      "edges": 36592,
+      "site_not_executed_or_unmatched": 27405,
+      "property_not_judged": 3760,
+      "right": 2762,
+      "fixture_not_judged": 1155,
+      "wrong": 1510,
+      "right_but_other_targets_too": 633,
+      "judged": 4272,
+      "precision": 0.6465
+     },
+     "traced_pairs": {
+      "direct": 2245,
+      "direct_missing": 226,
+      "direct_missing_share": 0.1007,
+      "direct_found_as_resolver": 528,
+      "direct_found_as_heuristic": 1491,
+      "package_callers": 621,
+      "package_callers_missing": 100,
+      "package_callers_missing_share": 0.161,
+      "through_library_frames": 813,
+      "through_library_missing": 372
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 158,
+      "function through a value": 23,
+      "method": 16,
+      "nested function or closure": 15,
+      "property": 7,
+      "constructor": 7
+     },
+     "resolver_wrong": [
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_out_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:56"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_in_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:69"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_copy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:110"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_nocopy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:118"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_hashable",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:130"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::TestEdgeSubgraph.test_pred_succ",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:325"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__",
+        "networkx/utils/decorators.py::argmap.__call__.func"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:570"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:626"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::TestGraph.test_update",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "class networkx/classes/tests/test_multigraph.py::MultiGraphSubClass"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:895"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::test_graph_new_extra_args",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph",
+        "networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:1008"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:97"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:105"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestMultiGraph.test_multigraph_add_edges_from_four_tuple_misordered",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:358"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestEdgeSubgraph.setup_method",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:414"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:108"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:112"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:113"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:115"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_unicode",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:131"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1_err",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:142"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:151"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:232"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:236"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:239"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:241"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:304"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:317"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::test_adjlist_rstrip_parsing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:353"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_simple_graphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:33"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:86"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:98"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:104"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:136"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:139"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_edgelists",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:215"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:252"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:256"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_to_edgelist",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:260"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping.Custom",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:271"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_param",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:293"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:310"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_convert_to_integers_raise",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:88"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:123"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_orderedgraph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:129"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_digraph",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:137"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:143"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:150"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_isolated_nodes_to_same",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:159"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_missing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:166"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_name",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:177"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:198"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:201"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_inplace",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:231"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_inplace",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:243"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_inout_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:255"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_copy",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:275"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:286"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_nonnumeric_key",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:299"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_false_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:352"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:393"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:402"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 368,
+     "function_test_pairs": 13054,
+     "returned": 12558,
+     "share_returned": 0.962,
+     "mean_share_per_function": 0.8696,
+     "functions_with_every_test_returned": 290,
+     "functions_with_none_returned": 37,
+     "tests_selected_that_execute_the_function": 0.1715
+    }
+   },
+   "calls_without_types": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 32053,
+      "right": 1710,
+      "site_not_executed_or_unmatched": 19237,
+      "fixture_not_judged": 10682,
+      "property_not_judged": 363,
+      "wrong": 61,
+      "right_but_other_targets_too": 8,
+      "judged": 1771,
+      "precision": 0.9656
+     },
+     "heuristic_edges": {
+      "edges": 36592,
+      "site_not_executed_or_unmatched": 27405,
+      "property_not_judged": 3760,
+      "right": 2762,
+      "fixture_not_judged": 1155,
+      "wrong": 1510,
+      "right_but_other_targets_too": 633,
+      "judged": 4272,
+      "precision": 0.6465
+     },
+     "traced_pairs": {
+      "direct": 2245,
+      "direct_missing": 159,
+      "direct_missing_share": 0.0708,
+      "direct_found_as_resolver": 528,
+      "direct_found_as_heuristic": 1491,
+      "direct_found_as_runtime": 67,
+      "package_callers": 621,
+      "package_callers_missing": 53,
+      "package_callers_missing_share": 0.0853,
+      "through_library_frames": 813,
+      "through_library_missing": 260
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 116,
+      "function through a value": 14,
+      "method": 12,
+      "nested function or closure": 11,
+      "property": 3,
+      "constructor": 3
+     },
+     "resolver_wrong": [
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_out_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:56"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_in_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:69"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_copy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:110"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_nocopy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:118"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_hashable",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:130"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::TestEdgeSubgraph.test_pred_succ",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:325"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__",
+        "networkx/utils/decorators.py::argmap.__call__.func"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:570"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:626"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::TestGraph.test_update",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "class networkx/classes/tests/test_multigraph.py::MultiGraphSubClass"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:895"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::test_graph_new_extra_args",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph",
+        "networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:1008"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:97"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:105"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestMultiGraph.test_multigraph_add_edges_from_four_tuple_misordered",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:358"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestEdgeSubgraph.setup_method",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:414"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:108"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:112"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:113"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:115"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_unicode",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:131"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1_err",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:142"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:151"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:232"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:236"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:239"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:241"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:304"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:317"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::test_adjlist_rstrip_parsing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:353"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_simple_graphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:33"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:86"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:98"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:104"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:136"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:139"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_edgelists",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:215"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:252"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:256"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_to_edgelist",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:260"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping.Custom",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:271"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_param",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:293"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:310"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_convert_to_integers_raise",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:88"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:123"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_orderedgraph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:129"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_digraph",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:137"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:143"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:150"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_isolated_nodes_to_same",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:159"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_missing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:166"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_name",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:177"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:198"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:201"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_inplace",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:231"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_inplace",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:243"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_inout_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:255"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_copy",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:275"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:286"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_nonnumeric_key",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:299"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_false_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:352"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:393"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:402"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 368,
+     "function_test_pairs": 13054,
+     "returned": 12852,
+     "share_returned": 0.9845,
+     "mean_share_per_function": 0.9101,
+     "functions_with_every_test_returned": 330,
+     "functions_with_none_returned": 25,
+     "tests_selected_that_execute_the_function": 0.0895
+    }
+   },
+   "with_links": {
+    "calls": {
+     "resolver_edges": {
+      "edges": 32053,
+      "right": 1710,
+      "site_not_executed_or_unmatched": 19237,
+      "fixture_not_judged": 10682,
+      "property_not_judged": 363,
+      "wrong": 61,
+      "right_but_other_targets_too": 8,
+      "judged": 1771,
+      "precision": 0.9656
+     },
+     "heuristic_edges": {
+      "edges": 38526,
+      "site_not_executed_or_unmatched": 29098,
+      "property_not_judged": 3808,
+      "right": 2762,
+      "fixture_not_judged": 1155,
+      "wrong": 1703,
+      "right_but_other_targets_too": 633,
+      "judged": 4465,
+      "precision": 0.6186
+     },
+     "traced_pairs": {
+      "direct": 2245,
+      "direct_missing": 156,
+      "direct_missing_share": 0.0695,
+      "direct_found_as_resolver": 528,
+      "direct_found_as_heuristic": 1507,
+      "direct_found_as_runtime": 54,
+      "package_callers": 621,
+      "package_callers_missing": 51,
+      "package_callers_missing_share": 0.0821,
+      "through_library_frames": 813,
+      "through_library_missing": 251
+     },
+     "missing_by_cause": {
+      "implicit protocol method": 113,
+      "function through a value": 14,
+      "method": 12,
+      "nested function or closure": 11,
+      "property": 3,
+      "constructor": 3
+     },
+     "resolver_wrong": [
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_out_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:56"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_in_edges_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:69"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_copy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:110"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_nocopy",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:118"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::BaseDiGraphTester.test_reverse_hashable",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:130"
+      },
+      {
+       "src": "networkx/classes/tests/test_digraph.py::TestEdgeSubgraph.test_pred_succ",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_digraph.py:325"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__",
+        "networkx/utils/decorators.py::argmap.__call__.func"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:570"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::BaseAttrGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:626"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::TestGraph.test_update",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "class networkx/classes/tests/test_multigraph.py::MultiGraphSubClass"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:895"
+      },
+      {
+       "src": "networkx/classes/tests/test_graph.py::test_graph_new_extra_args",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph",
+        "networkx/classes/tests/test_graph.py::test_graph_new_extra_args.MyGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_graph.py:1008"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_undirected",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:97"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::BaseMultiGraphTester.test_to_directed",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:105"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestMultiGraph.test_multigraph_add_edges_from_four_tuple_misordered",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:358"
+      },
+      {
+       "src": "networkx/classes/tests/test_multigraph.py::TestEdgeSubgraph.setup_method",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/classes/tests/test_multigraph.py:414"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:108"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:112"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:113"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:115"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_unicode",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:131"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1_err",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:142"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestAdjlist.test_latin1",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:151"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:232"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:236"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:239"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.setup_class",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:241"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:304"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::TestMultilineAdjlist.test_multiline_adjlist_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:317"
+      },
+      {
+       "src": "networkx/readwrite/tests/test_adjlist.py::test_adjlist_rstrip_parsing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/readwrite/tests/test_adjlist.py:353"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_simple_graphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:33"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:86"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_digraphs",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:98"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:104"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:136"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_with_multiedges_self_loops",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:139"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_edgelists",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:215"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:252"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_attribute_dict_integrity",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:256"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_to_edgelist",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:260"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "class networkx/tests/test_convert.py::TestConvert.test_custom_node_attr_dict_safekeeping.Custom",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:271"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_param",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:293"
+      },
+      {
+       "src": "networkx/tests/test_convert.py::test_to_dict_of_dicts_with_edgedata_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_convert.py:310"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_convert_to_integers_raise",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:88"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_graph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:123"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_orderedgraph",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:129"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_digraph",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:137"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multigraph",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:143"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_multidigraph",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:150"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_isolated_nodes_to_same",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:159"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_nodes_missing",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:166"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_name",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:177"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:198"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_selfloop",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:201"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_inplace",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:231"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_inplace",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:243"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_inout_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:255"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_merge_copy",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:275"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multidigraph_merge_copy",
+       "graph_target": "networkx/classes/multidigraph.py::MultiDiGraph.__new__",
+       "called": [
+        "class networkx/classes/multidigraph.py::MultiDiGraph",
+        "networkx/classes/multidigraph.py::MultiDiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:286"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_multigraph_nonnumeric_key",
+       "graph_target": "networkx/classes/multigraph.py::MultiGraph.__new__",
+       "called": [
+        "class networkx/classes/multigraph.py::MultiGraph",
+        "networkx/classes/multigraph.py::MultiGraph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:299"
+      },
+      {
+       "src": "networkx/tests/test_relabel.py::TestRelabel.test_relabel_copy_false_undirected",
+       "graph_target": "networkx/classes/graph.py::Graph.__new__",
+       "called": [
+        "class networkx/classes/graph.py::Graph",
+        "networkx/classes/graph.py::Graph.__init__"
+       ],
+       "at": "networkx/tests/test_relabel.py:352"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:393"
+      },
+      {
+       "src": "networkx/utils/tests/test_misc.py::test_edges_equal_directed_data",
+       "graph_target": "networkx/classes/digraph.py::DiGraph.__new__",
+       "called": [
+        "class networkx/classes/digraph.py::DiGraph",
+        "networkx/classes/digraph.py::DiGraph.__init__"
+       ],
+       "at": "networkx/utils/tests/test_misc.py:402"
+      }
+     ]
+    },
+    "tests_for": {
+     "functions": 368,
+     "function_test_pairs": 13054,
+     "returned": 12859,
+     "share_returned": 0.9851,
+     "mean_share_per_function": 0.9156,
+     "functions_with_every_test_returned": 332,
+     "functions_with_none_returned": 23,
+     "tests_selected_that_execute_the_function": 0.0877
+    }
+   },
+   "links_only_from_a": {
+    "links": 815,
+    "caller_ran_in_b": 475,
+    "seen_in_b": 377,
+    "share": 0.7937
+   },
+   "snapshot": {
+    "runtime_followed": 2582,
+    "runtime_added": 815,
+    "runtime_confirmed": 2070,
+    "runtime_stale": 0,
+    "runtime_gone": 0
+   },
+   "direct_missing_share": {
+    "static": 0.1007,
+    "calls_without_types": 0.0708,
+    "with_links": 0.0695,
+    "fall": 0.3098
+   }
+  }
+ }
+}
