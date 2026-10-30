@@ -1,0 +1,536 @@
+[
+ [
+  "# two agents, two branches. Git merges them, and every test passes:",
+  []
+ ],
+ [
+  "git switch -qc try && git merge -q agent-1 && git merge -q agent-2 -m both && pytest -q",
+  [
+   [
+    0.259,
+    "\u001b[32m.\u001b[0m"
+   ],
+   [
+    0.26,
+    "\u001b[32m.\u001b[0m"
+   ],
+   [
+    0.26,
+    "\u001b[32m                                                                                       [100%]\u001b[0m"
+   ],
+   [
+    0.261,
+    "\r\n"
+   ],
+   [
+    0.261,
+    "\u001b[32m\u001b[32m\u001b[1m2 passed\u001b[0m\u001b[32m in 0.01s\u001b[0m\u001b[0m\r\n"
+   ]
+  ]
+ ],
+ [
+  "# so, is it safe?",
+  []
+ ],
+ [
+  "helix clash agent-1 agent-2 --ai",
+  [
+   [
+    0.454,
+    "\u001b[?25l"
+   ],
+   [
+    0.54,
+    "\u001b[32m\u280b\u001b[0m Reading branches"
+   ],
+   [
+    0.626,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Reading branches"
+   ],
+   [
+    0.711,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Reading branches"
+   ],
+   [
+    0.797,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Merging"
+   ],
+   [
+    0.88,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    0.965,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.046,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.132,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.216,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.301,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.386,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.472,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.557,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.642,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.728,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.812,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.899,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    1.984,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    2.066,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    2.147,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    2.231,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    2.312,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Running your tests on agent-1 + agent-2"
+   ],
+   [
+    2.394,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.478,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.561,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.646,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.732,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.817,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.903,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    2.989,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.074,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.157,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.241,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.327,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.408,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.493,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.576,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.657,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.742,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.827,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.913,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    3.998,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.083,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.168,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.292,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.385,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.47,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.555,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.641,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.726,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.811,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.896,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    4.977,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.062,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.147,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.233,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.318,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.403,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.488,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.572,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.652,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.737,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.822,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.908,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    5.993,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.074,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.159,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.245,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.33,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.414,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.499,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.584,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.669,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.754,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.84,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    6.925,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.008,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.093,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.178,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.263,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.348,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.433,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.518,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.603,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.689,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.771,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.856,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    7.941,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.027,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.112,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.197,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.282,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.367,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.449,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.534,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.619,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.704,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.79,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.875,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    8.96,
+    "\r\u001b[2K\u001b[32m\u2834\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.041,
+    "\r\u001b[2K\u001b[32m\u2826\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.127,
+    "\r\u001b[2K\u001b[32m\u2827\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.211,
+    "\r\u001b[2K\u001b[32m\u2807\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.295,
+    "\r\u001b[2K\u001b[32m\u280f\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.38,
+    "\r\u001b[2K\u001b[32m\u280b\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.462,
+    "\r\u001b[2K\u001b[32m\u2819\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.547,
+    "\r\u001b[2K\u001b[32m\u2839\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.632,
+    "\r\u001b[2K\u001b[32m\u2838\u001b[0m Asking the model, then running the tests it writes"
+   ],
+   [
+    9.671,
+    "\r\u001b[2K\u001b[32m\u283c\u001b[0m Asking the model, then running the tests it writes\r\n\u001b[?25h\r\u001b[1A\u001b[2K"
+   ],
+   [
+    9.678,
+    "\r\n"
+   ],
+   [
+    9.678,
+    "\u001b[1;36m  agent-1\u001b[0m  Store prices in cents\u001b[2m  2 files\u001b[0m\r\n"
+   ],
+   [
+    9.679,
+    "\u001b[1;36m  agent-2\u001b[0m  Free shipping from $50\u001b[2m  2 files\u001b[0m\r\n\r\n"
+   ],
+   [
+    9.679,
+    "\u001b[2m  your tests  \u001b[0magent-1 + agent-2  \u001b[32m\u2713 2 pass\u001b[0m\r\n\r\n"
+   ],
+   [
+    9.679,
+    "\u001b[1;31m\u2717 \u001b[0m\u001b[1magent-1\u001b[0m and \u001b[1magent-2\u001b[0m\u001b[1;31m clash\u001b[0m\u001b[2m  found by a test written by AI\u001b[0m\r\n"
+   ],
+   [
+    9.679,
+    "  agent-1 makes total() return cents while agent-2 still compares it to a dollar threshold of\r\n"
+   ],
+   [
+    9.679,
+    "  50, so a $2.50 pen order wrongly ships free with both changes.\r\n\r\n"
+   ],
+   [
+    9.679,
+    "    agent-1        \u001b[2m\u2013 cannot run without agent-2\u001b[0m\r\n"
+   ],
+   [
+    9.679,
+    "    agent-2        \u001b[32m\u2713 passes\u001b[0m\r\n"
+   ],
+   [
+    9.679,
+    "\u001b[1m    both together  \u001b[0m\u001b[1;31m\u2717 fails\u001b[0m\u001b[2m   \u001b[0m\r\n\r\n"
+   ],
+   [
+    9.7,
+    "\u001b[49m    \u001b[0m\u001b[94;49mfrom\u001b[0m\u001b[90;49m \u001b[0m\u001b[4;96;49mshop\u001b[0m\u001b[4;96;49m.\u001b[0m\u001b[4;96;49mshipping\u001b[0m\u001b[90;49m \u001b[0m\u001b[94;49mimport\u001b[0m\u001b[49m shipping\u001b[0m\u001b[49m                                                      \u001b[0m\u001b[49m    \u001b[0m\r\n\u001b[49m    \u001b[0m\u001b[49m                                                                                        \u001b[0m\u001b[49m    \u001b[0m\r\n\u001b[49m    \u001b[0m\u001b[94;49mdef\u001b[0m\u001b[90;49m \u001b[0m\u001b[92;49mtest_1\u001b[0m\u001b[49m():\u001b[0m\u001b[49m                                                                           \u001b[0m\u001b[49m    \u001b[0m\r\n\u001b[49m    \u001b[0m\u001b[49m    \u001b[0m\u001b[2;49m# A pen costs $2.50, under $50, so shipping must be 5.\u001b[0m\u001b[49m                              \u001b[0m\u001b[49m    \u001b[0m\r\n\u001b[49m    \u001b[0m\u001b[49m    \u001b[0m\u001b[94;49massert\u001b[0m\u001b[49m shipping([\u001b[0m\u001b[33;49m\"\u001b[0m\u001b[33;49mpen\u001b[0m\u001b[33;49m\"\u001b[0m\u001b[49m]) == \u001b[0m\u001b[94;49m5\u001b[0m\u001b[49m                                                       \u001b[0m\u001b[49m    \u001b[0m\r\n"
+   ],
+   [
+    9.7,
+    "\r\n"
+   ],
+   [
+    9.7,
+    "\u001b[1;31m1 clash found.\u001b[0m\r\n"
+   ],
+   [
+    9.7,
+    "\u001b[2mAI: 0.0006 USD, 7 s\u001b[0m\r\n"
+   ]
+  ]
+ ]
+]

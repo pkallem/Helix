@@ -1,0 +1,190 @@
+"""What a passing run says about suspected conflicts, as a pure function: no store, no Git, no clock.
+
+PROVISIONAL. Nothing calls ``decide`` yet. On development data the rule below ("a passing test ran the reader into the
+changed symbol") also clears true conflicts; other rules are being compared, and the choice will follow from that.
+``interactions`` does not depend on the rule.
+
+A run of the merged code is evidence about a suspicion only if a passing test ran the reader's code into the
+changed symbol. Each (changed symbol, reader symbol) pair therefore has one of three outcomes:
+
+- **exercised**: a passing test did that. It is not called compatible, because a test can run an interaction
+  without checking it.
+- **open**: the run was traced and no passing test did.
+- **undecided**: it could not be traced (another process or language, not a call, no code known to rely on it).
+
+A conflict is exercised when all its pairs in code are, otherwise open if one of them is, otherwise undecided. Only an
+exercised conflict is cleared and only it may have its risk lowered.
+
+Rules of ``decide``
+-------------------
+1. A test counts for a pair only if it does not depend on the merge for its verdict: when it was written after a
+   request, it must have passed on the reader's own branch. Otherwise an agent could assert whatever the merged code
+   does now. Such a test that passed on the branch and fails on the merge is a regression, found by the request.
+2. An open pair is asked about once per pair of transactions, in one request that names all open pairs of that
+   reader. Only the transaction being decided is asked and held back: the code to test is on its branch. If the reader is
+   somebody else, or the trunk, the pair stays open and is recorded.
+3. An undecided pair never causes a request and is never added to one. Whether a test would settle it is unknown, since the
+   same tracing gap would hide the new test too. It is recorded, the suspicion stays, and nothing is blocked.
+4. A pair whose reader is itself a test is not asked about. A test for a test settles nothing; it is recorded.
+5. After a request the transaction is approved if everything else passes, with the open and undecided pairs in the
+   reason. Nothing waits for ever.
+"""
+
+from __future__ import annotations
+
+from collections.abc import Collection, Iterable, Mapping
+from dataclasses import dataclass, field
+from enum import Enum
+
+from ..core.models import Conflict, ConflictStatus, InteractionCoverage
+from ..genome.linker import is_test_path
+
+PASSED = "passed"
+FAILED = ("failed", "error", "timeout")
+
+
+class Outcome(str, Enum):
+    EXERCISED = "exercised"
+    OPEN = "open"
+    UNDECIDED = "undecided"
+
+
+@dataclass
+class Request:
+    """To send as one Notification of kind ``test_request``."""
+
+    tx_id: str  # the reader, who is asked
+    other: str  # the writer
+    conflict_ids: list[str]
+    message: str
+    action: str
+
+
+@dataclass
+class Decision:
+    outcomes: dict[str, Outcome] = field(default_factory=dict)  # by conflict id
+    pairs: list[InteractionCoverage] = field(default_factory=list)  # as judged, with tests that count
+    regressions: list[str] = field(default_factory=list)  # tests: passed on the branch, fail on the merge
+    request: Request | None = None
+    reason: str = ""  # for the approval; empty when there was nothing suspected
+
+    @property
+    def cleared(self) -> list[str]:
+        return [c for c, o in self.outcomes.items() if o is Outcome.EXERCISED]
+
+    @property
+    def approve(self) -> bool:
+        """As far as interactions are concerned."""
+        return not self.regressions and self.request is None
+
+
+def interactions(c: Conflict) -> list[InteractionCoverage]:
+    """What a test has to execute to say anything about this conflict: (changed symbol, reader symbol) pairs.
+
+    ``reader_symbol`` is code of ``c.tx_b`` and ``changed_symbol`` what ``c.tx_a`` changed, as they are called in the
+    combined code. For two edits of one function both are that function. ``covered`` is left open: only a run can
+    tell. An empty list means that no code relying on the change is known (a declared assumption without a use, or
+    the import graph), so no test run can clear the conflict.
+    """
+    return [InteractionCoverage(conflict_id=c.id, writer_tx=c.tx_a, reader_tx=c.tx_b, changed_symbol=i.path[-1],
+                                reader_symbol=i.path[0]) for i in c.affected if len(i.path) > 1]
+
+
+def _key(p: InteractionCoverage) -> tuple[str, str, str, str]:
+    return p.writer_tx, p.reader_tx, p.changed_symbol, p.reader_symbol
+
+
+def _in_test(p: InteractionCoverage) -> bool:
+    return is_test_path(p.reader_symbol.split("::")[0])
+
+
+def _of(p: InteractionCoverage) -> Outcome:
+    return Outcome.UNDECIDED if p.covered is None else Outcome.EXERCISED if p.covered else Outcome.OPEN
+
+
+def _overall(pairs: Iterable[InteractionCoverage]) -> Outcome:
+    pairs = list(pairs)
+    seen = {_of(p) for p in [p for p in pairs if not _in_test(p)] or pairs}  # code decides where there is any
+    if not seen or Outcome.UNDECIDED in seen and Outcome.OPEN not in seen:
+        return Outcome.UNDECIDED
+    return Outcome.OPEN if Outcome.OPEN in seen else Outcome.EXERCISED
+
+
+def outcome(c: Conflict, coverage: Iterable[InteractionCoverage]) -> Outcome:
+    """What a run that filled in ``coverage`` says about one conflict. Pairs it did not report on are undecided."""
+    known = {_key(p): p for p in coverage}
+    return _overall(known.get(_key(p), p) for p in interactions(c))
+
+
+def decide(tx_id: str, conflicts: Iterable[Conflict], coverage: Iterable[InteractionCoverage], *, asked: bool = False,
+           added: Collection[str] = (), alone: Mapping[str, str] | None = None,
+           combined: Mapping[str, str] | None = None) -> Decision:
+    """Judge the suspicions of ``tx_id`` against one other party after a run in which everything else passed.
+
+    ``conflicts``: those between the two. Only suspected ones are judged; a certain conflict is not for tests to clear.
+    ``coverage``: ``VerificationReport.interactions``. ``asked``: a request for this pair of transactions was
+    sent before. ``added``: ids of the tests that appeared since. ``alone`` and ``combined``: test id -> outcome on the
+    reader's own branch and on the merged code.
+    """
+    alone, combined, added = alone or {}, combined or {}, set(added) if asked else set()
+    out = Decision(regressions=sorted(t for t in added if alone.get(t) == PASSED and combined.get(t) in FAILED))
+    known = {_key(p): p for p in coverage}
+    unproven: set[str] = set()
+    for c in conflicts:
+        if c.status not in (ConflictStatus.SUSPECTED, ConflictStatus.UNVERIFIED):
+            continue
+        mine = []
+        for pair in interactions(c):
+            p = known.get(_key(pair), pair).model_copy(update={"conflict_id": c.id})
+            if p.covered:
+                counts = [t for t in p.tests if t not in added or alone.get(t) == PASSED]
+                unproven |= set(p.tests) - set(counts)
+                if p.tests and not counts:
+                    p = p.model_copy(update={"covered": False, "tests": []})
+                else:
+                    p = p.model_copy(update={"tests": counts})
+            mine.append(p)
+        out.outcomes[c.id] = _overall(mine)
+        out.pairs += mine
+    if not out.outcomes:
+        return out
+    if not asked and not out.regressions:
+        out.request = _request(tx_id, [p for p in out.pairs if _of(p) is Outcome.OPEN and not _in_test(p)
+                                       and p.reader_tx == tx_id and out.outcomes[p.conflict_id] is Outcome.OPEN])
+    out.reason = _reason(out, unproven)
+    return out
+
+
+def _request(tx_id: str, pairs: list[InteractionCoverage]) -> Request | None:
+    if not pairs:
+        return None
+    lines = list(dict.fromkeys(
+        f"`{p.reader_symbol}`, which both sides changed" if p.reader_symbol == p.changed_symbol else
+        f"`{p.reader_symbol}` into `{p.changed_symbol}`" for p in pairs))
+    other = pairs[0].writer_tx
+    who = "the trunk" if other == "main" else other
+    return Request(
+        tx_id=tx_id, other=other, conflict_ids=list(dict.fromkeys(p.conflict_id for p in pairs if p.conflict_id)),
+        message=f"All selected tests pass together with {who}, but none of them runs {'; '.join(lines)}. "
+                "So they say nothing about whether the two changes fit there.",
+        action=f"On your branch, write a test that runs {'; and one that runs '.join(lines)}, and asserts the behaviour your "
+               "code relies on. It has to pass on your branch first. Then propose again. You are asked this once; "
+               "without the test the approval will say that this was never exercised.")
+
+
+def _reason(d: Decision, unproven: set[str]) -> str:
+    def names(which: Outcome) -> str:
+        found = list(dict.fromkeys(f"{p.reader_symbol} -> {p.changed_symbol}" for p in d.pairs if _of(p) is which))
+        return ", ".join(found[:5]) + (f" and {len(found) - 5} more" if len(found) > 5 else "")
+
+    parts = [f"{said}: {text}" for which, said in (
+        (Outcome.EXERCISED, "exercised by passing tests"), (Outcome.OPEN, "open, no passing test ran it"),
+        (Outcome.UNDECIDED, "undecided, could not be traced")) if (text := names(which))]
+    bare = sum(not any(p.conflict_id == c for p in d.pairs) for c in d.outcomes)
+    if bare:
+        parts.append(f"undecided, no code known to rely on the change: {bare} suspicion(s)")
+    if unproven:
+        parts.append(f"not counted, did not pass on the branch by itself: {', '.join(sorted(unproven)[:5])}")
+    if d.regressions:
+        parts.insert(0, f"passes on the branch and fails on the merged code: {', '.join(d.regressions[:5])}")
+    return "Suspected interactions: " + "; ".join(parts) + "."

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 224" width="920" height="224" role="img" aria-label="Conflicts found in small made-up repositories, out of 36">
+<title>Conflicts found in small made-up repositories, out of 36</title>
+<text x="20" y="30" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" fill="#1f2328" font-weight="600">Conflicts found when the revealing tests are taken away (36 in total)</text>
+<text x="20" y="75" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Model asked, no test run</text>
+<rect x="290" y="56" width="430" height="28" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="290" y="56" width="418.1" height="28" rx="6" fill="#59636e"/>
+<text x="734" y="75" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328" font-weight="600">35 · 3 false alarms</text>
+<text x="20" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Helix --ai</text>
+<rect x="290" y="102" width="430" height="28" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="290" y="102" width="382.2" height="28" rx="6" fill="#0969da"/>
+<text x="734" y="121" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328" font-weight="600">32 · 2 false alarms</text>
+<text x="20" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328">Older tests alone</text>
+<rect x="290" y="148" width="430" height="28" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="290" y="148" width="23.9" height="28" rx="6" fill="#59636e"/>
+<text x="734" y="167" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#1f2328" font-weight="600">2</text>
+<text x="20" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#59636e">Constructed cases. Running the test gives you proof to read; it was not shown to find more.</text>
+</svg>
