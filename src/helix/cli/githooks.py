@@ -72,7 +72,7 @@ def install(root: Path, block: bool = False) -> list[str]:
             flag=" --block" if blocks else "",
             ending="exit $?" if blocks else ("exit $status" if name == "post-commit" else "exit 0"),
         )
-        tmp = d / f".{name}.helix-state-tmp"
+        tmp = d / f".{name}.helix-tmp"
         tmp.write_text(script)
         tmp.chmod(0o755)
         tmp.replace(path)

@@ -1,5 +1,5 @@
 # ~/.codex/config.toml, or .codex/config.toml in a project you have marked as trusted
-[mcp_servers.helix-state]
+[mcp_servers.helix]
 command = "helix"
 args = ["mcp"]
 cwd = "/absolute/path/to/your/repository"
